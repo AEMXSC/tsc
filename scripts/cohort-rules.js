@@ -17,7 +17,28 @@ export default {
     ['credit', 'credit|tsc-card|klarna'],
   ],
 
-  insights: { src: '/cohorts/cohorts.json', label: 'Optel (TSC content pages)', pages: { '/tsc/cms/credit': 'Credit center', '/tsc/services/petvet': 'PetVet clinics' } },
+  // notes by id (/cohorts/insights.json) and cohorts.json are previewed, never published:
+  // the numbers stay on *.aem.page, where Experience Workspace and the demo run
+  insights: {
+    src: '/cohorts/cohorts.json', notes: '/cohorts/insights.json', label: 'Optel (TSC content pages)', pages: { '/tsc/cms/credit': 'Credit center', '/tsc/services/petvet': 'PetVet clinics' },
+  },
+
+  // loyalty (some evidence the visitor knows TSC) or new / unknown. Evidence measured on TSC's
+  // content pages (stardust/.work/known-customers.js): 18% of views show a known customer, and
+  // where the cookie banner applies 45% of visits arrive with it already answered.
+  relationship: {
+    groups: {
+      loyalty: { label: 'Loyalty', sub: 'Members, cardmembers, email readers and visitors who came back', goalLabel: 'sign in, manage the card or pick up where they left' },
+      new: { label: 'New or unknown', sub: 'Nothing says they know TSC: the request is all we have', goalLabel: 'take the first step: shop or find a store' },
+    },
+    signals: [
+      { id: 'signed-in', label: 'Signed in on this device before', strength: 'strong', when: { signedIn: true } },
+      { id: 'email', label: 'Clicked a TSC email', strength: 'strong', when: { utm: { medium: '^e-?mail$' } } },
+      { id: 'credit-center', label: 'Came back to the credit center (cardmember)', strength: 'medium', when: { interest: ['credit'] } },
+      { id: 'consent-before', label: 'Answered the cookie banner on an earlier visit', strength: 'medium', when: { consentBefore: true } },
+      { id: 'repeat-visit', label: 'Visited before (on-device)', strength: 'weak', when: { visits: { min: 2 } } },
+    ],
+  },
 
   conversion: { click: 'add to cart|choose options|checkout', path: '^/tsc/(cart|checkout)', label: 'add to cart' },
 
@@ -48,28 +69,28 @@ export default {
 
   rules: [
     {
-      id: 'agent', label: 'A personal AI agent', experience: 'agent', intent: 'utm',
+      id: 'agent', label: 'A personal AI agent', experience: 'agent', group: 'new', intent: 'utm',
       when: { agent: true }, goal: { click: 'store|hours|service|add to cart' },
     },
     {
-      id: 'paid-search', label: 'Paid search click', experience: 'paid-search', intent: 'utm',
+      id: 'paid-search', label: 'Paid search click', experience: 'paid-search', group: 'new', intent: 'utm',
       when: { paid: ['google', 'microsoft'] }, goal: { click: 'add to cart|choose options|shop' },
     },
     {
-      id: 'email', label: 'From an email', experience: 'email', intent: 'utm',
+      id: 'email', label: 'From an email', experience: 'email', group: 'loyalty', intent: 'utm',
       when: { any: [{ utm: { medium: '^e-?mail$' } }, { referrer: ['mail.google.com', 'outlook.live.com', 'mail.yahoo.com'] }] },
       goal: { click: 'shop|offer|deal|add to cart' },
     },
     {
-      id: 'paid-social', label: 'Social, paid or organic', experience: 'social',
+      id: 'paid-social', label: 'Social, paid or organic', experience: 'social', group: 'new',
       when: { any: [{ paid: ['facebook', 'tiktok', 'pinterest'] }, { source: 'social' }] }, goal: { click: 'shop|read|add to cart' },
     },
     {
-      id: 'weather', label: 'From a weather site', experience: 'weather',
+      id: 'weather', label: 'From a weather site', experience: 'weather', group: 'new',
       when: { referrer: ['weather.com', 'wunderground.com', 'accuweather.com'] }, goal: { click: 'generator|heater|propane|add to cart' },
     },
     {
-      id: 'member', label: 'Signed-in Neighbor\'s Club member', experience: 'member',
+      id: 'member', label: 'Signed-in Neighbor\'s Club member', experience: 'member', group: 'loyalty',
       when: { signedIn: true },
       // not in Optel: views that click sign-in or rewards today are recognised on their next visit
       // (TSC's own controls: /tsc/auth, the header profile button, account, orders, reward points)
@@ -77,7 +98,7 @@ export default {
       goal: { click: 'reorder|buy it again|rewards|add to cart' },
     },
     {
-      id: 'cardholder', label: 'TSC credit cardmember', experience: 'cardholder', intent: 'memory',
+      id: 'cardholder', label: 'TSC credit cardmember', experience: 'cardholder', group: 'loyalty', intent: 'memory',
       // on this site: the credit center is the visitor's main interest (pages visited)
       when: { interest: ['credit'] },
       // not in Optel: views that open the card account today (Citi servicing) are recognised next visit
@@ -86,13 +107,13 @@ export default {
       goalLabel: 'manage the card or open a cardmember offer',
     },
     {
-      id: 'returning', label: 'Back with an interest', experience: 'returning', intent: 'memory',
+      id: 'returning', label: 'Back with an interest', experience: 'returning', group: 'loyalty', intent: 'memory',
       when: { visits: { min: 2 }, interest: true, source: ['direct', 'search', 'other'] },
       model: { clickIntent: true },
       goal: { click: 'shop|store|add to cart' },
     },
     {
-      id: 'mobile', label: 'First visit on a phone', experience: 'mobile',
+      id: 'mobile', label: 'First visit on a phone', experience: 'mobile', group: 'new',
       when: { device: 'mobile', visits: { max: 1 } }, goal: { navigate: true },
     },
   ],
@@ -105,6 +126,7 @@ export default {
     ['A personal AI agent', { agent: 'chatgpt-agent' }],
     ['Neighbor\'s Club member', {}, { visits: 3, signedIn: true }],
     ['TSC cardmember', {}, { visits: 3, interests: { credit: 2 } }],
+    ['Came back, rejected cookies', { consent: 'rejected' }],
     ['Back, read about chicks', {}, { visits: 2, interests: { poultry: 3 } }],
     ['First visit on a phone', { cohort: 'mobile' }],
   ],

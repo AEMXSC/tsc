@@ -1,0 +1,56 @@
+{
+ "total": 12,
+ "limit": 12,
+ "offset": 0,
+ "data": [
+  {
+   "id": "benefits-guests",
+   "note": "Members are already signed in: the sign-in benefits band is for guests."
+  },
+  {
+   "id": "sponsored-below-fold",
+   "note": "Sponsored banners push the first task below the fold on a phone."
+  },
+  {
+   "id": "store-services-returning",
+   "note": "Returning visitors open PetVet clinic pricing (23%) and the store locator (11%) among their first clicks."
+  },
+  {
+   "id": "hero-paid-search",
+   "note": "Paid-search visitors arrive with a job, not to browse: their top links are PetVet clinic pricing (5%), the weekly ad (3%) and the store locator (3%). Answer the ad first."
+  },
+  {
+   "id": "hero-email",
+   "note": "Email visitors are the most engaged entry group: 24% click nothing (42% across all views) and 32% go on to another page. Continue the emailed offer."
+  },
+  {
+   "id": "hero-social",
+   "note": "Social visitors leave without a click more often than any other group: 68% click nothing and 7% go on. Lead with inspiration."
+  },
+  {
+   "id": "hero-weather",
+   "note": "Weather-site visitors open storm preparedness first: the storm banner, then flashlights and lanterns (small group, 114 sampled views)."
+  },
+  {
+   "id": "hero-member",
+   "note": "Members go to their account (34%), sign-in (25%) and the credit center (15%) first. Measured across the site, 3.6% of views click sign-in, account, orders or reward points."
+  },
+  {
+   "id": "hero-returning",
+   "note": "Returning customers are many more than this rule's 0.4%, which only counts visitors back with a remembered interest that no earlier group takes. Where the cookie banner applies, 45% of visits arrive with it already answered (a device seen before), and 18% of views show a known customer: card account 6%, sign-in or orders 4%, email 3%, the TSC app 2%."
+  },
+  {
+   "id": "hero-mobile",
+   "note": "On phones the top links are the TSC credit card account (7%) and PetVet clinic pricing (5%), then the menu and search. One in five phone views (20%) shows a known customer, so \"first visit on a phone\" is an upper bound."
+  },
+  {
+   "id": "hero-agent",
+   "note": "Personal AI agents need facts as text, nothing behind carousels or hover."
+  },
+  {
+   "id": "hero-cardholder",
+   "note": "TSC cardmembers are a group Optel can see: 6.1% of views open the TSC credit card account (Citi servicing), the top link on phones (7%) and for visitors no other rule matches. Their next step is card servicing or the credit center."
+  }
+ ],
+ ":type": "sheet"
+}

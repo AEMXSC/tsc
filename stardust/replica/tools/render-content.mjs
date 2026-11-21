@@ -14,5 +14,9 @@ write('nav.html', wrap(navDoc()));
 write('footer.html', wrap(footerDoc()));
 write('data/products.json', `${JSON.stringify(productsSheet(), null, 1)}\n`);
 
-const { default: cohortDoc } = await import('./content-cohorts.mjs');
+const { default: cohortDoc, notesSheet } = await import('./content-cohorts.mjs');
 write('new.html', wrap(cohortDoc()));
+// the notes sheet: uploaded to DA at /cohorts/insights.json and previewed, never published
+fs.mkdirSync(path.join(out, 'cohorts'), { recursive: true });
+write('cohorts/insights.json', `${JSON.stringify(notesSheet(), null, 1)}
+`);

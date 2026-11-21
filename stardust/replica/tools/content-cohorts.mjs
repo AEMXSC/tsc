@@ -37,6 +37,14 @@ const INSIGHTS = {
   agent: 'Personal AI agents need facts as text, nothing behind carousels or hover.',
 };
 const insight = (id) => INSIGHTS[id] || '';
+// Section Metadata carries only a note id; the text (with TSC's numbers) goes to the notes sheet
+// /cohorts/insights.json, previewed and never published (homepage-cohorts content-model.md).
+const NOTES = {};
+const note = (id, text) => { if (!text) return ''; NOTES[id] = text; return id; };
+export const notesSheet = () => {
+  const data = Object.entries(NOTES).map(([id, n]) => ({ id, note: n }));
+  return { total: data.length, limit: data.length, offset: 0, data, ':type': 'sheet' };
+};
 void ruleStats; void pct; void PERIOD;
 
 // add Section Metadata rows to a section, merging into its existing metadata block if it has one
@@ -79,15 +87,15 @@ function cohortHero(v) {
   const tiles = tilesFor(id);
   const rows = [[text]];
   if (tiles) rows.push([tiles]);
-  return section(block('cohort-hero', rows), block('section-metadata', [['Slot', 'hero'], ['Cohorts', id], ['Insight', esc(insight(id))]]));
+  return section(block('cohort-hero', rows), block('section-metadata', [['Slot', 'hero'], ['Cohorts', id], ['Insight', note(`hero-${id}`, insight(id))]]));
 }
 
 export default function cohortDoc() {
   const s = homeSections();
-  s[0] = withMeta(s[0], [['Hide For', 'member'], ['Insight', 'Members are already signed in: the sign-in benefits band is for guests.']]);
+  s[0] = withMeta(s[0], [['Hide For', 'member'], ['Insight', note('benefits-guests', 'Members are already signed in: the sign-in benefits band is for guests.')]]);
   s[1] = withMeta(s[1], [['Slot', 'hero'], ['Cohorts', 'default']]);
-  s[3] = withMeta(s[3], [['Hide For', 'mobile, agent'], ['Insight', 'Sponsored banners push the first task below the fold on a phone.']]);
-  s[19] = withMeta(s[19], [['Promote', 'weather, returning'], ['Insight', 'Returning visitors open PetVet clinic pricing (23%) and the store locator (11%) among their first clicks.']]);
+  s[3] = withMeta(s[3], [['Hide For', 'mobile, agent'], ['Insight', note('sponsored-below-fold', 'Sponsored banners push the first task below the fold on a phone.')]]);
+  s[19] = withMeta(s[19], [['Promote', 'weather, returning'], ['Insight', note('store-services-returning', 'Returning visitors open PetVet clinic pricing (23%) and the store locator (11%) among their first clicks.')]]);
   const meta = s.pop();
   const heroes = variations.map(cohortHero);
   const doc = [...s.slice(0, 2), ...heroes, ...s.slice(2)];
