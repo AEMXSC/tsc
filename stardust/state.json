@@ -1,0 +1,142 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-21T09:58:21.031Z",
+    "stardustVersion": "0.38.6",
+    "notes": "bounded --pages extract against the local source snapshot (direction.md D1); url = live URL, sourceUrl = served snapshot"
+  },
+  "site": {
+    "originUrl": "https://www.tractorsupply.com",
+    "sourceUrl": "http://127.0.0.1:8792",
+    "deployUrl": "https://main--tsc--aemxsc.aem.page",
+    "extractedAt": "2026-11-21T09:58:21.031Z",
+    "pageCap": 6,
+    "totalDiscovered": 6,
+    "crawled": 6
+  },
+  "direction": {
+    "resolvedAt": "2026-11-21T09:58:21.031Z",
+    "phrase": "migrate tractorsupply.com AEM-owned pages to EDS keeping the current design",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "flow": "replica",
+  "flowChosenAt": "2026-11-21T09:58:21.031Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://www.tractorsupply.com/",
+      "sourceUrl": "http://127.0.0.1:8792/",
+      "title": "For Life Out Here | Tractor Supply Co.",
+      "type": "landing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-21T09:58:21.031Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "tsc-cms-credit",
+      "url": "https://www.tractorsupply.com/tsc/cms/credit",
+      "sourceUrl": "http://127.0.0.1:8792/tsc/cms/credit/",
+      "title": "Tractor Supply Credit Card | Credit Center | Tractor Supply Co.",
+      "type": "landing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-21T09:58:21.031Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/tsc-cms-credit.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "tsc-cms-holiday",
+      "url": "https://www.tractorsupply.com/tsc/cms/holiday",
+      "sourceUrl": "http://127.0.0.1:8792/tsc/cms/holiday/",
+      "title": "Holiday Gift Guide | Tractor Supply Co.",
+      "type": "landing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-21T09:58:21.031Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/tsc-cms-holiday.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "tsc-cms-hometownheroes",
+      "url": "https://www.tractorsupply.com/tsc/cms/hometownheroes",
+      "sourceUrl": "http://127.0.0.1:8792/tsc/cms/hometownheroes/",
+      "title": "Hometown Heroes | Tractor Supply Co.",
+      "type": "landing",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-21T09:58:21.031Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/tsc-cms-hometownheroes.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "tsc-cms-digital-flyer",
+      "url": "https://www.tractorsupply.com/tsc/cms/digital-flyer",
+      "sourceUrl": "http://127.0.0.1:8792/tsc/cms/digital-flyer/",
+      "title": "Digital Flyer | Tractor Supply Co.",
+      "type": "static",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-21T09:58:21.031Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/tsc-cms-digital-flyer.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "tsc-cms-policies-information-vendor-information-vendor-center",
+      "url": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/vendor-center",
+      "sourceUrl": "http://127.0.0.1:8792/tsc/cms/policies-information/vendor-information/vendor-center/",
+      "title": "Vendor Center | Tractor Supply Co.",
+      "type": "static",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-21T09:58:21.031Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/tsc-cms-policies-information-vendor-information-vendor-center.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ]
+}

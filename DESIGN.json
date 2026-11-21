@@ -1,0 +1,391 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "mode": "bounded-single",
+    "writtenAt": "2026-11-21T10:00:13.504Z",
+    "synthesizedFrom": [
+      "stardust/current/pages/*.json",
+      "stardust/current/_computed-styles.json (aggregate)",
+      "stardust/current/DESIGN.json extensions.breakpoints (cap-probe)"
+    ]
+  },
+  "name": "Tractor Supply Co. (current state, replica target)",
+  "colors": {
+    "brand": "#a02817",
+    "brandDeep": "#922415",
+    "promoRed": "#b5121b",
+    "accentRed": "#da3832",
+    "ink": "#222222",
+    "black": "#000000",
+    "surface": "#ffffff",
+    "cream": "#f9f6f2",
+    "line": "#cccccc",
+    "muted": "#68615a",
+    "forest": "#2f5a2f",
+    "olive": "#576446",
+    "link": "#004aad"
+  },
+  "typography": {
+    "heading": {
+      "family": "Zilla Slab",
+      "fallback": "Georgia, serif",
+      "weights": [
+        400,
+        700
+      ]
+    },
+    "body": {
+      "family": "Roboto",
+      "fallback": "Arial, sans-serif",
+      "weights": [
+        400,
+        500,
+        700,
+        900
+      ]
+    },
+    "levels": {
+      "h1": {
+        "size": 48,
+        "weight": 900
+      },
+      "h2": {
+        "size": 24,
+        "weight": 700
+      },
+      "h3": {
+        "size": 24,
+        "weight": 700
+      },
+      "h4": {
+        "size": 14,
+        "weight": 400
+      }
+    },
+    "ramp": [
+      54,
+      48,
+      32,
+      28,
+      24,
+      20,
+      18,
+      16,
+      14.4,
+      14,
+      13.33
+    ]
+  },
+  "rounded": {
+    "card": "10px",
+    "pill": "100px"
+  },
+  "components": {
+    "buttonPill": {
+      "radius": "100px",
+      "bg": "#a02817",
+      "color": "#ffffff",
+      "weight": 700,
+      "hover": {
+        "borderColor": "rgb(146, 36, 21)",
+        "boxShadow": "rgba(161, 66, 41, 0.2) 0px 1px 4px 2px"
+      }
+    }
+  },
+  "extensions": {
+    "breakpoints": {
+      "containerMaxWidth": "1440px",
+      "probeWidth": 2560,
+      "shellMaxWidth": "1440px",
+      "caps": [
+        {
+          "kind": "shell",
+          "px": 1440,
+          "via": "max-width",
+          "selector": "#app-container-id",
+          "pages": [
+            "http://127.0.0.1:8792/",
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1421,
+          "via": "fixed",
+          "selector": "#disclaimer > p > b",
+          "pages": [
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1379,
+          "via": "fixed",
+          "selector": "#disclaimer > b > p > b",
+          "pages": [
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1332,
+          "via": "fixed",
+          "selector": "div > div.MuiBox-root.homer-15d0opf > div.MuiTabs-root.homer-1mgvt7y > div.MuiTabs-scroller.MuiTabs-hideScrollbar",
+          "pages": [
+            "http://127.0.0.1:8792/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1038,
+          "via": "max-width",
+          "selector": "#guest-benefits-banner > div.MuiBox-root.homer-1fzlupx > div.MuiBox-root.homer-1tx30l8 > div.MuiBox-root.homer-1ef3yp1",
+          "pages": [
+            "http://127.0.0.1:8792/",
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 933,
+          "via": "fixed",
+          "selector": "#HeroBanner > div.TscHeroZone-grid.TscHeroZone-grid-1Main2Third > div.TscHeroZone-gridItem.TscHeroZone-area-main",
+          "pages": [
+            "http://127.0.0.1:8792/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 694,
+          "via": "fixed",
+          "selector": "#topSellersEspot > div.MuiBox-root.homer-1o7djyc > div.HomeRecZone-composite-inner > div.MuiBox-root.homer-1r6jpux",
+          "pages": [
+            "http://127.0.0.1:8792/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 545,
+          "via": "fixed",
+          "selector": "div.MuiBox-root.homer-0 > div.MuiPaper-root.MuiPaper-elevation > div.MuiBox-root.homer-goqopt > div.MuiBox-root.homer-0",
+          "pages": [
+            "http://127.0.0.1:8792/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 442,
+          "via": "fixed",
+          "selector": "div.MuiBox-root.homer-1fzlupx > div.MuiBox-root.homer-1tx30l8 > div.MuiBox-root.homer-1ef3yp1 > div.MuiBox-root.homer-1gvku43",
+          "pages": [
+            "http://127.0.0.1:8792/",
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 373,
+          "via": "fixed",
+          "selector": "div.LOBcontainer > section.LOBsection > div.LOBsectionHeader > h2",
+          "pages": [
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 342,
+          "via": "max-width",
+          "selector": "div.MuiBox-root.homer-1fzlupx > div.MuiBox-root.homer-1tx30l8 > div.MuiBox-root.homer-1ef3yp1 > div.MuiBox-root.homer-bkzerj",
+          "pages": [
+            "http://127.0.0.1:8792/",
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 313,
+          "via": "fixed",
+          "selector": "div.LOBcontainer > section.LOBsection > div.tscGrid2Col > div.LOBrightSide",
+          "pages": [
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 291,
+          "via": "fixed",
+          "selector": "div.MuiBox-root.homer-1irdtbg > div.MuiBox-root.homer-pvr40b > div.MuiBox-root.homer-u3wxzr > div.MuiBox-root.homer-hfwx2l",
+          "pages": [
+            "http://127.0.0.1:8792/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 270,
+          "via": "fixed",
+          "selector": "div.MuiBox-root.homer-1tx30l8 > div.MuiBox-root.homer-1ef3yp1 > div.MuiBox-root.homer-bkzerj > h2.MuiTypography-root.MuiTypography-headingMd",
+          "pages": [
+            "http://127.0.0.1:8792/",
+            "http://127.0.0.1:8792/tsc/cms/credit/"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 0,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": 1038
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 1,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": 933
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 2,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 3,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 4,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": 694
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 5,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 6,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 7,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 8,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 9,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 10,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": 694
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 11,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": 1332
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 12,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 13,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 14,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 15,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 16,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 17,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": 291
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 18,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": 714
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 19,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": 708
+        },
+        {
+          "url": "http://127.0.0.1:8792/",
+          "section": 20,
+          "selector": "#app-container-id > div.aem-rsc-grid > section",
+          "px": null
+        },
+        {
+          "url": "http://127.0.0.1:8792/tsc/cms/credit/",
+          "section": 0,
+          "selector": "body.contentpage.basepage > div.container.container--wcs",
+          "px": 1421
+        },
+        {
+          "url": "http://127.0.0.1:8792/tsc/cms/credit/",
+          "section": 1,
+          "selector": "body.contentpage.basepage > div.MuiDrawer-root.MuiDrawer-anchorRight",
+          "px": null
+        }
+      ],
+      "capRegister": [
+        "module cap 1421px on a single section (#disclaimer > p > b, http://127.0.0.1:8792/tsc/cms/credit/) — intent or mistake? register it",
+        "module cap 1332px on a single section (div > div.MuiBox-root.homer-15d0opf > div.MuiTabs-root.homer-1mgvt7y > div.MuiTabs-scroller.MuiTabs-hideScrollbar, http://127.0.0.1:8792/) — intent or mistake? register it",
+        "module cap 933px on a single section (#HeroBanner > div.TscHeroZone-grid.TscHeroZone-grid-1Main2Third > div.TscHeroZone-gridItem.TscHeroZone-area-main, http://127.0.0.1:8792/) — intent or mistake? register it",
+        "module cap 291px on a single section (div.MuiBox-root.homer-1irdtbg > div.MuiBox-root.homer-pvr40b > div.MuiBox-root.homer-u3wxzr > div.MuiBox-root.homer-hfwx2l, http://127.0.0.1:8792/) — intent or mistake? register it"
+      ],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-11-21T09:59:20.336Z",
+        "baseWidth": 1440,
+        "urls": [
+          "http://127.0.0.1:8792/",
+          "http://127.0.0.1:8792/tsc/cms/credit/"
+        ]
+      }
+    },
+    "source": "local snapshot (direction.md D1)"
+  }
+}

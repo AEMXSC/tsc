@@ -1,0 +1,139 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 6,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "skipped"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "pageTimeoutMs": 120000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 6,
+    "pagesWithSameSiteData": 0,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 5,
+    "truncatedPages": 0,
+    "endpoints": [],
+    "thirdPartyScriptHosts": [],
+    "frameworkHints": [
+      {
+        "hint": "aem-sites",
+        "pages": 4,
+        "examples": [
+          "tsc-cms-credit",
+          "tsc-cms-holiday",
+          "tsc-cms-hometownheroes"
+        ]
+      },
+      {
+        "hint": "next",
+        "pages": 1,
+        "examples": [
+          "tsc-cms-digital-flyer"
+        ]
+      }
+    ],
+    "globalState": [],
+    "formTargets": [
+      {
+        "action": "http://127.0.0.1:8792/tsc/cms/credit/",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email"
+        ],
+        "pages": 1,
+        "examples": [
+          "tsc-cms-credit"
+        ]
+      },
+      {
+        "action": "http://127.0.0.1:8792/tsc/cms/holiday/",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email"
+        ],
+        "pages": 1,
+        "examples": [
+          "tsc-cms-holiday"
+        ]
+      },
+      {
+        "action": "http://127.0.0.1:8792/",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email"
+        ],
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "action": "http://127.0.0.1:8792/tsc/cms/digital-flyer/",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email"
+        ],
+        "pages": 1,
+        "examples": [
+          "tsc-cms-digital-flyer"
+        ]
+      },
+      {
+        "action": "http://127.0.0.1:8792/tsc/cms/hometownheroes/",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email"
+        ],
+        "pages": 1,
+        "examples": [
+          "tsc-cms-hometownheroes"
+        ]
+      },
+      {
+        "action": "http://127.0.0.1:8792/tsc/cms/policies-information/vendor-information/vendor-center/",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email"
+        ],
+        "pages": 1,
+        "examples": [
+          "tsc-cms-policies-information-vendor-information-vendor-center"
+        ]
+      }
+    ]
+  }
+}

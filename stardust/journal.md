@@ -1,0 +1,44 @@
+<!-- stardust:provenance writtenBy=stardust:replica writtenAt=2026-11-21 input="migrate TSC AEM-owned pages to EDS, keep design" -->
+# Journal: Tractor Supply replica (AEMXSC/tsc)
+
+## Setup: repo, site config, source capture (2026-11-21)
+
+**Ask.** Re-platform the pages Tractor Supply already authors in AEM (homepage zone and content
+pages) to Edge Delivery Services with Experience Workspace, keeping the current design. Commerce
+(HCL PDP/PLP/cart) and Constructor search stay on tractorsupply.com. Then wire the homepage to the
+cohort engine (`keepthebyte/aem-optel-clients` homepage-cohorts) and audit before/after.
+
+**Flow.** `replica` (keep design). No `prepare-migration` step in this flow.
+
+**Done.**
+- `AEMXSC/tsc` created from `aemdemos/ise-boilerplate` (public), Code Sync connected,
+  `aemxsc/tsc` site config created (DA content source, `*@adobe.com` author/publish).
+- Cedric's repo pulled to `ed27d0f` (gallery Cohort data and Outcome tabs; engine unchanged).
+
+**Blocked, and how it was resolved.** tractorsupply.com is behind Akamai Bot Manager. The
+stardust crawler, run with `STARDUST_STEALTH=0` (no automation-signal spoofing), got HTTP 403 on
+the entry page, and a DevTools-driven Chrome got "Access Denied". By policy we do not escalate to
+stealth or headed evasion. Instead the pages were captured by a person in their own browser with
+`stardust/capture-page.js` (inlines the live CSSOM, so TSC's runtime-styled React header survives;
+Ctrl+S "Webpage, Complete" lost it). The captures are served locally and stand in for the live
+site for extract and every fidelity gate. Named deviation in `direction.md`.
+
+**Pages in scope (6).** `/`, `/tsc/cms/credit`, `/tsc/cms/holiday`, `/tsc/cms/hometownheroes`,
+`/tsc/cms/digital-flyer`, `/tsc/cms/policies-information/vendor-information/vendor-center`.
+
+**Open.** A `/tsc/services/*` page (petvet) for the services template; header/footer strategy
+(EDS blocks vs. the shared React header) for pages that link back into HCL.
+
+## extract — 6 pages from the local snapshot (2026-11-21)
+
+crawl.mjs against `http://127.0.0.1:8792` captured 6/6 pages (renderedBy playwright, waitMode medium,
+HTTP 200). Vision check: 5 ok; `digital-flyer` suspect (the third-party weekly-ad body did not render).
+No record carries a hero headline: TSC heroes are images with the copy in the alt text. Style census at
+1440 and 360; cap-probe: one 1440px shell on every page.
+
+## preserve-direction — bounded-single spec, empty register (2026-11-21)
+
+PRODUCT.md, DESIGN.md and DESIGN.json synthesized from the capture and the census (Zilla Slab + Roboto,
+brand red #a02817, 10px cards, 100px pills, 1440 shell). The inconsistency register is empty, so this is a pure
+replica. Dynamics triaged by hand (D2): homepage AEM sections become content blocks; Target/HCL product
+carousels, trending-locally and retail media are captured-state; search, cart, store and sign-in link out.

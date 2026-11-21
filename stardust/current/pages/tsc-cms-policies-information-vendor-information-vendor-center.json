@@ -1,0 +1,759 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-21T09:57:45.300Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "tsc-cms-policies-information-vendor-information-vendor-center",
+  "url": "http://127.0.0.1:8792/tsc/cms/policies-information/vendor-information/vendor-center/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-21T09:57:45.300Z",
+  "finalUrl": "http://127.0.0.1:8792/tsc/cms/policies-information/vendor-information/vendor-center/",
+  "title": "Vendor Center | Tractor Supply Co.",
+  "description": "Vendor information about the vendor center at Tractor Supply Co.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "Vendor Compliance Policies"
+    },
+    {
+      "tag": "h3",
+      "text": "Customer Support"
+    },
+    {
+      "tag": "h3",
+      "text": "About Us"
+    },
+    {
+      "tag": "h3",
+      "text": "Work With Us"
+    },
+    {
+      "tag": "h3",
+      "text": "Neighbor's Club"
+    },
+    {
+      "tag": "h3",
+      "text": "Credit Center"
+    },
+    {
+      "tag": "h3",
+      "text": "Stay Connected"
+    },
+    {
+      "tag": "h3",
+      "text": "Tractor Supply App"
+    }
+  ],
+  "body": [
+    "Spend $49.99 to unlock Free Delivery on most orders",
+    "Grassland (Franklin) TN",
+    "Open at 8 am",
+    "Deliver to",
+    "37027",
+    "Vendor Requirements",
+    "All prospective Tractor Supply vendors are required to review and sign a Vendor Agreement (VA), which incorporates by reference a Vendor Requirements Manual (VRM). Signing the Vendor Agreement is a prerequisite to obtaining a Vendor number enabling a Vendor to sell products to TSC. Both the VA and the VRM place obligations on the Vendor to help ensure that the entire supply chain of product delivery is performed in a legally compliant, uniform and ethical manner that respects human rights.",
+    "TSC has established certain Vendor requirements for the conduct of business in addition to those set forth in the VA which are codified in its Vendor Requirements Manual. At the foundation of TSC’s business and its relationship with its team members and stakeholders are TSC’s Mission and ten core Values, including ethics, respect and accountability. The overarching message is to ‘always do the right thing’. The VRM states TSC “expects our Vendors to understand and uphold the same.” The VRM contains a Vendor Code of Conduct and Ethical Business Standards which Vendors are obligated to follow. A portion of the Code focuses on labor practices.",
+    "Human Rights Policy",
+    "TSC utilizes internal staff and third party social responsibility firms to monitor and prevent human rights abuse in our supply chain. The terms and conditions of the VA require the Vendors to follow the company’s human rights policies which are in accordance with numerous laws and regulations. Examples include the various laws and regulations of the federal government agencies such as the Environmental Protection Agency (EPA), the Occupational Safety and Health Act (OSHA) and the safety and security measures of the Customs-Trade Partnership Against Terrorism (C-TPAT).",
+    "TSC has a strict policy prohibiting the use of forced or child labor in the manufacturing of the merchandise that it purchases and seeks Vendors who share TSC’s commitment to the promotion of best practices and continuous improvements and who, at a minimum, meet TSC’s standards of conduct in areas such as Forced Labor; Child Labor; Human Slavery/Human Trafficking; Compensation; Benefits; Hours of Work/Overtime; Health and Safety; Environmental Regulations; Equal Opportunity and following all applicable laws.",
+    "Order Status",
+    "Return Policy",
+    "Delivery Options",
+    "Tax Exemptions",
+    "Frequently Asked Questions",
+    "Contact Us",
+    "Recall Notices",
+    "Call: (877) 718-6750",
+    "Call:",
+    "(877) 718-6750",
+    "Mon - Sat: 7am - 9pm CT",
+    "Mon - Sat: 7am - 9pm CT",
+    "Sun: 8am - 7pm CT",
+    "Sun: 8am - 7pm CT",
+    "Closed Christmas Day",
+    "Closed Christmas Day",
+    "Who We Are",
+    "Investor Relations",
+    "Stewardship",
+    "Community",
+    "Military Support",
+    "Product Catalog",
+    "Tractor Supply Stores",
+    ".Pharmacy Verified Website",
+    "Careers",
+    "Sponsorship",
+    "Affiliate Program",
+    "Potential Vendor Partners",
+    "Vendor Information",
+    "Tractor Supply Media Network",
+    "About",
+    "Rewards",
+    "Hometown Heroes",
+    "Frequently Asked Questions",
+    "Terms & Conditions",
+    "TSC Credit Card",
+    "Klarna",
+    "Connect & Share with the Tractor Supply Community.",
+    "Shop on the go with the Tractor Supply App",
+    "Privacy policy",
+    "Your Privacy Choices",
+    "Terms and Conditions",
+    "California Transparency Act",
+    "Legal Notices",
+    "Accessibility",
+    "Responsible Disclosure Statement",
+    "Surprise (Balance) Medical Billing Disclosure",
+    "Transparency in Coverage",
+    "Human Rights Policy",
+    "Vendor Code of Conduct",
+    "California Notice of Collection",
+    "Privacy Requests",
+    "© 2026, Tractor Supply Co. All Rights Reserved."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Order status",
+      "href": "https://www.tractorsupply.com/tsc/orders?orderlookuppage"
+    },
+    {
+      "label": "TSC Credit Cards",
+      "href": "https://www.tractorsupply.com/tsc/cms/credit?cmp=A~H~U~I~6~B~Z1Z0~CL~TS~ZZ"
+    },
+    {
+      "label": "What’s new",
+      "href": "https://www.tractorsupply.com/tsc/whatsnew"
+    },
+    {
+      "label": "Petsense",
+      "href": "https://www.petsense.com/"
+    },
+    {
+      "label": "Weekly Ad",
+      "href": "https://www.tractorsupply.com/tsc/cms/digital-flyer"
+    },
+    {
+      "label": "Grassland (Franklin) TNGRASSLAND (FRANKLIN) TN #23142176 Hillsboro RD STE 122Franklin, TN 37069Open at 8:00 am615-595-5700 Store Hours:DetailsGrassland (Franklin) TNOpen at 8 am",
+      "href": null
+    },
+    {
+      "label": "Deliver to37027",
+      "href": null
+    },
+    {
+      "label": "Ask ScoutAI",
+      "href": null
+    },
+    {
+      "label": "Sign In / EnrollGet rewarded!",
+      "href": null
+    },
+    {
+      "label": "Christmas",
+      "href": "https://www.tractorsupply.com/tsc/catalog/christmas"
+    },
+    {
+      "label": "Pet",
+      "href": "https://www.tractorsupply.com/tsc/category/pet"
+    },
+    {
+      "label": "Lawn & Garden",
+      "href": "https://www.tractorsupply.com/tsc/category/lawn-garden"
+    },
+    {
+      "label": "Truck & Automotive",
+      "href": "https://www.tractorsupply.com/tsc/category/truck-automotive"
+    },
+    {
+      "label": "Sporting Goods",
+      "href": "https://www.tractorsupply.com/tsc/category/sporting-goods"
+    },
+    {
+      "label": "Horse",
+      "href": "https://www.tractorsupply.com/tsc/category/horse"
+    },
+    {
+      "label": "Clothing",
+      "href": "https://www.tractorsupply.com/tsc/category/clothing"
+    },
+    {
+      "label": "Boots & Shoes",
+      "href": "https://www.tractorsupply.com/tsc/category/boots-shoes"
+    },
+    {
+      "label": "Livestock",
+      "href": "https://www.tractorsupply.com/tsc/category/livestock"
+    },
+    {
+      "label": "Tools",
+      "href": "https://www.tractorsupply.com/tsc/category/tools"
+    },
+    {
+      "label": "Poultry",
+      "href": "https://www.tractorsupply.com/tsc/category/poultry"
+    },
+    {
+      "label": "Toys",
+      "href": "https://www.tractorsupply.com/tsc/category/toys"
+    },
+    {
+      "label": "Heating & Cooling",
+      "href": "https://www.tractorsupply.com/tsc/category/heating-cooling"
+    },
+    {
+      "label": "Home Decor & Furniture",
+      "href": "https://www.tractorsupply.com/tsc/category/home-decor-furniture"
+    },
+    {
+      "label": "Vendor Center",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/vendor-center"
+    },
+    {
+      "label": "Potential Vendor Partners",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/potential-vendor-partners"
+    },
+    {
+      "label": "Logistics Information",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/logistics-information"
+    },
+    {
+      "label": "EDI Information",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/edi-guidelines"
+    },
+    {
+      "label": "Vendor Compliance Policies",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/vendor-compliance-policies"
+    },
+    {
+      "label": "Compliance Web Portal",
+      "href": "http://tsco.traversesystems.com/#/login"
+    },
+    {
+      "label": "Supplier Opportunity & Development",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/supplier-opportunity-development"
+    },
+    {
+      "label": "Sign Up",
+      "href": null
+    },
+    {
+      "label": "Order Status",
+      "href": "https://www.tractorsupply.com/tsc/orders?orderlookuppage"
+    },
+    {
+      "label": "Return Policy",
+      "href": "https://www.tractorsupply.com/tsc/customer-solutions?cm_sp=footer-_-navigation-_-return+policy#ProductReturns"
+    },
+    {
+      "label": "Delivery Options",
+      "href": "https://www.tractorsupply.com/tsc/customer-solutions?cm_sp=footer-_-navigation-_-shipping+options#DeliveryOptions"
+    },
+    {
+      "label": "Tax Exemptions",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/tax-exemption"
+    },
+    {
+      "label": "Frequently Asked Questions",
+      "href": "https://www.tractorsupply.com/tsc/customer-solutions?cm_sp=footer-_-navigation-_-frequently+asked+questions#CustomerFAQ"
+    },
+    {
+      "label": "Contact Us",
+      "href": "https://www.tractorsupply.com/tsc/customer-solutions?cm_sp=footer-_-navigation-_-customer+solutions#contact"
+    },
+    {
+      "label": "Recall Notices",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/recall-notices.html?cm_sp=footer-_-navigation-_-recall+notices"
+    },
+    {
+      "label": "Who We Are",
+      "href": "https://corporate.tractorsupply.com/company-overview/company-profile/default.aspx?cm_sp=footer-_-navigation-_-about+us"
+    },
+    {
+      "label": "Investor Relations",
+      "href": "https://ir.tractorsupply.com/CorporateProfile?cm_sp=footer-_-navigation-_-investor+relations"
+    },
+    {
+      "label": "Stewardship",
+      "href": "https://corporate.tractorsupply.com/stewardship/overview/default.aspx"
+    },
+    {
+      "label": "Community",
+      "href": "https://ir.tractorsupply.com/Peer?cm_sp=footer-_-navigation-_-community+involvement"
+    },
+    {
+      "label": "Military Support",
+      "href": "https://www.tractorsupply.com/tsc/cms/military?cm_sp=footer-_-navigation-_-military+support"
+    },
+    {
+      "label": "Product Catalog",
+      "href": "https://www.tractorsupply.com/a/pt/index?cm_sp=footer-_-navigation-_-product+catalog"
+    },
+    {
+      "label": "Tractor Supply Stores",
+      "href": "https://www.tractorsupply.com/tsc/store-locator"
+    },
+    {
+      "label": ".Pharmacy Verified Website",
+      "href": "https://tractorsupply.com/tsc/cms/accreditation"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.tractorsupply.careers/?utm_source=corpsite&utm_campaign=TSC_Shop&cm_sp=footer-_-tsc+careers"
+    },
+    {
+      "label": "Sponsorship",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/about-tsc/sponsorships?cm_sp=footer-_-navigation-_-tsc+sponsorships"
+    },
+    {
+      "label": "Affiliate Program",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/affiliate-program?cm_sp=footer-_-navigation-_-affiliate+program"
+    },
+    {
+      "label": "Potential Vendor Partners",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/potential-vendor-partners?cm_sp=footer-_-navigation-_-potential+vendor+partners"
+    },
+    {
+      "label": "Vendor Information",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/vendor-center?cm_sp=footer-_-navigation-_-vendor+center"
+    },
+    {
+      "label": "Tractor Supply Media Network",
+      "href": "https://www.tractorsupplymedianetwork.com/"
+    },
+    {
+      "label": "About",
+      "href": "https://www.tractorsupply.com/tsc/cms/neighbors-club"
+    },
+    {
+      "label": "Rewards",
+      "href": "https://www.tractorsupply.com/AccountDashboardView?catalogId=10051&langId=&storeId=10151&topNav=nCOfferReward?cm_sp=footer-_-navigation-_-Neighbors+Club+Member"
+    },
+    {
+      "label": "Hometown Heroes",
+      "href": "https://www.tractorsupply.com/tsc/myaccount/herobenefits?cm_sp=footer-_-navigation-_-Hometown+Heroes"
+    },
+    {
+      "label": "Frequently Asked Questions",
+      "href": "https://www.tractorsupply.com/tsc/cms/neighbors-club-faq?cm_sp=footer-_-navigation-_-Neighbors+Club+Member"
+    },
+    {
+      "label": "Terms & Conditions",
+      "href": "https://www.tractorsupply.com/tsc/cms/neighbors-club-terms-and-conditions?cm_sp=footer-_-navigation-_-Neighbors+Club+Member"
+    },
+    {
+      "label": "TSC Credit Card",
+      "href": "https://www.tractorsupply.com/tsc/cms/credit?cmp=A~4~D~J~9~9~ZZZ0~CL~TS~ZZ"
+    },
+    {
+      "label": "Klarna",
+      "href": "https://www.tractorsupply.com/tsc/cms/klarna?cm_sp=footer-_-navigation-_-Klarna+frequently+asked+questions"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://www.tractorsupply.com/tsc/cms/app.html"
+    },
+    {
+      "label": "Privacy policy",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/privacy-policy.html?cm_sp=footer-_-navigation-_-privacy+policy"
+    },
+    {
+      "label": "Your Privacy Choices",
+      "href": "#"
+    },
+    {
+      "label": "Terms and Conditions",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/terms-and-conditions-of-use.html?cm_sp=footer-_-navigation-_-terms+conditions"
+    },
+    {
+      "label": "California Transparency Act",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/about-tsc/california-transparency-act-of-2010.html?cm_sp=footer-_-navigation-_-california+transparency"
+    },
+    {
+      "label": "Legal Notices",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/legal-notices.html?cm_sp=footer-_-navigation-_-legal+notices"
+    },
+    {
+      "label": "Accessibility",
+      "href": "https://www.tractorsupply.com/tsc/cms/accessibility.html"
+    },
+    {
+      "label": "Responsible Disclosure Statement",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/responsible-disclosure-statement.html?cm_sp=footer-_-navigation-_-responsible+disclosure"
+    },
+    {
+      "label": "Surprise (Balance) Medical Billing Disclosure",
+      "href": "https://www.tractorsupply.com/tsc/cms/surprise-billing?cm_sp=footer-_-navigation-_-surprise+billing+disclosure"
+    },
+    {
+      "label": "Transparency in Coverage",
+      "href": "https://transparency-in-coverage.uhc.com/?cm_sp=footer-_-navigation-_-transparency+coverage"
+    },
+    {
+      "label": "Human Rights Policy",
+      "href": "https://www.tractorsupply.com/tsc/cms/human-rights-policy?cm_sp=footer-_-navigation-_-Human+Rights+Policy"
+    },
+    {
+      "label": "Vendor Code of Conduct",
+      "href": "https://www.tractorsupply.com/tsc/cms/vendor-code-of-conduct?cm_sp=footer-_-navigation-_-Vendor+Code+of+Conduct"
+    },
+    {
+      "label": "California Notice of Collection",
+      "href": "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/privacy-policy?cm_sp=footer-_-navigation-_-California+Notice+of+Collection#_Toc189006423"
+    },
+    {
+      "label": "Privacy Requests",
+      "href": "https://privacyportal.tractorsupply.com?cm_sp=footer-_-navigation-_-Privacy+Requests"
+    }
+  ],
+  "links": [
+    "https://www.tractorsupply.com/tsc/catalog/christmas",
+    "https://www.tractorsupply.com/tsc/catalog/pet",
+    "https://www.tractorsupply.com/tsc/catalog/lawn-garden",
+    "https://www.tractorsupply.com/tsc/catalog/truck-automotive",
+    "https://www.tractorsupply.com/tsc/catalog/sporting-goods",
+    "https://www.tractorsupply.com/tsc/catalog/horse",
+    "https://www.tractorsupply.com/tsc/catalog/clothing",
+    "https://www.tractorsupply.com/tsc/catalog/boots-shoes",
+    "https://www.tractorsupply.com/tsc/catalog/livestock",
+    "https://www.tractorsupply.com/tsc/catalog/tools",
+    "https://www.tractorsupply.com/tsc/catalog/poultry",
+    "https://www.tractorsupply.com/tsc/catalog/toys",
+    "https://www.tractorsupply.com/tsc/catalog/heating-cooling",
+    "https://www.tractorsupply.com/tsc/catalog/home-decor-furniture",
+    "https://www.tractorsupply.com/tsc/catalog/fencing-gates",
+    "https://www.tractorsupply.com/tsc/catalog/outdoor-living",
+    "https://www.tractorsupply.com/tsc/catalog/outdoor-power-equipment",
+    "https://www.tractorsupply.com/tsc/catalog/trailers-towing",
+    "https://www.tractorsupply.com/tsc/catalog/farm-ranch",
+    "https://www.tractorsupply.com/tsc/catalog/home-improvement",
+    "https://www.tractorsupply.com/tsc/catalog/pet-animal-pharmacy",
+    "https://www.tractorsupply.com/tsc/catalog/wild-birds-wildlife",
+    "https://www.tractorsupply.com/tsc/catalog/gift-cards-3074457345616710669-1",
+    "https://www.tractorsupply.com/tsc/services",
+    "https://www.tractorsupply.com/tsc/services/propane-refill-Franklin-TN-37069-2314",
+    "https://www.tractorsupply.com/tsc/services/trailer-rental",
+    "https://www.tractorsupply.com/tsc/services/garden-center-Franklin-TN-37069-2314",
+    "https://www.tractorsupply.com/tsc/services/feed-center-Franklin-TN-37069-2314",
+    "https://www.tractorsupply.com/tsc/services/same-day-delivery",
+    "https://www.tractorsupply.com/tsc/services/petvet",
+    "https://www.tractorsupply.com/tsc/services/pet-wash",
+    "https://www.tractorsupply.com/tsc/services/grooming-at-petsense",
+    "https://www.petsense.com/pages/training",
+    "https://www.tractorsupply.com/tsc/category/pet-animal-pharmacy",
+    "https://quote.petted.com/quote/ref=tractor?cm_sp=Navi-_-Pet+L1-_-Insurance",
+    "https://wagwalking.com/partners/tractor-supply?isIntSrch=written",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/null",
+    "https://www.tractorsupply.com/tsc/cms/digital-flyer?cm_sp=Header-_-Shop-_-Weekly+Ad",
+    "https://www.tractorsupply.com/tsc/sale",
+    "https://www.tractorsupply.com/tsc/clearance",
+    "https://www.tractorsupply.com/tsc/whatsnew?cm_sp=Header-_-Shop-_-Whats+New",
+    "https://www.tractorsupply.com/tsc/cms/app?cm_sp=Header-_-Shop-_-Tractor+Supply+App",
+    "https://www.tractorsupply.com/tsc/cms/neighbors-club?cm_sp=Header-_-Shop-_-Neighbors+Club+Guest",
+    "https://www.tractorsupply.com/tsc/myaccount/herobenefits?cm_sp=Header-_-Shop-_-Hometown+Heroes",
+    "https://www.tractorsupply.com/tsc/cms/life-out-here?cm_sp=Header-_-Explore-_-Life+Out+Here",
+    "https://www.tractorsupply.com/tsc/cms/exclusive-brands?cm_sp=Header-_-Shop-_-Exclusive+Brands",
+    "https://www.tractorsupply.com/tsc/brands?cm_sp=Header-_-Shop-_-Top+Brands",
+    "https://tractorsupply.interstatebatteries.com/?cm_sp=Header-_-Shop-_-Battery_Finder",
+    "http://www.ordertree.com/tsc/?cm_sp=Header-_-Shop-_-Parts_Finder",
+    "https://www.reesetowpower.com/tractor-supply/?cm_sp=Header-_-Shop-_-Hitch_Finder",
+    "https://www.tractorsupply.com/tsc/orders?orderlookuppage",
+    "https://www.tractorsupply.com/tsc/cms/credit?cmp=A~H~U~I~6~B~Z1Z0~CL~TS~ZZ",
+    "https://www.tractorsupply.com/tsc/whatsnew",
+    "https://www.petsense.com/",
+    "https://www.tractorsupply.com/tsc/cms/digital-flyer",
+    "https://www.tractorsupply.com/?cm_sp=Header_Nav-Links-Logo",
+    "https://www.google.com/maps/search/?api=1&query=Tractor%20Supply%20Co.%201650%20Denmark%20RD%2CUnion%2CMO%2063084",
+    "https://www.tractorsupply.com/tsc/store_Franklin-TN-37069_2314",
+    "https://www.tractorsupply.com/tsc/cart",
+    "https://www.tractorsupply.com/tsc/category/pet",
+    "https://www.tractorsupply.com/tsc/category/lawn-garden",
+    "https://www.tractorsupply.com/tsc/category/truck-automotive",
+    "https://www.tractorsupply.com/tsc/category/sporting-goods",
+    "https://www.tractorsupply.com/tsc/category/horse",
+    "https://www.tractorsupply.com/tsc/category/clothing",
+    "https://www.tractorsupply.com/tsc/category/boots-shoes",
+    "https://www.tractorsupply.com/tsc/category/livestock",
+    "https://www.tractorsupply.com/tsc/category/tools",
+    "https://www.tractorsupply.com/tsc/category/poultry",
+    "https://www.tractorsupply.com/tsc/category/toys",
+    "https://www.tractorsupply.com/tsc/category/heating-cooling",
+    "https://www.tractorsupply.com/tsc/category/home-decor-furniture",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/vendor-center",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/potential-vendor-partners",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/logistics-information",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/edi-guidelines",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/vendor-compliance-policies",
+    "http://tsco.traversesystems.com/#/login",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/supplier-opportunity-development",
+    "https://www.tractorsupply.com/tsc/customer-solutions?cm_sp=footer-_-navigation-_-return+policy#ProductReturns",
+    "https://www.tractorsupply.com/tsc/customer-solutions?cm_sp=footer-_-navigation-_-shipping+options#DeliveryOptions",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/tax-exemption",
+    "https://www.tractorsupply.com/tsc/customer-solutions?cm_sp=footer-_-navigation-_-frequently+asked+questions#CustomerFAQ",
+    "https://www.tractorsupply.com/tsc/customer-solutions?cm_sp=footer-_-navigation-_-customer+solutions#contact",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/recall-notices.html?cm_sp=footer-_-navigation-_-recall+notices",
+    "https://corporate.tractorsupply.com/company-overview/company-profile/default.aspx?cm_sp=footer-_-navigation-_-about+us",
+    "https://ir.tractorsupply.com/CorporateProfile?cm_sp=footer-_-navigation-_-investor+relations",
+    "https://corporate.tractorsupply.com/stewardship/overview/default.aspx",
+    "https://ir.tractorsupply.com/Peer?cm_sp=footer-_-navigation-_-community+involvement",
+    "https://www.tractorsupply.com/tsc/cms/military?cm_sp=footer-_-navigation-_-military+support",
+    "https://www.tractorsupply.com/a/pt/index?cm_sp=footer-_-navigation-_-product+catalog",
+    "https://www.tractorsupply.com/tsc/store-locator",
+    "https://tractorsupply.com/tsc/cms/accreditation",
+    "https://www.tractorsupply.careers/?utm_source=corpsite&utm_campaign=TSC_Shop&cm_sp=footer-_-tsc+careers",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/about-tsc/sponsorships?cm_sp=footer-_-navigation-_-tsc+sponsorships",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/affiliate-program?cm_sp=footer-_-navigation-_-affiliate+program",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/potential-vendor-partners?cm_sp=footer-_-navigation-_-potential+vendor+partners",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/vendor-center?cm_sp=footer-_-navigation-_-vendor+center",
+    "https://www.tractorsupplymedianetwork.com/",
+    "https://www.tractorsupply.com/tsc/cms/neighbors-club",
+    "https://www.tractorsupply.com/AccountDashboardView?catalogId=10051&langId=&storeId=10151&topNav=nCOfferReward?cm_sp=footer-_-navigation-_-Neighbors+Club+Member",
+    "https://www.tractorsupply.com/tsc/myaccount/herobenefits?cm_sp=footer-_-navigation-_-Hometown+Heroes",
+    "https://www.tractorsupply.com/tsc/cms/neighbors-club-faq?cm_sp=footer-_-navigation-_-Neighbors+Club+Member",
+    "https://www.tractorsupply.com/tsc/cms/neighbors-club-terms-and-conditions?cm_sp=footer-_-navigation-_-Neighbors+Club+Member",
+    "https://www.tractorsupply.com/tsc/cms/credit?cmp=A~4~D~J~9~9~ZZZ0~CL~TS~ZZ",
+    "https://www.tractorsupply.com/tsc/cms/klarna?cm_sp=footer-_-navigation-_-Klarna+frequently+asked+questions",
+    "https://www.facebook.com/TractorSupplyCo?cm_sp=footer-_-social+icons-_-facebook",
+    "https://www.pinterest.com/tractorsupplyco?cm_sp=footer-_-social+icons-_-pinterest",
+    "https://instagram.com/tractorsupply?cm_sp=footer-_-social+icons-_-instagram",
+    "https://www.youtube.com/user/TSCTractorSupply?cm_sp=footer-_-social+icons-_-youtube",
+    "https://www.tiktok.com/@tractorsupply?cm_sp=footer-_-social+icons-_-tiktok",
+    "https://www.tractorsupply.com/tsc/cms/app.html",
+    "https://apps.apple.com/us/app/id1502197298",
+    "https://play.google.com/store/apps/details?id=com.consumerapp_v1",
+    "http://127.0.0.1:8792/tsc/cms/policies-information/vendor-information/vendor-center/",
+    "tel:(877) 718-6750",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/privacy-policy.html?cm_sp=footer-_-navigation-_-privacy+policy",
+    "http://127.0.0.1:8792/tsc/cms/policies-information/vendor-information/vendor-center/#",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/terms-and-conditions-of-use.html?cm_sp=footer-_-navigation-_-terms+conditions",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/about-tsc/california-transparency-act-of-2010.html?cm_sp=footer-_-navigation-_-california+transparency",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/legal-notices.html?cm_sp=footer-_-navigation-_-legal+notices",
+    "https://www.tractorsupply.com/tsc/cms/accessibility.html",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/responsible-disclosure-statement.html?cm_sp=footer-_-navigation-_-responsible+disclosure",
+    "https://www.tractorsupply.com/tsc/cms/surprise-billing?cm_sp=footer-_-navigation-_-surprise+billing+disclosure",
+    "https://transparency-in-coverage.uhc.com/?cm_sp=footer-_-navigation-_-transparency+coverage",
+    "https://www.tractorsupply.com/tsc/cms/human-rights-policy?cm_sp=footer-_-navigation-_-Human+Rights+Policy",
+    "https://www.tractorsupply.com/tsc/cms/vendor-code-of-conduct?cm_sp=footer-_-navigation-_-Vendor+Code+of+Conduct",
+    "https://www.tractorsupply.com/tsc/cms/policies-information/customer-solutions/privacy-policy?cm_sp=footer-_-navigation-_-California+Notice+of+Collection#_Toc189006423",
+    "https://privacyportal.tractorsupply.com/?cm_sp=footer-_-navigation-_-Privacy+Requests",
+    "https://privacyportal.tractorsupply.com/",
+    "https://www.onetrust.com/solutions/consent-and-preferences/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.tractorsupply.com/tsc/cms/policies-information/vendor-information/vendor-center/_jcr_content/root/container/image.coreimg.90.1600.jpeg/1678811555698/2023-tsc-lp-vendor-center-hero-d.jpeg",
+        "alt": "Supplier Diversity",
+        "w": 1440,
+        "h": 450
+      },
+      {
+        "src": "https://cdn.cookielaw.org/logos/23f1a86a-46fc-4d53-ad29-8232996a5f0d/019481ae-1117-7fb9-a4fe-dfc0a97e0367/a99f0570-dac8-4a98-8aae-cc614a2f822f/TSC_Primary_Logo.jpg",
+        "alt": "Company Logo",
+        "w": 148,
+        "h": 36
+      },
+      {
+        "src": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+        "alt": "Powered by Onetrust",
+        "w": 568,
+        "h": 53
+      }
+    ],
+    "allImgCount": 5,
+    "cssBackgrounds": [],
+    "modals": [
+      "Opt-Out Request HonoredYour Privacy ChoicesWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. You can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience on the site and the services we are able to offer. If you wish to exercise your right to opt out of the sale or sharing of your personal information for targeting advertising, please toggle off “Sale and Sharing/Targeting Advertising Cookies” below. To submit a request to exercise your other privacy rights, please use the Privacy Request Form. Privacy Request FormPrivacy Policy Manage Cookies PreferenceSale and Sharing/Targeted Advertising Cookies Sale and Sharing/Targeted Advertising Cookies You can opt-out of the sale and sharing of your personal information for targeted advertising by switching off the toggle on the right.Targeting and Marketing Cookies Switch Label Targeting cookies may be set through our Sites and Services (as defined in the Privacy Policy), by our advertising partners to deliver content, including ads, that are relevant to your interests across your devices, based on how you interact with our advertisements or content. They may be used by our advertising partners to build a profile of your interests and to show you relevant ads on other sites. They do not store directly personal information but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.Social Media Cookies Switch Label These trackers are set by a range of social media partners that we have added to the website. They are capable of tracking your browser across other sites and building up a profile of your interests. This may impact the content and messages you see on other websites you visit. Analytics Cookies (Partner) Switch Label These cookies allow our third-party analytics partners to track information about your usage of the Sites and Services (as defined in the Privacy Policy). These third-party analytics partners may obtain information about how visitors use our Sites and Services, which site or page the user came from, the number of each user’s visits and how long a user stays on the Sites and Services. These third-party analytics partners may use the information for their own purposes.Strictly Necessary CookiesAlways ActiveThese cookies are required for the operation of Tractor Supply Sites and Services (as defined in the Privacy Policy). These cookies do not gather information about you for marketing purposes.Functional Cookies Functional Cookies These cookies are used to recognize you when you return to Tractor Supply Sites and Services (as defined in the Privacy Policy). They remember the choices you make (such as your username, or the region you are in) and the changes you make to text size, fonts and other features you can customize. While these cookies can be disabled, this may result in less functionality during your use of our Sites and Services.Analytics Cookies Analytics Cookies These cookies allow us and our analytics service providers/processors to count visits and traffic sources, or test new features, so that we can measure and improve the performance of our Sites and Services (as defined in the Privacy Policy), including as part of our analytics practices to improve the content offered. They help us understand how visitors use our Sites and Services, which site or page the user came from, the number of each user’s visits and how long a user stays on the Sites and Services.Back ButtonCookie List Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label Confirm my choices"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--tsc-bright-red": "#db0025",
+    "--tsc-deep-red": "#b5121b",
+    "--tsc-deep-black": "#000",
+    "--tsc-text-black": "#222",
+    "--tsc-dark-gray": "gray",
+    "--tsc-medium-gray": "#ccc",
+    "--tsc-light-gray": "#f3f3f3f3",
+    "--tsc-white": "#fff",
+    "--tsc-green": "#649430",
+    "--tsc-blue": "#005ebd",
+    "--tsc-star-gold": "#e87214",
+    "--breakpoint-xs": "0",
+    "--breakpoint-sm": "576px",
+    "--breakpoint-md": "768px",
+    "--breakpoint-lg": "992px",
+    "--breakpoint-xl": "1200px",
+    "--font-family-roboto": "\"Roboto\",sans-serif",
+    "--font-roboto-slab": "\"Roboto-Slab\",serif",
+    "--font-xs": ".688rem",
+    "--font-xsm": ".75rem",
+    "--font-sm": ".875rem",
+    "--font-md": "1rem",
+    "--font-md-lg": "1.125rem",
+    "--font-lg-1": "1.25rem",
+    "--font-lg": "1.5rem",
+    "--font-xl": "1.75rem",
+    "--font-xxl": "3rem",
+    "--font-italic": "italic",
+    "--font-normal": "400",
+    "--font-bold": "700",
+    "--dot-size": "15px",
+    "--dot-color": "#a02817",
+    "--dot-fade-color": "lightgray",
+    "--dot-gap": "10px",
+    "--wave-height": "15px",
+    "--tsc-roboto": "Roboto, Roboto Fallback",
+    "--tsc-zilla": "Zilla Slab, Zilla Slab Fallback",
+    "--text-input-bg-color": "#f9f6f2",
+    "--chat-response-background-color": "#ffffff",
+    "--tsc-e3e3e3": "#e3e3e3",
+    "--tsc-f5f5f5": "#f5f5f5"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 8,
+    "mainTextLen": 10533,
+    "realImageCount": 3,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage"
+  },
+  "dynamic": {
+    "endpoints": [],
+    "thirdPartyScriptHosts": [],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [
+      {
+        "action": "http://127.0.0.1:8792/tsc/cms/policies-information/vendor-information/vendor-center/",
+        "hasAction": false,
+        "method": "get",
+        "sameOrigin": true,
+        "fieldCount": 3,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 2,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/catalog/christmas"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/pet"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/lawn-garden"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/truck-automotive"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/sporting-goods"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/horse"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/clothing"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/boots-shoes"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/livestock"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/tools"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/poultry"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/toys"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/heating-cooling"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "https://www.tractorsupply.com/tsc/category/home-decor-furniture"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 0,
+      "thirdPartyScriptHosts": 0,
+      "inlineDataBlobs": 0,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/tsc-cms-policies-information-vendor-information-vendor-center.png",
+  "renderedHtml": "pages/tsc-cms-policies-information-vendor-information-vendor-center.html"
+}
