@@ -89,3 +89,6 @@ Where the source has no `<h1>` the first heading is authored as `<h1>` (same loo
 gate at 1440: 49.5% → 31.1% → 24.0% → 13.6% pixel, height 9 px. AI readability code 100% on all four.
 Named deviation: the extractor/builder pair replaces the replica prototype step for these pages
 (sibling-tier delivery without per-page prototypes), under the owner's "EDS now, parity later" call.
+Content pages published live. Gate at 1440: credit 13.6% (Δh 9px); siblings after one or two fix
+rounds: holiday 54%, hometownheroes 30%, vendor-center 41%: logged as debt with the homepage's
+360/parity items. 18 internal links localized; /new re-verified (22 of 22 sections).

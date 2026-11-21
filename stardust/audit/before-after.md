@@ -48,3 +48,19 @@ Optel data and kept local until TSC clears publishing them.
 - JSON-LD (Organization, WebSite with SearchAction, Store) and product names server-rendered.
 - 360 px gate and the content-diff residuals of the homepage prototype (logged debt).
 - Content pages (credit, holiday, hometownheroes, vendor-center): next.
+
+## Content pages (2026-11-21)
+
+Live: `/tsc/cms/credit`, `/tsc/cms/holiday`, `/tsc/cms/hometownheroes`,
+`/tsc/cms/policies-information/vendor-information/vendor-center` on `main--tsc--aemxsc.aem.live`.
+These pages are already server-rendered AEM Sites pages on tractorsupply.com, so the gain is
+authoring and performance, not crawlability.
+
+| Page | Pixel diff at 1440 (bar 10%) | Height Δ | AI readability (code) |
+|---|---|---|---|
+| credit (archetype) | 13.6% | 9 px | 100% |
+| holiday | 54% (first pass) | 590 px | 100% (strict 61%: Target product lists) |
+| hometownheroes | 30% (first pass) | 305 px | 100% |
+| vendor-center | 41% (first pass) | 155 px | 100% |
+
+Internal links between migrated pages, nav and footer now stay on the new origin (18 localized).
