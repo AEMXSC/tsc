@@ -1,7 +1,7 @@
 {
  "meta": {
   "domain": "www.tractorsupply.com",
-  "path": " (content pages: /tsc/cms and /tsc/services, 465 paths)",
+  "path": " (AEM content pages: 460 under /tsc/cms and /tsc/services, 5 others; not the homepage)",
   "start": "2026-10-21T23:00:01.012Z",
   "end": "2026-11-20T21:00:22.541Z",
   "views": 2447200,
