@@ -1,9 +1,9 @@
 {
   "_provenance": {
-    "writtenBy": "stardust:extract",
-    "writtenAt": "2026-11-21T09:58:21.031Z",
-    "stardustVersion": "0.38.6",
-    "notes": "bounded --pages extract against the local source snapshot (direction.md D1); url = live URL, sourceUrl = served snapshot"
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-11-21T10:59:55Z",
+    "notes": "bounded --pages extract against the local source snapshot (direction.md D1); url = live URL, sourceUrl = served snapshot",
+    "stardustVersion": "0.38.6"
   },
   "site": {
     "originUrl": "https://www.tractorsupply.com",
@@ -30,18 +30,31 @@
       "sourceUrl": "http://127.0.0.1:8792/",
       "title": "For Life Out Here | Tractor Supply Co.",
       "type": "landing",
-      "status": "extracted",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
           "at": "2026-11-21T09:58:21.031Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-21T10:36:47Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-21T10:36:48Z",
+          "approvedBy": "owner-debt"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-21T10:59:55Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/index.json",
-      "prototypePath": null,
-      "migratedPath": null
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": "content/index.html"
     },
     {
       "slug": "tsc-cms-credit",

@@ -1,9 +1,9 @@
 {
   "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
-  "url": "http://127.0.0.1:8791/index-proposed.html",
+  "url": "https://main--tsc--aemxsc.aem.page/",
   "width": 1440,
   "vh": 900,
-  "height": 7436,
+  "height": 7431,
   "chunks": 9,
   "denialCheck": "ok",
   "fontsFailed": [],
@@ -12,5 +12,5 @@
     "count": 1,
     "late": 0
   },
-  "at": "2026-11-21T10:31:26.382Z"
+  "at": "2026-11-21T10:58:42.291Z"
 }

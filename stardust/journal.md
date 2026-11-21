@@ -42,3 +42,25 @@ PRODUCT.md, DESIGN.md and DESIGN.json synthesized from the capture and the censu
 brand red #a02817, 10px cards, 100px pills, 1440 shell). The inconsistency register is empty, so this is a pure
 replica. Dynamics triaged by hand (D2): homepage AEM sections become content blocks; Target/HCL product
 carousels, trending-locally and retail media are captured-state; search, cart, store and sign-in link out.
+
+## recreate — homepage prototype, generator-built from the capture (2026-11-21)
+
+`stardust/replica/tools/build-home.mjs` (+ `home-sections.mjs`, `home-lower.mjs`) renders
+`stardust/prototypes/index-proposed.html` from the capture JSON: verbatim strings and hrefs, clean
+markup, CSS lifted from computed styles. Named deviation: the authoring generator and `pos-diff.mjs`
+(text-anchored position diff; `anchor.mjs` sees only the footer because TSC sections are not landmarks).
+
+## source-fidelity-gate — 1440 pixel pass, content parity logged as debt (2026-11-21)
+
+Prototype: 21.1% → 15.1% → 8.19% pixel, height +2px. Content-diff 278 red (button vs link CTAs,
+card heading split, responsive footer duplicates, hidden carousel icons); 360 gate not run.
+Owner decision: take the desktop-passed prototype to EDS now, come back for parity and mobile.
+
+## handoff — homepage live on EDS (2026-11-21)
+
+Blocks: benefits, hero-zone, tiles, banner, product-carousel, promo-card, store-services; header and
+footer from authored /nav and /footer. 35 editorial images rehosted to DA media (8 Dynamic Media
+images read from the browser's network log of the snapshot render: the DM path is Akamai-protected
+for direct fetches). Product carousels read `/data/products.json` (captured-state sheet; Target/HCL
+later). Published-origin gate at 1440: **7.03% pixel, height Δ7px: PASS**. AI readability code 100%
+(product-carousel excluded as runtime data; strict 51%). Live: https://main--tsc--aemxsc.aem.live/

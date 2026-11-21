@@ -5,3 +5,7 @@
 {"ts":"2026-11-21T10:01:27Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"bounded-single synthesis; register empty; dynamics curated (D2)"}
 {"ts":"2026-11-21T10:19:30Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"index archetype, build-home generator"}
 {"ts":"2026-11-21T10:19:30Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"index 1440 iter1"}
+{"ts":"2026-11-21T10:36:47Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"index 1440: pixel 8.19% PASS, height +2px PASS; content-diff 278 red (role swap button/link 86, card heading split 45, footer responsive duplicates ~90, hidden carousel icons ~30), clip 40; 360 gate NOT RUN. Owner decision 2026-11-21: proceed to EDS, residuals logged as debt"}
+{"ts":"2026-11-21T10:59:55Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"index prototype via build-home generator"}
+{"ts":"2026-11-21T10:59:55Z","skill":"stardust:replica","phase":"handoff","event":"start"}
+{"ts":"2026-11-21T10:59:55Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"index live; published gate 1440 7.03%/Δ7px PASS; ai-readability code 100 (product-carousel excluded)"}
