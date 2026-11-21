@@ -18,3 +18,8 @@ Trace*.json
 # Playwright / a11y test artifacts
 playwright-report/
 test-results/
+
+# >>> stardust
+.env
+.env.*
+# <<< stardust

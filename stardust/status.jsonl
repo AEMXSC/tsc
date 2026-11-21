@@ -1,0 +1,2 @@
+{"ts":"2026-11-21T09:21:34Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"bounded --pages home + 4 content pages; STARDUST_STEALTH=0 (no bot evasion)"}
+{"ts":"2026-11-21T09:24:49Z","skill":"stardust:replica","phase":"extract","event":"blocked","detail":"Akamai 403 (edge signature) on entry page to honest headless Chrome, STARDUST_STEALTH=0; no stealth/headed escalation by policy; live crawl stopped"}
