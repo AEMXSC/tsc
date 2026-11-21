@@ -207,3 +207,53 @@ main .section:empty {
     margin-top: 20px;
   }
 }
+
+/* content pages (Template: content) — TSC LOB panels */
+body.content main {
+  padding: 0 8px;
+}
+
+body.content main > .section {
+  margin-top: 16px;
+}
+
+main .section:is(.panel, .panel-dark, .panel-green, .panel-peach, .panel-teal) {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  color: var(--ink);
+  font: 400 14px/18px var(--font-head);
+}
+
+main .section.panel { background: #fbf7f3; }
+main .section.panel-green { background: #dfebc5; }
+main .section.panel-peach { background: #fff2df; }
+main .section.panel-teal { background: #dcf1ef; }
+
+main .section.panel-dark {
+  border-radius: 10px;
+  background: #000;
+}
+
+main .section.panel-dark h2 {
+  color: #fff;
+}
+
+body.content main :is(h1, h2) {
+  color: var(--ink);
+  font: 700 24px/30px var(--font-head);
+}
+
+main .section.content-legal h3 {
+  margin: 16px 0 8px;
+  color: var(--ink);
+  font: 700 16px/19.2px var(--font-body);
+}
+
+main .section.content-legal p {
+  margin: 14px 0;
+  color: var(--ink);
+  font: 400 14px/18px var(--font-body);
+}
