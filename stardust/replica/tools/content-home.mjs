@@ -95,8 +95,15 @@ export function homeSections() {
   ];
 }
 
+// The homepage runs the cohort experiment: 90% get /new (challenger), 10% keep this page (control).
+// Only the homepage carries these rows; /new reuses homeSections() without them.
+const EXPERIMENT = [['Experiment', 'homepage-cohorts'], ['Experiment Variants', '/new'], ['Experiment Split', '90'], ['Experiment Status', 'Active']];
+
 export default function homeDoc() {
-  return homeSections().join('\n');
+  const s = homeSections();
+  const rows = EXPERIMENT.map(([k, v]) => `<div><div>${k}</div><div>${v}</div></div>`).join('');
+  s[s.length - 1] = s[s.length - 1].replace('<div class="metadata">', `<div class="metadata">${rows}`);
+  return s.join('\n');
 }
 
 export { slug };

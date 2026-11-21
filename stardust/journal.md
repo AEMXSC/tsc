@@ -92,3 +92,14 @@ Named deviation: the extractor/builder pair replaces the replica prototype step 
 Content pages published live. Gate at 1440: credit 13.6% (Δh 9px); siblings after one or two fix
 rounds: holiday 54%, hometownheroes 30%, vendor-center 41%: logged as debt with the homepage's
 360/parity items. 18 internal links localized; /new re-verified (22 of 22 sections).
+
+## cohorts — experiment live on the homepage (2026-11-21)
+
+Owner go-ahead. `/new` published (noindex, canonical /), then the homepage published with
+`Experiment: homepage-cohorts`, `Experiment Variants: /new`, `Experiment Split: 90`,
+`Experiment Status: Active` (rows added only in `homeDoc()`, so `/new` never carries them).
+Checked on aem.live: `?experiment=homepage-cohorts/control` serves the original (22 sections,
+cohort none, plugin split 0.1 control); `challenger-1&cohort=paid-search` keeps the URL at / and
+shows the paid-search hero. verify.js (live control vs live /new): ok. /new Lighthouse mobile 100,
+LCP 1.7 s vs 1.4 s on / (challenger also fetches /new). Rollback: set `Experiment Status` to off
+on the homepage metadata and publish; code changes last.
