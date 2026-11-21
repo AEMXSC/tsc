@@ -265,3 +265,15 @@ main .section.content-legal p {
     gap: 16px;
   }
 }
+
+/* content pages: standalone pictures scale to the page, centred (hometownheroes benefits chart) */
+body.content main .default-content-wrapper picture img {
+  width: 100%;
+  max-width: 1241px;
+  margin: 0 auto;
+}
+
+body.content main > .section:first-child:not([class*="panel"]) h1 {
+  font: 700 28px/52px var(--font-head);
+  text-align: center;
+}

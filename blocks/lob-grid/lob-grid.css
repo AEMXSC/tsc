@@ -128,3 +128,12 @@
   .lob-grid.cols-6 > div { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .lob-grid.hero > div { grid-template-columns: 1042fr 313fr; }
 }
+
+/* partner logo walls (teal panel): fixed 240px tiles, centred rows */
+@media (width >= 900px) {
+  .section.panel-teal .lob-grid > div {
+    grid-template-columns: repeat(auto-fit, 240px);
+    justify-content: center;
+    gap: 16px;
+  }
+}
