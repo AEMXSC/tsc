@@ -36,6 +36,7 @@ export default {
     social: { label: 'Social: inspiration', sub: 'Life Out Here stories and seasonal projects' },
     weather: { label: 'Weather-driven: get ready', sub: 'Heat, generators and propane refill at your store' },
     member: { label: 'Neighbor\'s Club member', sub: 'Rewards and reorder first' },
+    cardholder: { label: 'TSC cardmember: the card first', sub: 'Manage account and payment, cardmember offers' },
     returning: { label: 'Returning visitor', sub: 'Pick up the interest, local store services' },
     mobile: { label: 'Mobile: quick tasks', sub: 'Store, order status, weekly ad, shorter page' },
   },
@@ -71,8 +72,18 @@ export default {
       id: 'member', label: 'Signed-in Neighbor\'s Club member', experience: 'member',
       when: { signedIn: true },
       // not in Optel: views that click sign-in or rewards today are recognised on their next visit
-      model: { click: 'logon|sign in|rewards|neighbors-club' },
+      // (TSC's own controls: /tsc/auth, the header profile button, account, orders, reward points)
+      model: { click: 'logon|sign in|rewards|neighbors-club|/tsc/auth|AccountDashboardView|/tsc/orders|profile-(mobile-)?(primary|secondary)-text|rewardPointText' },
       goal: { click: 'reorder|buy it again|rewards|add to cart' },
+    },
+    {
+      id: 'cardholder', label: 'TSC credit cardmember', experience: 'cardholder', intent: 'memory',
+      // on this site: the credit center is the visitor's main interest (pages visited)
+      when: { interest: ['credit'] },
+      // not in Optel: views that open the card account today (Citi servicing) are recognised next visit
+      model: { click: 'citiretailservices\\.citibankonline' },
+      goal: { click: 'manage account|make payment|citibankonline|offer' },
+      goalLabel: 'manage the card or open a cardmember offer',
     },
     {
       id: 'returning', label: 'Back with an interest', experience: 'returning', intent: 'memory',
@@ -93,6 +104,7 @@ export default {
     ['From a weather site', { ref: 'weather.com' }],
     ['A personal AI agent', { agent: 'chatgpt-agent' }],
     ['Neighbor\'s Club member', {}, { visits: 3, signedIn: true }],
+    ['TSC cardmember', {}, { visits: 3, interests: { credit: 2 } }],
     ['Back, read about chicks', {}, { visits: 2, interests: { poultry: 3 } }],
     ['First visit on a phone', { cohort: 'mobile' }],
   ],

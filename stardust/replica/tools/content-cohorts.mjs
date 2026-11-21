@@ -30,8 +30,9 @@ const INSIGHTS = {
   email: 'Email visitors are the most engaged entry group: 24% click nothing (42% across all views) and 32% go on to another page. Continue the emailed offer.',
   social: 'Social visitors leave without a click more often than any other group: 68% click nothing and 7% go on. Lead with inspiration.',
   weather: 'Weather-site visitors open storm preparedness first: the storm banner, then flashlights and lanterns (small group, 114 sampled views).',
-  member: "Members go to Neighbor's Club, its FAQ and their account first (17 sampled views: directional). Measured across the site, 3.6% of views click sign-in, account, orders or reward points: the 0.1% for this rule is a modelled estimate.",
-  returning: "Returning customers are many more than this rule's modelled 0.9%. Where the cookie banner applies, 45% of visits arrive with it already answered (a device seen before), and 18% of views show a known customer: card account 6%, sign-in or orders 4%, email 3%, the TSC app 2%. This rule only counts visitors back with a remembered interest.",
+  member: 'Members go to their account (34%), sign-in (25%) and the credit center (15%) first. Measured across the site, 3.6% of views click sign-in, account, orders or reward points.',
+  cardholder: 'TSC cardmembers are a group Optel can see: 6.1% of views open the TSC credit card account (Citi servicing), the top link on phones (7%) and for visitors no other rule matches. Their next step is card servicing or the credit center.',
+  returning: "Returning customers are many more than this rule's 0.4%, which only counts visitors back with a remembered interest that no earlier group takes. Where the cookie banner applies, 45% of visits arrive with it already answered (a device seen before), and 18% of views show a known customer: card account 6%, sign-in or orders 4%, email 3%, the TSC app 2%.",
   mobile: 'On phones the top links are the TSC credit card account (7%) and PetVet clinic pricing (5%), then the menu and search. One in five phone views (20%) shows a known customer, so "first visit on a phone" is an upper bound.',
   agent: 'Personal AI agents need facts as text, nothing behind carousels or hover.',
 };
@@ -66,12 +67,30 @@ function bodyHtml(body) {
   return `<ul>${pairs.map(([, label, p]) => `<li><a href="${LIVE}${esc(p)}">${esc(label.trim())}</a></li>`).join('')}</ul>`;
 }
 
+// Heroes authored in DA, with no Content Fragment variation yet. Copy and links are verbatim from
+// tractorsupply.com/tsc/cms/credit (captured Nov 20, 2026).
+const AUTHORED = [{
+  name: 'cardholder',
+  fields: Object.entries({
+    eyebrow: 'TSC Credit Card',
+    title: 'Already a cardmember?',
+    body: '5% in Rewards every day at TSC. Financing available up to 36 months. Top tier status: Preferred Plus Neighbor.',
+    ctaLabel: 'Manage Account & Make Payment',
+    ctaUrl: 'https://citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action?siteId=PLCN_TRACTORSUPPLY&cmp=A~H~U~I~6~B~Z1Z0~CL~TS~ZZ#signon',
+    secondaryLabel: 'Exclusive Offers',
+    secondaryUrl: '/tsc/cms/credit#creditOffers',
+  }).map(([name, value]) => ({ name, values: [value] })),
+}];
+
+// fragment URLs are tractorsupply.com paths; an authored one may already be absolute (card servicing)
+const abs = (u) => (/^https?:\/\//.test(u || '') ? u : `${LIVE}${u}`);
+
 function cohortHero(v) {
   const f = fields(v);
   const id = v.name;
   const text = `<p>${esc(f.eyebrow)}</p><h2>${esc(f.title)}</h2>${bodyHtml(f.body)}`
-    + `<p><strong><a href="${LIVE}${esc(f.ctaUrl)}">${esc(f.ctaLabel)}</a></strong></p>`
-    + (f.secondaryLabel ? `<p><em><a href="${LIVE}${esc(f.secondaryUrl)}">${esc(f.secondaryLabel)}</a></em></p>` : '');
+    + `<p><strong><a href="${esc(abs(f.ctaUrl))}">${esc(f.ctaLabel)}</a></strong></p>`
+    + (f.secondaryLabel ? `<p><em><a href="${esc(abs(f.secondaryUrl))}">${esc(f.secondaryLabel)}</a></em></p>` : '');
   const tiles = tilesFor(id);
   const rows = [[text]];
   if (tiles) rows.push([tiles]);
@@ -83,9 +102,9 @@ export default function cohortDoc() {
   s[0] = withMeta(s[0], [['Hide For', 'member'], ['Insight', 'Members are already signed in: the sign-in benefits band is for guests.']]);
   s[1] = withMeta(s[1], [['Slot', 'hero'], ['Cohorts', 'default']]);
   s[3] = withMeta(s[3], [['Hide For', 'mobile, agent'], ['Insight', 'Sponsored banners push the first task below the fold on a phone.']]);
-  s[19] = withMeta(s[19], [['Promote', 'weather, returning'], ['Insight', 'Returning visitors open credit and PetVet clinic services among their first clicks.']]);
+  s[19] = withMeta(s[19], [['Promote', 'weather, returning'], ['Insight', 'Returning visitors open PetVet clinic pricing (23%) and the store locator (11%) among their first clicks.']]);
   const meta = s.pop();
-  const heroes = variations.map(cohortHero);
+  const heroes = [...variations, ...AUTHORED].map(cohortHero);
   const doc = [...s.slice(0, 2), ...heroes, ...s.slice(2)];
   doc.push(meta.replace("['Robots', 'noindex, nofollow']", '').replace(
     '<div><div>Robots</div><div>noindex, nofollow</div></div>',

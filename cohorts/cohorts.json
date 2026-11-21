@@ -596,18 +596,25 @@
      "label": "6 · Signed-in Neighbor's Club member",
      "sub": "",
      "signal": "memory",
-     "views": 1700
+     "views": 34000
+    },
+    {
+     "id": "r:cardholder",
+     "label": "7 · TSC credit cardmember",
+     "sub": "",
+     "signal": "memory",
+     "views": 85500
     },
     {
      "id": "r:returning",
-     "label": "7 · Back with an interest",
+     "label": "8 · Back with an interest",
      "sub": "",
      "signal": "memory",
-     "views": 22100
+     "views": 9400
     },
     {
      "id": "r:mobile",
-     "label": "8 · First visit on a phone",
+     "label": "9 · First visit on a phone",
      "sub": "",
      "signal": "device",
      "views": 922700
@@ -617,7 +624,7 @@
      "label": "No rule matched",
      "sub": "Original page",
      "signal": "none",
-     "views": 938500
+     "views": 833400
     }
    ]
   },
@@ -658,13 +665,19 @@
      "id": "x:member",
      "label": "Neighbor's Club member",
      "sub": "Rewards and reorder first",
-     "views": 1700
+     "views": 34000
+    },
+    {
+     "id": "x:cardholder",
+     "label": "TSC cardmember: the card first",
+     "sub": "Manage account and payment, cardmember offers",
+     "views": 85500
     },
     {
      "id": "x:returning",
      "label": "Returning visitor",
      "sub": "Pick up the interest, local store services",
-     "views": 22100
+     "views": 9400
     },
     {
      "id": "x:mobile",
@@ -676,7 +689,7 @@
      "id": "x:default",
      "label": "Original homepage",
      "sub": "Unchanged: the same page as the holdout",
-     "views": 938500
+     "views": 833400
     }
    ]
   }
@@ -713,7 +726,7 @@
    "s": "e:internal",
    "t": "d:desktop",
    "signal": "none",
-   "views": 414100,
+   "views": 331600,
    "rules": [
     "none"
    ]
@@ -722,7 +735,7 @@
    "s": "d:desktop",
    "t": "r:none",
    "signal": "none",
-   "views": 938500,
+   "views": 833400,
    "rules": [
     "none"
    ]
@@ -731,7 +744,7 @@
    "s": "r:none",
    "t": "x:default",
    "signal": "none",
-   "views": 938500,
+   "views": 833400,
    "rules": [
     "none"
    ]
@@ -768,7 +781,7 @@
    "s": "e:direct",
    "t": "d:desktop",
    "signal": "none",
-   "views": 464400,
+   "views": 456400,
    "rules": [
     "none"
    ]
@@ -777,7 +790,7 @@
    "s": "e:search",
    "t": "d:desktop",
    "signal": "none",
-   "views": 50600,
+   "views": 36200,
    "rules": [
     "none"
    ]
@@ -834,6 +847,34 @@
    "views": 127300,
    "rules": [
     "mobile"
+   ]
+  },
+  {
+   "s": "e:internal",
+   "t": "d:desktop",
+   "signal": "memory",
+   "views": 84000,
+   "rules": [
+    "cardholder",
+    "member"
+   ]
+  },
+  {
+   "s": "d:desktop",
+   "t": "r:cardholder",
+   "signal": "memory",
+   "views": 85500,
+   "rules": [
+    "cardholder"
+   ]
+  },
+  {
+   "s": "r:cardholder",
+   "t": "x:cardholder",
+   "signal": "memory",
+   "views": 85500,
+   "rules": [
+    "cardholder"
    ]
   },
   {
@@ -903,6 +944,35 @@
    ]
   },
   {
+   "s": "e:search",
+   "t": "d:desktop",
+   "signal": "memory",
+   "views": 31200,
+   "rules": [
+    "member",
+    "cardholder",
+    "returning"
+   ]
+  },
+  {
+   "s": "d:desktop",
+   "t": "r:member",
+   "signal": "memory",
+   "views": 34000,
+   "rules": [
+    "member"
+   ]
+  },
+  {
+   "s": "r:member",
+   "t": "x:member",
+   "signal": "memory",
+   "views": 34000,
+   "rules": [
+    "member"
+   ]
+  },
+  {
    "s": "e:referral",
    "t": "d:mobile",
    "signal": "device",
@@ -930,39 +1000,12 @@
    ]
   },
   {
-   "s": "e:search",
-   "t": "d:desktop",
-   "signal": "memory",
-   "views": 16800,
-   "rules": [
-    "returning",
-    "member"
-   ]
-  },
-  {
-   "s": "d:desktop",
-   "t": "r:returning",
-   "signal": "memory",
-   "views": 22100,
-   "rules": [
-    "returning"
-   ]
-  },
-  {
-   "s": "r:returning",
-   "t": "x:returning",
-   "signal": "memory",
-   "views": 22100,
-   "rules": [
-    "returning"
-   ]
-  },
-  {
    "s": "e:direct",
    "t": "d:desktop",
    "signal": "memory",
-   "views": 4700,
+   "views": 12700,
    "rules": [
+    "cardholder",
     "returning",
     "member"
    ]
@@ -974,6 +1017,24 @@
    "views": 37700,
    "rules": [
     "email"
+   ]
+  },
+  {
+   "s": "d:desktop",
+   "t": "r:returning",
+   "signal": "memory",
+   "views": 9400,
+   "rules": [
+    "returning"
+   ]
+  },
+  {
+   "s": "r:returning",
+   "t": "x:returning",
+   "signal": "memory",
+   "views": 9400,
+   "rules": [
+    "returning"
    ]
   },
   {
@@ -1033,37 +1094,10 @@
    ]
   },
   {
-   "s": "e:internal",
-   "t": "d:desktop",
-   "signal": "memory",
-   "views": 1500,
-   "rules": [
-    "member"
-   ]
-  },
-  {
-   "s": "d:desktop",
-   "t": "r:member",
-   "signal": "memory",
-   "views": 1700,
-   "rules": [
-    "member"
-   ]
-  },
-  {
-   "s": "r:member",
-   "t": "x:member",
-   "signal": "memory",
-   "views": 1700,
-   "rules": [
-    "member"
-   ]
-  },
-  {
    "s": "e:owned",
    "t": "d:desktop",
    "signal": "none",
-   "views": 2600,
+   "views": 2500,
    "rules": [
     "none"
    ]
@@ -1081,7 +1115,7 @@
    "s": "e:referral",
    "t": "d:desktop",
    "signal": "none",
-   "views": 1900,
+   "views": 1800,
    "rules": [
     "none"
    ]
@@ -1090,9 +1124,19 @@
    "s": "e:referral",
    "t": "d:desktop",
    "signal": "memory",
+   "views": 300,
+   "rules": [
+    "cardholder",
+    "member"
+   ]
+  },
+  {
+   "s": "e:owned",
+   "t": "d:desktop",
+   "signal": "memory",
    "views": 200,
    "rules": [
-    "returning"
+    "member"
    ]
   },
   {
@@ -1175,15 +1219,6 @@
    "views": 100,
    "rules": [
     "agent"
-   ]
-  },
-  {
-   "s": "e:owned",
-   "t": "d:desktop",
-   "signal": "memory",
-   "views": 100,
-   "rules": [
-    "returning"
    ]
   }
  ],
@@ -1479,60 +1514,123 @@
    "signal": "memory",
    "modelled": true,
    "firstVisitAssumed": false,
-   "views": 1700,
-   "share": 0.0006946714612618502,
-   "bundles": 17,
-   "lowSample": true,
+   "views": 34000,
+   "share": 0.013893429225237005,
+   "bundles": 340,
+   "lowSample": false,
    "today": {
     "goalRate": null,
     "supportRate": null,
     "didNothing": 0,
-    "navigated": 0.47058823529411764,
+    "navigated": 0.6970588235294117,
     "vsAll": {
-     "navigated": 1.8913179987054765,
+     "navigated": 2.801514785582487,
      "didNothing": 0
     },
     "topClicks": [
      {
-      "click": "/tsc/cms/neighbors-club",
-      "link": true,
-      "share": 0.23529411764705882,
-      "bundles": 4
-     },
-     {
-      "click": "/tsc/cms/neighbors-club-faq",
-      "link": true,
-      "share": 0.11764705882352941,
-      "bundles": 2
+      "click": "dialog button#profile-primary-text-placeholder",
+      "link": false,
+      "share": 0.5617647058823529,
+      "bundles": 191
      },
      {
       "click": "/AccountDashboardView",
       "link": true,
-      "share": 0.11764705882352941,
-      "bundles": 2
+      "share": 0.34411764705882353,
+      "bundles": 117
      },
      {
-      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW13-032326-tsc-LP-Credit-Banner-NC-D",
+      "click": "/tsc/auth",
       "link": true,
-      "share": 0.058823529411764705,
-      "bundles": 1
+      "share": 0.24705882352941178,
+      "bundles": 84
      },
      {
-      "click": "/tsc/cms/neighbors-club-terms-and-conditions",
+      "click": "dialog button",
+      "link": false,
+      "share": 0.18235294117647058,
+      "bundles": 62
+     },
+     {
+      "click": "/tsc/cms/credit",
       "link": true,
-      "share": 0.058823529411764705,
-      "bundles": 1
+      "share": 0.15,
+      "bundles": 51
      }
     ]
    },
    "weeks": [
-    300,
-    600,
-    500,
-    200,
-    100
+    6700,
+    10500,
+    7700,
+    6600,
+    2500
    ],
-   "growth": null,
+   "growth": 0.9850746268656716,
+   "standsOut": false
+  },
+  {
+   "id": "cardholder",
+   "label": "TSC credit cardmember",
+   "experience": "cardholder",
+   "signal": "memory",
+   "modelled": true,
+   "firstVisitAssumed": false,
+   "views": 85500,
+   "share": 0.03493788819875776,
+   "bundles": 855,
+   "lowSample": false,
+   "today": {
+    "goalRate": null,
+    "supportRate": null,
+    "didNothing": 0,
+    "navigated": 0.7567251461988304,
+    "vsAll": {
+     "navigated": 3.041316764292622,
+     "didNothing": 0
+    },
+    "topClicks": [
+     {
+      "click": "citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action",
+      "link": true,
+      "share": 0.41169590643274856,
+      "bundles": 352
+     },
+     {
+      "click": "citiretailservices.citibankonline.com/RSauth/signon",
+      "link": true,
+      "share": 0.2830409356725146,
+      "bundles": 242
+     },
+     {
+      "click": "/tsc/cms/credit",
+      "link": true,
+      "share": 0.25146198830409355,
+      "bundles": 215
+     },
+     {
+      "click": "dialog button.MuiBox-root",
+      "link": false,
+      "share": 0.0304093567251462,
+      "bundles": 26
+     },
+     {
+      "click": "dialog button",
+      "link": false,
+      "share": 0.028070175438596492,
+      "bundles": 24
+     }
+    ]
+   },
+   "weeks": [
+    18200,
+    23100,
+    20600,
+    17800,
+    5800
+   ],
+   "growth": 0.978021978021978,
    "standsOut": false
   },
   {
@@ -1542,60 +1640,60 @@
    "signal": "memory",
    "modelled": true,
    "firstVisitAssumed": false,
-   "views": 22100,
-   "share": 0.009030728996404053,
-   "bundles": 221,
+   "views": 9400,
+   "share": 0.0038411245505067014,
+   "bundles": 94,
    "lowSample": false,
    "today": {
     "goalRate": null,
     "supportRate": null,
     "didNothing": 0,
-    "navigated": 0.4298642533936652,
+    "navigated": 0.8191489361702128,
     "vsAll": {
-     "navigated": 1.7276462488175028,
+     "navigated": 3.2922011440232297,
      "didNothing": 0
     },
     "topClicks": [
      {
-      "click": "/tsc/cms/credit",
+      "click": "petvet.vippetcare.com/services-pricing",
       "link": true,
-      "share": 0.497737556561086,
-      "bundles": 110
+      "share": 0.23404255319148937,
+      "bundles": 22
      },
      {
       "click": "dialog button.MuiSvgIcon-root",
       "link": false,
-      "share": 0.1085972850678733,
-      "bundles": 24
+      "share": 0.14893617021276595,
+      "bundles": 14
      },
      {
-      "click": "petvet.vippetcare.com/services-pricing",
+      "click": "petvet.vippetcare.com/services-pricing/service-packages",
       "link": true,
-      "share": 0.09954751131221719,
-      "bundles": 22
+      "share": 0.11702127659574468,
+      "bundles": 11
      },
      {
-      "click": "dialog button#profile-primary-text-placeholder",
-      "link": false,
-      "share": 0.08144796380090498,
-      "bundles": 18
+      "click": "/tsc/store-locator",
+      "link": true,
+      "share": 0.10638297872340426,
+      "bundles": 10
      },
      {
       "click": "dialog button",
       "link": false,
-      "share": 0.06787330316742081,
-      "bundles": 15
+      "share": 0.05319148936170213,
+      "bundles": 5
      }
     ]
    },
    "weeks": [
-    5400,
-    6500,
-    4800,
-    3900,
-    1500
+    2700,
+    2300,
+    1600,
+    1900,
+    900
    ],
-   "growth": 0.7222222222222222,
+   "growth": 0.7037037037037037,
    "standsOut": false
   },
   {
@@ -1668,60 +1766,60 @@
    "signal": "none",
    "modelled": false,
    "firstVisitAssumed": false,
-   "views": 938500,
-   "share": 0.3834995096436744,
-   "bundles": 9385,
+   "views": 833400,
+   "share": 0.3405524681268388,
+   "bundles": 8334,
    "lowSample": false,
    "today": {
-    "goalRate": 0.2189664358018114,
+    "goalRate": 0.12047036237101032,
     "supportRate": null,
-    "didNothing": 0.6334576451784762,
-    "navigated": 0.14384656366542356,
+    "didNothing": 0.7133429325653947,
+    "navigated": 0.05903527717782577,
     "vsAll": {
-     "navigated": 0.5781266391887412,
-     "didNothing": 1.5117978830512648
+     "navigated": 0.23726577485560063,
+     "didNothing": 1.7024505798459468
     },
     "topClicks": [
      {
-      "click": "citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action",
-      "link": true,
-      "share": 0.03803942461374534,
-      "bundles": 357
-     },
-     {
-      "click": "citiretailservices.citibankonline.com/RSauth/signon",
-      "link": true,
-      "share": 0.025998934469898774,
-      "bundles": 244
-     },
-     {
-      "click": "dialog button#profile-primary-text-placeholder",
-      "link": false,
-      "share": 0.018327117741076187,
-      "bundles": 172
-     },
-     {
       "click": "dialog .MuiInputBase-input",
       "link": false,
-      "share": 0.018114011720831113,
-      "bundles": 170
+      "share": 0.019318454523638107,
+      "bundles": 161
      },
      {
-      "click": "/tsc/cms/credit",
+      "click": "dialog button.MuiButtonBase-root",
+      "link": false,
+      "share": 0.01079913606911447,
+      "bundles": 90
+     },
+     {
+      "click": "petvet.vippetcare.com/services-pricing",
       "link": true,
-      "share": 0.01662226957911561,
-      "bundles": 156
+      "share": 0.00755939524838013,
+      "bundles": 63
+     },
+     {
+      "click": "petvet.vippetcare.com/services-pricing/service-packages",
+      "link": true,
+      "share": 0.006839452843772498,
+      "bundles": 57
+     },
+     {
+      "click": "dialog button.MuiSvgIcon-root",
+      "link": false,
+      "share": 0.006239500839932805,
+      "bundles": 52
      }
     ]
    },
    "weeks": [
-    227600,
-    209200,
-    238400,
-    227400,
-    35900
+    205700,
+    180400,
+    213800,
+    205200,
+    28300
    ],
-   "growth": 0.9991212653778558,
+   "growth": 0.997569275644142,
    "standsOut": false
   }
  ],
@@ -2286,14 +2384,20 @@
   {
    "id": "member",
    "label": "Neighbor's Club member",
-   "views": 1700,
-   "share": 0.0006946714612618502
+   "views": 34000,
+   "share": 0.013893429225237005
+  },
+  {
+   "id": "cardholder",
+   "label": "TSC cardmember: the card first",
+   "views": 85500,
+   "share": 0.03493788819875776
   },
   {
    "id": "returning",
    "label": "Returning visitor",
-   "views": 22100,
-   "share": 0.009030728996404053
+   "views": 9400,
+   "share": 0.0038411245505067014
   },
   {
    "id": "mobile",
@@ -2304,8 +2408,8 @@
   {
    "id": "default",
    "label": "Original homepage",
-   "views": 938500,
-   "share": 0.3834995096436744
+   "views": 833400,
+   "share": 0.3405524681268388
   }
  ],
  "today": {
