@@ -28,10 +28,10 @@ const INSIGHTS = {
   'paid-search': 'Paid-search visitors arrive with a specific job (services, the weekly ad), not to browse: answer the ad first.',
   email: 'Email visitors are the most engaged entry group: continue the emailed offer.',
   social: 'Social visitors leave without a click more often than any other group: lead with inspiration.',
-  weather: 'Weather-site visitors go straight to preparedness products: heat, generators, propane.',
+  weather: 'Weather-site visitors open storm preparedness first: the storm banner, then flashlights and lanterns (small group, 114 sampled views).',
   member: 'Members look for rewards and their account first.',
   returning: 'Returning visitors go back to credit and local store services.',
-  mobile: 'On phones the store, order status and the weekly ad are the quick tasks.',
+  mobile: 'On phones the top clicks are the TSC credit card account, PetVet clinic pricing, then the menu and search.',
   agent: 'Personal AI agents need facts as text, nothing behind carousels or hover.',
 };
 const insight = (id) => INSIGHTS[id] || '';
@@ -58,10 +58,17 @@ function tilesFor(cohort) {
   return tiles.length ? `<ul>${tiles.join('')}</ul>` : '';
 }
 
+// a body written as "Label: /path." pairs (the agent fragment) becomes a list of links
+function bodyHtml(body) {
+  const pairs = [...String(body || '').matchAll(/([^.:]+?):\s*(\/\S+?)\.(?=\s|$)/g)];
+  if (pairs.length < 2) return `<p>${esc(body)}</p>`;
+  return `<ul>${pairs.map(([, label, p]) => `<li><a href="${LIVE}${esc(p)}">${esc(label.trim())}</a></li>`).join('')}</ul>`;
+}
+
 function cohortHero(v) {
   const f = fields(v);
   const id = v.name;
-  const text = `<p>${esc(f.eyebrow)}</p><h2>${esc(f.title)}</h2><p>${esc(f.body)}</p>`
+  const text = `<p>${esc(f.eyebrow)}</p><h2>${esc(f.title)}</h2>${bodyHtml(f.body)}`
     + `<p><strong><a href="${LIVE}${esc(f.ctaUrl)}">${esc(f.ctaLabel)}</a></strong></p>`
     + (f.secondaryLabel ? `<p><em><a href="${LIVE}${esc(f.secondaryUrl)}">${esc(f.secondaryLabel)}</a></em></p>` : '');
   const tiles = tilesFor(id);
@@ -75,7 +82,7 @@ export default function cohortDoc() {
   s[0] = withMeta(s[0], [['Hide For', 'member'], ['Insight', 'Members are already signed in: the sign-in benefits band is for guests.']]);
   s[1] = withMeta(s[1], [['Slot', 'hero'], ['Cohorts', 'default']]);
   s[3] = withMeta(s[3], [['Hide For', 'mobile, agent'], ['Insight', 'Sponsored banners push the first task below the fold on a phone.']]);
-  s[19] = withMeta(s[19], [['Promote', 'weather, returning'], ['Insight', 'Propane refill and store services are what weather-driven and returning visitors come back for.']]);
+  s[19] = withMeta(s[19], [['Promote', 'weather, returning'], ['Insight', 'Returning visitors open credit and PetVet clinic services among their first clicks.']]);
   const meta = s.pop();
   const heroes = variations.map(cohortHero);
   const doc = [...s.slice(0, 2), ...heroes, ...s.slice(2)];

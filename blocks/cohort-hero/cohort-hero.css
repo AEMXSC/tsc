@@ -62,6 +62,10 @@
 }
 
 @media (width >= 900px) {
+  .cohort-hero .cohort-hero-text ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .cohort-hero {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     min-height: 467px;
@@ -84,3 +88,19 @@
     height: 100%;
   }
 }
+
+/* a link list in the text (the agent version: every task as a plain link) */
+.cohort-hero .cohort-hero-text ul {
+  display: grid;
+  gap: 8px 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: 400 18px/26px var(--font-body);
+}
+
+.cohort-hero .cohort-hero-text li a {
+  color: var(--brand);
+  text-decoration: underline;
+}
+
