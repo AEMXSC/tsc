@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "http://127.0.0.1:8792/tsc/cms/credit/",
+  "width": 1440,
+  "vh": 900,
+  "height": 5176,
+  "chunks": 6,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "at": "2026-11-21T15:50:58.574Z"
+}

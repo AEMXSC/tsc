@@ -20,10 +20,25 @@ function linkPictures(cell) {
   });
 }
 
+// hero side column: each picture starts a red tile (picture, caption, CTA); nodes are moved (EW1)
+function groupTiles(cell) {
+  const tiles = [];
+  [...cell.children].forEach((el) => {
+    if (el.matches('.lob-grid-image, picture, p:has(> picture)') || !tiles.length) {
+      const tile = document.createElement('div');
+      tile.className = 'lob-grid-tile';
+      tiles.push(tile);
+    }
+    tiles.at(-1).append(el);
+  });
+  cell.append(...tiles);
+}
+
 export default function decorate(block) {
   const cells = [...block.querySelectorAll(':scope > div > div')];
   cells.forEach((cell) => {
     cell.classList.add('lob-grid-cell');
     linkPictures(cell);
   });
+  if (block.classList.contains('hero') && cells.length > 1) groupTiles(cells.at(-1));
 }

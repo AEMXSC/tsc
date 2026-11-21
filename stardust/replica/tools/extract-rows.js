@@ -29,7 +29,11 @@
   };
   const flatten = (e, out = []) => {
     if (!vis(e) || inChrome(e)) return out;
-    if (e.tagName === 'A' && e.querySelector('img') && !e.querySelector('p, h1, h2, h3, h4')) { const it = item(e.querySelector('img')); if (it) out.push(it); return out; }
+    if (e.tagName === 'A' && e.querySelector('img') && !e.querySelector('p, h1, h2, h3, h4')) {
+      const it = item(e.querySelector('img')); if (it) { it.href = e.href; out.push(it); }
+      const cap = txt(e); if (cap) out.push({ t: 'p', text: cap, html: `<a href="${e.href}">${cap}</a>`, box: box(e), caption: true });
+      return out;
+    }
     if (e.tagName === 'A' && !e.querySelector('img, p, h1, h2, h3, h4, div')) { const t = txt(e); if (t) out.push({ t: 'cta', text: t, href: e.href, box: box(e), fs: getComputedStyle(e).fontSize, fw: getComputedStyle(e).fontWeight, color: getComputedStyle(e).color, bg: bg(e) }); return out; }
     if (LEAF.has(e.tagName)) { const it = item(e); if (it) out.push(it); return out; }
     [...e.children].forEach((c) => flatten(c, out));
