@@ -38,7 +38,7 @@ browser to fill the right-hand column, field data (CrUX) included.
 ## Personalization (cohorts)
 
 The EDS homepage runs Cedric's cohort engine natively: `/new` holds the homepage unchanged plus one
-hero-slot section per cohort (paid search, email, social, weather, member, returning, mobile,
+hero-slot section per cohort (paid search, email, social, weather, member, TSC cardmember, returning, mobile,
 personal AI agent), seeded from the `/conf/tsc` Content Fragment variations. `verify.js` proves the
 default view is identical to the homepage. Shares are modelled from tractorsupply.com content-page
 Optel data and kept local until TSC clears publishing them.

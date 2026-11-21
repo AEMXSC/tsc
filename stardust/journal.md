@@ -111,3 +111,13 @@ DA path `aemxsc/tsc/tsc/cms/...` read as a double "tsc". Pages now live at `/cms
 paths for `localize-links --redirects` (18 links), and a DA `redirects.json` 301s the old
 `/tsc/cms/...` URLs. Old documents unpublished and deleted. Cohort rules keep tractorsupply.com's
 own paths (Optel keys).
+
+## 2026-11-21: cardmember cohort, data-checked insights
+
+New rule `cardholder` (after member, before returning): top on-device interest is the credit center;
+sized from views that open Citi card servicing (`model.click`). Member model now uses TSC's own
+sign-in controls (/tsc/auth, profile button, account, orders, points). Re-sized on the same 30-day
+content-page bundles: member 0.1% → 1.4%, cardholder 3.5%, returning 0.9% → 0.4%, none 38.3% →
+34.1%; campaign and device shares unchanged. Cardmember hero authored in DA (copy verbatim from
+/tsc/cms/credit), no CF variation yet. Insights carry measured known-customer evidence
+(stardust/.work/known-customers.js): 18% of views, 45% returning devices where the banner applies.
