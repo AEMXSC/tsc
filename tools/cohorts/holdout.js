@@ -203,7 +203,9 @@ export async function loadReview(cj, rules) {
     const res = await fetch('/cohorts/review.json', { cache: 'no-store' });
     if (res.ok) return await res.json();
   } catch { /* none published */ }
-  return cj?.rules ? mockReview(cj, rules) : null;
+  // TSC demo: no invented effects. Until review.js has run on real experiment data, show none.
+  void cj; void rules;
+  return null;
 }
 
 /* ---------- outcome: what works, what needs attention, what to optimize ---------- */
@@ -352,7 +354,7 @@ function row(r, rules, bucket, range, onPick) {
 
 export default function renderHoldout(host, { review, rules, onPick = () => {} }) {
   if (!review) {
-    host.append(h('p', 'note', 'No review.json and no cohorts.json to build an example from.'));
+    host.append(h('p', 'note', 'No results yet. The 90/10 experiment went live on Nov 21, 2026; results per cohort against the holdout appear here after the first monthly review (review.js on real Optel data, published at /cohorts/review.json).'));
     return;
   }
   const m = review.meta;
