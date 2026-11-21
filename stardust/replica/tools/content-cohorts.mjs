@@ -67,21 +67,6 @@ function bodyHtml(body) {
   return `<ul>${pairs.map(([, label, p]) => `<li><a href="${LIVE}${esc(p)}">${esc(label.trim())}</a></li>`).join('')}</ul>`;
 }
 
-// Heroes authored in DA, with no Content Fragment variation yet. Copy and links are verbatim from
-// tractorsupply.com/tsc/cms/credit (captured Nov 20, 2026).
-const AUTHORED = [{
-  name: 'cardholder',
-  fields: Object.entries({
-    eyebrow: 'TSC Credit Card',
-    title: 'Already a cardmember?',
-    body: '5% in Rewards every day at TSC. Financing available up to 36 months. Top tier status: Preferred Plus Neighbor.',
-    ctaLabel: 'Manage Account & Make Payment',
-    ctaUrl: 'https://citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action?siteId=PLCN_TRACTORSUPPLY&cmp=A~H~U~I~6~B~Z1Z0~CL~TS~ZZ#signon',
-    secondaryLabel: 'Exclusive Offers',
-    secondaryUrl: '/tsc/cms/credit#creditOffers',
-  }).map(([name, value]) => ({ name, values: [value] })),
-}];
-
 // fragment URLs are tractorsupply.com paths; an authored one may already be absolute (card servicing)
 const abs = (u) => (/^https?:\/\//.test(u || '') ? u : `${LIVE}${u}`);
 
@@ -104,7 +89,7 @@ export default function cohortDoc() {
   s[3] = withMeta(s[3], [['Hide For', 'mobile, agent'], ['Insight', 'Sponsored banners push the first task below the fold on a phone.']]);
   s[19] = withMeta(s[19], [['Promote', 'weather, returning'], ['Insight', 'Returning visitors open PetVet clinic pricing (23%) and the store locator (11%) among their first clicks.']]);
   const meta = s.pop();
-  const heroes = [...variations, ...AUTHORED].map(cohortHero);
+  const heroes = variations.map(cohortHero);
   const doc = [...s.slice(0, 2), ...heroes, ...s.slice(2)];
   doc.push(meta.replace("['Robots', 'noindex, nofollow']", '').replace(
     '<div><div>Robots</div><div>noindex, nofollow</div></div>',
