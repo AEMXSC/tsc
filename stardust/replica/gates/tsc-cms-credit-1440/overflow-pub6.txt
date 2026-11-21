@@ -1,0 +1,9 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+measure  https://main--tsc--aemxsc.aem.page/tsc/cms/credit
+  widths 1440 · 1 selector(s) · 1 props · first match
+
+@ 1440px
+  root  scrollWidth  1440  viewport 1440  scrollHeight   5167
+  html
+       x     0  y      0  w  1440  h  5167  vis  "Spend $49.99 to unlock Free Delivery on…"
+      display: block

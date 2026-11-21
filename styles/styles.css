@@ -257,3 +257,11 @@ main .section.content-legal p {
   color: var(--ink);
   font: 400 14px/18px var(--font-body);
 }
+
+@media (width >= 900px) {
+  main .section.split:is(.panel, .panel-dark, .panel-green, .panel-peach, .panel-teal) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+  }
+}

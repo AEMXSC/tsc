@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://main--tsc--aemxsc.aem.page/tsc/cms/policies-information/vendor-information/vendor-center",
+  "width": 1440,
+  "vh": 900,
+  "height": 1646,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-21T16:07:17.227Z"
+}

@@ -75,3 +75,17 @@ installed and wired. `/new` = unchanged homepage + 8 hero-slot cohort sections s
 sections). Not promoted: the homepage experiment rows wait for the owner's go-ahead.
 Privacy fix: Optel aggregates removed from the public repo and from serving; Insights carry no
 figures. History still holds commit 0bfffb4 (owner to decide on a history rewrite).
+
+## content pages — four pages on EDS (2026-11-21)
+
+Two source families: TSC's LOB embed framework (credit, holiday) and AEM Core Components
+(hometownheroes, vendor-center). One extractor (`stardust/replica/tools/extract-rows.js`, run in the
+browser on the snapshot) reduces both to panels → rows → columns → items; one builder
+(`content-pages.mjs` + `render-content-pages.mjs`) maps them onto `lob-grid` (cols-1..6, hero, red,
+card, beige), `banner`, `accordion` (offer details), `product-carousel` (holiday's Target lists →
+`/data/holiday-products.json`) and panel section styles (cream, dark, green, peach, teal). 57 images
+rehosted to DA (45 Scene7, 12 AEM Core Image renditions read from the snapshot's network log).
+Where the source has no `<h1>` the first heading is authored as `<h1>` (same look). Credit archetype
+gate at 1440: 49.5% → 31.1% → 24.0% → 13.6% pixel, height 9 px. AI readability code 100% on all four.
+Named deviation: the extractor/builder pair replaces the replica prototype step for these pages
+(sibling-tier delivery without per-page prototypes), under the owner's "EDS now, parity later" call.
