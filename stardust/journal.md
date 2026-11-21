@@ -64,3 +64,14 @@ images read from the browser's network log of the snapshot render: the DM path i
 for direct fetches). Product carousels read `/data/products.json` (captured-state sheet; Target/HCL
 later). Published-origin gate at 1440: **7.03% pixel, height Δ7px: PASS**. AI readability code 100%
 (product-carousel excluded as runtime data; strict 51%). Live: https://main--tsc--aemxsc.aem.live/
+
+## cohorts — POC on /new (2026-11-21)
+
+Rules (`scripts/cohort-rules.js`) sized with Cedric's `size.js` (aem-optel-clients @ ed27d0f) on
+24,472 Optel bundles of tractorsupply.com content pages (the Next.js homepage sends no Optel data),
+so every share is modelled. Engine, cohort panel, preview and the AEM Experimentation plugin 2.0.0
+installed and wired. `/new` = unchanged homepage + 8 hero-slot cohort sections seeded from the
+/conf/tsc CF variations and per-cohort cards (tile images rehosted to DA). `verify.js`: ok (22 of 22
+sections). Not promoted: the homepage experiment rows wait for the owner's go-ahead.
+Privacy fix: Optel aggregates removed from the public repo and from serving; Insights carry no
+figures. History still holds commit 0bfffb4 (owner to decide on a history rewrite).
