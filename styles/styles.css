@@ -213,8 +213,8 @@ body.content main {
   padding: 0 8px;
 }
 
-body.content main > .section.offset-32 { margin-top: 32px; }
-body.content main > .section.offset-76 { margin-top: 76px; }
+body.content main > .section.offset-32 { margin-top: 48px; }
+body.content main > .section.offset-76 { margin-top: 92px; }
 
 body.content main > .section {
   margin-top: 16px;

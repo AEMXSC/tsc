@@ -3,8 +3,8 @@
   "url": "https://main--tsc--aemxsc.aem.page/tsc/cms/holiday",
   "width": 1440,
   "vh": 900,
-  "height": 8678,
-  "chunks": 10,
+  "height": 5930,
+  "chunks": 7,
   "denialCheck": "ok",
   "fontsFailed": [],
   "fixedLayers": {
@@ -12,5 +12,5 @@
     "count": 1,
     "late": 0
   },
-  "at": "2026-11-21T16:06:11.084Z"
+  "at": "2026-11-21T16:11:28.181Z"
 }
