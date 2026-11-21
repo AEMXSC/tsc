@@ -66,5 +66,5 @@ export default async function decorate(block) {
   if (legal) legal.classList.add('footer-legal');
 
   block.textContent = '';
-  block.append(fragment);
+  block.append(...fragment.children);
 }

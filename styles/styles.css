@@ -155,6 +155,7 @@ main h2 {
 }
 
 main .section.deal-heading {
+  margin-top: 0;
   padding-top: 20px;
 }
 
