@@ -15,12 +15,23 @@ import {
   toClassName,
   loadScript,
   buildBlock,
+  sampleRUM,
 } from './aem.js';
+import { runExperimentation, runExperimentationLazy } from './experiment-loader.js';
+import cohortRules from './cohort-rules.js';
+import { runCohorts, rememberVisit, watchSignIn } from './cohorts.js';
+import { previewForce, listenForPicks } from './cohort-preview.js';
+
 import { applySectionBackgroundDecorations, decorateNestedSections } from './feature-flags/sections.js';
 import loadThemeSpreadSheetConfig from './feature-flags/theme-sheet.js';
 import { decorateSpanTags } from './feature-flags/bracket-tags.js';
 import { isVideoLink } from './utils.js';
 import FEATURES from './feature-flags/features.js';
+
+const experimentationConfig = {
+  prodHost: 'main--tsc--aemxsc.aem.live',
+  audiences: {},
+};
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
@@ -433,9 +444,15 @@ async function loadEager(doc) {
   if (getMetadata('breadcrumbs').toLowerCase() === 'true') {
     doc.body.dataset.breadcrumbs = true;
   }
+  // the plugin picks the arm and, for the challenger, swaps in the cohort page's <main>
+  await runExperimentation(doc, experimentationConfig);
   const main = doc.querySelector('main');
   if (main) {
     decorateMain(main);
+    // after decoration (sections carry their metadata), before the first section shows
+    const force = previewForce();
+    const cohort = runCohorts(main, cohortRules, { sampleRUM, getMetadata, force });
+    if (cohort) listenForPicks(force?.id || 'default');
     document.body.classList.add('appear');
     await loadSection(main.querySelector('.section'), waitForFirstImage);
   }
@@ -487,6 +504,11 @@ async function loadLazy(doc) {
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
   loadFonts();
+
+  // on-device memory on every page: visits, interests, signed in
+  rememberVisit(cohortRules);
+  watchSignIn(cohortRules);
+  await runExperimentationLazy(doc, experimentationConfig);
 }
 
 /**
@@ -495,6 +517,10 @@ async function loadLazy(doc) {
  */
 function loadDelayed() {
   import('./consent-check.js');
+  if (new URLSearchParams(window.location.search).has('demo')) {
+    loadCSS(`${window.hlx.codeBasePath}/styles/cohort-panel.css`);
+    import('./cohort-panel.js').then((m) => m.default(cohortRules));
+  }
 }
 
 /* DA specific sidekick */

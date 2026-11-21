@@ -1,0 +1,81 @@
+/*
+ * /new: the cohort page. An unchanged copy of the homepage sections (the `default` experience,
+ * identical to what the holdout sees on /), plus one hero-slot section per cohort, seeded from the
+ * /conf/tsc Content Fragment variations (homepage-hero) and per-cohort cards (homepage-cards-*).
+ * Insights quote the modelled sizing in cohorts/cohorts.json.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { block, section, esc, ROOT } from './build-content.mjs';
+import { homeSections } from './content-home.mjs';
+
+const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
+const cfs = read('stardust/.work/tsc-cfs.json').items;
+const variations = read('stardust/.work/hero-variations.json').items;
+const sizing = read('cohorts/cohorts.json');
+const media = read('stardust/deploy/media-ledger.json');
+const LIVE = 'https://www.tractorsupply.com';
+
+const fields = (f) => Object.fromEntries((f.fields || []).map((x) => [x.name, x.values && x.values[0]]));
+const byPath = Object.fromEntries(cfs.map((f) => [f.path, f]));
+const pct = (x) => `${(x * 100).toFixed(1)}%`;
+const ruleStats = Object.fromEntries((sizing.rules || []).map((r) => [r.id, r]));
+const PERIOD = '30 days to Nov 20, 2026, modelled from tractorsupply.com content-page entries';
+
+function insight(id) {
+  const r = ruleStats[id];
+  if (!r) return '';
+  const t = r.today || {};
+  const parts = [`${pct(r.share || 0)} of entry views (${PERIOD})`];
+  if (t.didNothing != null) parts.push(`${pct(t.didNothing)} click nothing today`);
+  return `${parts.join('; ')}.`;
+}
+
+// add Section Metadata rows to a section, merging into its existing metadata block if it has one
+function withMeta(html, rows) {
+  const cells = rows.map(([k, v]) => `<div><div>${esc(k)}</div><div>${esc(v)}</div></div>`).join('');
+  if (html.includes('<div class="section-metadata">')) return html.replace('<div class="section-metadata">', `<div class="section-metadata">${cells}`);
+  return html.replace(/<\/div>$/, `${block('section-metadata', rows.map(([k, v]) => [esc(k), esc(v)]))}</div>`);
+}
+
+function tilesFor(cohort) {
+  const cards = byPath[`/content/dam/tsc/homepage-cards-${cohort}`];
+  if (!cards) return '';
+  const paths = (cards.fields.find((x) => x.name === 'tiles') || {}).values || [];
+  const tiles = paths.map((p) => byPath[p]).filter(Boolean).map((t) => {
+    const f = fields(t);
+    const name = t.path.split('/').pop();
+    const img = media[`media/cohorts/${name}.jpg`];
+    const label = String(f.label).replace(/!+$/, '');
+    return `<li><picture><img src="${img.contentUrl}" alt="${esc(label)}"></picture><a href="${LIVE}${esc(f.url)}">${esc(label)}</a></li>`;
+  });
+  return tiles.length ? `<ul>${tiles.join('')}</ul>` : '';
+}
+
+function cohortHero(v) {
+  const f = fields(v);
+  const id = v.name;
+  const text = `<p>${esc(f.eyebrow)}</p><h2>${esc(f.title)}</h2><p>${esc(f.body)}</p>`
+    + `<p><strong><a href="${LIVE}${esc(f.ctaUrl)}">${esc(f.ctaLabel)}</a></strong></p>`
+    + (f.secondaryLabel ? `<p><em><a href="${LIVE}${esc(f.secondaryUrl)}">${esc(f.secondaryLabel)}</a></em></p>` : '');
+  const tiles = tilesFor(id);
+  const rows = [[text]];
+  if (tiles) rows.push([tiles]);
+  return section(block('cohort-hero', rows), block('section-metadata', [['Slot', 'hero'], ['Cohorts', id], ['Insight', esc(insight(id))]]));
+}
+
+export default function cohortDoc() {
+  const s = homeSections();
+  s[0] = withMeta(s[0], [['Hide For', 'member'], ['Insight', 'Members are already signed in: the sign-in benefits band is for guests.']]);
+  s[1] = withMeta(s[1], [['Slot', 'hero'], ['Cohorts', 'default']]);
+  s[3] = withMeta(s[3], [['Hide For', 'mobile, agent'], ['Insight', 'Sponsored banners push the first task below the fold on a phone.']]);
+  s[19] = withMeta(s[19], [['Promote', 'weather, returning'], ['Insight', 'Propane refill and store services are what weather-driven and returning visitors come back for.']]);
+  const meta = s.pop();
+  const heroes = variations.map(cohortHero);
+  const doc = [...s.slice(0, 2), ...heroes, ...s.slice(2)];
+  doc.push(meta.replace("['Robots', 'noindex, nofollow']", '').replace(
+    '<div><div>Robots</div><div>noindex, nofollow</div></div>',
+    '<div><div>Robots</div><div>noindex, nofollow</div></div><div><div>Cohorts</div><div>on</div></div><div><div>Canonical</div><div>/</div></div>',
+  ));
+  return doc.join('\n');
+}

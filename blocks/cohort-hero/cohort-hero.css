@@ -1,0 +1,86 @@
+.cohort-hero {
+  display: grid;
+  gap: 24px;
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--cream);
+}
+
+.cohort-hero .cohort-hero-text > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  height: 100%;
+}
+
+.cohort-hero .cohort-hero-text p:first-child {
+  color: var(--olive);
+  font: 700 14px/16px var(--font-body);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.cohort-hero h2 {
+  color: var(--brand);
+  font: 700 40px/44px var(--font-head);
+}
+
+.cohort-hero .cohort-hero-text p {
+  color: var(--ink);
+  font: 400 18px/26px var(--font-body);
+}
+
+.cohort-hero .button-wrapper {
+  display: inline-flex;
+  margin-right: 12px;
+}
+
+.cohort-hero .cohort-hero-tiles ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cohort-hero .cohort-hero-tiles a {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: 700 16px/20px var(--font-body);
+  text-align: center;
+}
+
+.cohort-hero .cohort-hero-tiles img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+@media (width >= 900px) {
+  .cohort-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    min-height: 467px;
+    padding: 40px 48px;
+  }
+
+  .cohort-hero.text-only {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: none;
+  }
+
+  .cohort-hero h2 {
+    font-size: 54px;
+    line-height: 58px;
+  }
+
+  .cohort-hero .cohort-hero-tiles ul {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-content: center;
+    height: 100%;
+  }
+}

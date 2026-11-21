@@ -66,7 +66,7 @@ function recommended() {
     block('promo-card', [[pic(fileFor(promo), h3)], [`<h3>${esc(h3)}</h3><p>${esc(p)}</p><p><a href="${esc(href(l))}">Learn More</a></p>`]]), meta('split'));
 }
 
-export default function homeDoc() {
+export function homeSections() {
   const h1 = (id, tag) => section(`<${tag}>${esc(items(id, 'h1')[0].text)}</${tag}>`, meta('deal-heading'));
   const trendSub = items('trendinglocally', 'p');
   return [
@@ -92,7 +92,11 @@ export default function homeDoc() {
     storeServices(),
     section(...items('legaldisclaimer_copy', 'p').map((p) => `<p>${esc(p.text)}</p>`), meta('legal')),
     section(block('metadata', [['Title', 'For Life Out Here | Tractor Supply Co.'], ['Description', 'Tractor Supply Co. is the source for farm supplies, pet and animal feed and supplies, clothing, tools, fencing, and so much more. Buy online and pick up in store is available at most locations. Tractor Supply Co. is your source for the Life Out Here lifestyle!'], ['Robots', 'noindex, nofollow']])),
-  ].join('\n');
+  ];
+}
+
+export default function homeDoc() {
+  return homeSections().join('\n');
 }
 
 export { slug };

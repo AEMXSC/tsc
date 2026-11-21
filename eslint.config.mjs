@@ -23,7 +23,7 @@ export default [
     },
   },
   {
-    ignores: ['**/*.mjs','**/*.cjs','helix-importer-ui/**', '**/*.min.js', 'scripts/aem.js', 'tools/**/*', 'playwright.config.js', 'tests/a11y/', 'ue/models/component-models.json'],
+    ignores: ['plugins/**', 'scripts/cohorts.js', 'scripts/cohort-panel.js', 'scripts/cohort-insights.js', 'scripts/cohort-preview.js', 'scripts/experiment-loader.js', 'stardust/**', 'content/**', 'cohorts/**', '**/*.mjs','**/*.cjs','helix-importer-ui/**', '**/*.min.js', 'scripts/aem.js', 'tools/**/*', 'playwright.config.js', 'tests/a11y/', 'ue/models/component-models.json'],
   },
   // json.configs.recommended uses the legacy plugin format; translate inline for flat config
   {

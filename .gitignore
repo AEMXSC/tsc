@@ -26,3 +26,4 @@ test-results/
 
 # TSC source snapshots (customer assets, local only)
 stardust/source/
+content/.deploy-*

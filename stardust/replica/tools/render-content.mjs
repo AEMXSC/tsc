@@ -13,3 +13,6 @@ write('index.html', wrap(homeDoc()));
 write('nav.html', wrap(navDoc()));
 write('footer.html', wrap(footerDoc()));
 write('data/products.json', `${JSON.stringify(productsSheet(), null, 1)}\n`);
+
+const { default: cohortDoc } = await import('./content-cohorts.mjs');
+write('new.html', wrap(cohortDoc()));
