@@ -28,3 +28,9 @@
 .accordion .active .accordion-item-body {
   display: block;
 }
+
+/* LOB panel rhythm: 16px above the disclosure (panel gap is 20), 14px below it */
+.section > .accordion-wrapper {
+  margin-top: -4px;
+  margin-bottom: 14px;
+}

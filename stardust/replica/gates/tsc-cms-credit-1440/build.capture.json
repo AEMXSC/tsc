@@ -3,7 +3,7 @@
   "url": "https://main--tsc--aemxsc.aem.page/tsc/cms/credit",
   "width": 1440,
   "vh": 900,
-  "height": 5111,
+  "height": 5127,
   "chunks": 6,
   "denialCheck": "ok",
   "fontsFailed": [],
@@ -12,5 +12,5 @@
     "count": 1,
     "late": 0
   },
-  "at": "2026-11-21T15:54:20.099Z"
+  "at": "2026-11-21T16:02:19.953Z"
 }
