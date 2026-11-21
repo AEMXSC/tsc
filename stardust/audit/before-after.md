@@ -51,8 +51,8 @@ Optel data and kept local until TSC clears publishing them.
 
 ## Content pages (2026-11-21)
 
-Live: `/tsc/cms/credit`, `/tsc/cms/holiday`, `/tsc/cms/hometownheroes`,
-`/tsc/cms/policies-information/vendor-information/vendor-center` on `main--tsc--aemxsc.aem.live`.
+Live: `/cms/credit`, `/cms/holiday`, `/cms/hometownheroes`,
+`/cms/policies-information/vendor-information/vendor-center` on `main--tsc--aemxsc.aem.live` (DA `aemxsc/tsc/cms/`; the old `/tsc/cms/...` paths 301 to these via `redirects.json`).
 These pages are already server-rendered AEM Sites pages on tractorsupply.com, so the gain is
 authoring and performance, not crawlability.
 

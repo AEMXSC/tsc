@@ -92,10 +92,12 @@ for (const [page, urlPath] of Object.entries(PAGES)) {
     return `<div>${html}${styles.length ? meta([['Style', styles.join(', ')]]) : ''}</div>`;
   });
   body.push(`<div>${block('metadata', [['Title', esc(d.title)], ['Description', esc(d.description)], ['Template', 'content'], ['Robots', 'noindex, nofollow']])}</div>`);
-  const out = path.join(ROOT, 'content', `${urlPath}.html`);
+  // served without TSC's /tsc prefix (DA: aemxsc/tsc/cms/...); stardust/redirects.tsv maps the old paths
+  const outPath = urlPath.replace(/^tsc\//, '');
+  const out = path.join(ROOT, 'content', `${outPath}.html`);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, `<body>\n<header></header>\n<main>\n${body.join('\n')}\n</main>\n<footer></footer>\n</body>\n`);
-  console.log(`wrote content/${urlPath}.html (${sections.length} sections)`);
+  console.log(`wrote content/${outPath}.html (${sections.length} sections)`);
 }
 
 if (Object.keys(sheets).length) {

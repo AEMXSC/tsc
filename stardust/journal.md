@@ -103,3 +103,11 @@ cohort none, plugin split 0.1 control); `challenger-1&cohort=paid-search` keeps 
 shows the paid-search hero. verify.js (live control vs live /new): ok. /new Lighthouse mobile 100,
 LCP 1.7 s vs 1.4 s on / (challenger also fetches /new). Rollback: set `Experiment Status` to off
 on the homepage metadata and publish; code changes last.
+
+## 2026-11-21: content pages moved to /cms
+
+DA path `aemxsc/tsc/tsc/cms/...` read as a double "tsc". Pages now live at `/cms/<page>` (DA
+`aemxsc/tsc/cms/`), generator writes `content/cms/...`, `stardust/redirects.tsv` maps the TSC
+paths for `localize-links --redirects` (18 links), and a DA `redirects.json` 301s the old
+`/tsc/cms/...` URLs. Old documents unpublished and deleted. Cohort rules keep tractorsupply.com's
+own paths (Optel keys).
