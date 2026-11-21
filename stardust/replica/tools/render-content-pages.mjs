@@ -20,7 +20,9 @@ function gridBlock(cols, pageUrl, extraClass = '') {
   const hero = cols.length === 2 && Math.max(...widths) / Math.min(...widths) > 1.8;
   const tone = TONE[cols[cols.length - 1].bg] || TONE[cols[0].bg] || '';
   const cls = ['lob-grid', `cols-${cols.length}`, hero ? 'hero' : '', tone, extraClass].filter(Boolean).join(' ');
-  return block(cls, [cols.map((c) => c.items.map((i) => itemHtml(i, pageUrl)).join(''))]);
+  // the second CTA in a cell is the secondary action (TSC: black "Manage Account" next to the red apply)
+  const cellHtml = (c) => { let n = 0; return c.items.map((i) => { const h = itemHtml(i, pageUrl); if (i.t !== 'cta' || !h) return h; n += 1; return n > 1 ? h.replace('<strong>', '<em>').replace('</strong>', '</em>') : h; }).join(''); };
+  return block(cls, [cols.map(cellHtml)]);
 }
 
 function renderRow(r, page, pageUrl, opts) {
