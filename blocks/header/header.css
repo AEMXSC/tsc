@@ -7,7 +7,7 @@ header .nav-wrapper {
   color: var(--ink);
 }
 
-header .header-promo {
+header .header-promo > div {
   display: flex;
   align-items: center;
   gap: 16px;
@@ -18,7 +18,7 @@ header .header-promo {
   font: 400 14px/16px var(--font-body);
 }
 
-header .header-promo > p:first-child {
+header .header-promo > div > p:first-child {
   font: 700 14px/18px var(--font-body);
 }
 
@@ -31,7 +31,7 @@ header .header-promo ul {
   display: none;
 }
 
-header .header-masthead {
+header .header-masthead > div {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -63,10 +63,10 @@ header .header-masthead strong {
   font-weight: 700;
 }
 
-header .header-store,
-header .header-deliver,
-header .header-scout,
-header .header-search {
+header .header-masthead .header-store,
+header .header-masthead .header-deliver,
+header .header-masthead .header-scout,
+header .header-masthead .header-search {
   display: none;
 }
 
@@ -80,29 +80,29 @@ header .header-masthead .icon-cart {
   height: 35px;
 }
 
-header .header-account a {
+header .header-masthead .header-account a {
   font-size: 0;
 }
 
-header .header-cart a {
+header .header-masthead .header-cart a {
   font-size: 0;
 }
 
-header .header-categories {
+header .header-categories > div {
   display: none;
 }
 
 @media (width >= 900px) {
-  header .header-promo {
+  header .header-promo > div {
     gap: 0;
     padding: 4px 36px;
   }
 
-  header .header-promo > p:first-child {
+  header .header-promo > div > p:first-child {
     font: 700 18px/20px var(--font-body);
   }
 
-  header .header-promo > p:first-child::after {
+  header .header-promo > div > p:first-child::after {
     content: "|";
     padding: 0 8px;
     font: 400 16px/19px var(--font-body);
@@ -114,7 +114,7 @@ header .header-categories {
     margin-left: auto;
   }
 
-  header .header-masthead {
+  header .header-masthead > div {
     height: 80px;
   }
 
@@ -128,21 +128,21 @@ header .header-categories {
     justify-content: flex-start;
   }
 
-  header .header-store,
-  header .header-deliver,
-  header .header-scout,
-  header .header-search {
+  header .header-masthead .header-store,
+  header .header-masthead .header-deliver,
+  header .header-masthead .header-scout,
+  header .header-masthead .header-search {
     display: block;
   }
 
-  header .header-store a,
-  header .header-deliver a,
-  header .header-account a {
+  header .header-masthead .header-store a,
+  header .header-masthead .header-deliver a,
+  header .header-masthead .header-account a {
     padding: 8px 16px;
     font: 700 14px/20px var(--font-body);
   }
 
-  header .header-store a {
+  header .header-masthead .header-store a {
     display: grid;
     grid-template-columns: 50px auto;
     column-gap: 8px;
@@ -153,13 +153,13 @@ header .header-categories {
     font-weight: 400;
   }
 
-  header .header-store .icon {
+  header .header-masthead .header-store .icon {
     grid-row: span 2;
     width: 50px;
     height: 32px;
   }
 
-  header .header-deliver a {
+  header .header-masthead .header-deliver a {
     display: grid;
     grid-template-columns: 32px auto;
     column-gap: 8px;
@@ -170,22 +170,22 @@ header .header-categories {
     font: 400 12px/18px var(--font-body);
   }
 
-  header .header-deliver .icon {
+  header .header-masthead .header-deliver .icon {
     grid-row: span 2;
     width: 32px;
     height: 32px;
   }
 
-  header .header-deliver strong {
+  header .header-masthead .header-deliver strong {
     color: var(--ink);
     font: 700 14px/20px var(--font-body);
   }
 
-  header .header-search form {
+  header .header-masthead .header-search form {
     padding: 8px 16px;
   }
 
-  header .header-search-box {
+  header .header-masthead .header-search-box {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -197,7 +197,7 @@ header .header-categories {
     background: var(--cream);
   }
 
-  header .header-search-box input {
+  header .header-masthead .header-search-box input {
     flex: 1;
     min-width: 0;
     border: 0;
@@ -207,7 +207,7 @@ header .header-categories {
     letter-spacing: 0.5px;
   }
 
-  header .header-scout a {
+  header .header-masthead .header-scout a {
     gap: 2px;
     height: 40px;
     padding: 12px 16px 12px 12px;
@@ -218,16 +218,16 @@ header .header-categories {
     font: 700 12px/12px var(--font-body);
   }
 
-  header .header-scout .icon {
+  header .header-masthead .header-scout .icon {
     width: 16px;
     height: 16px;
   }
 
-  header .header-account {
+  header .header-masthead .header-account {
     margin-left: auto;
   }
 
-  header .header-account a {
+  header .header-masthead .header-account a {
     display: grid;
     grid-template-columns: 38px auto;
     column-gap: 8px;
@@ -239,20 +239,20 @@ header .header-categories {
     line-height: 16px;
   }
 
-  header .header-account .icon {
+  header .header-masthead .header-account .icon {
     grid-row: span 2;
   }
 
-  header .header-account strong {
+  header .header-masthead .header-account strong {
     color: var(--ink);
     font-size: 14px;
   }
 
-  header .header-cart {
+  header .header-masthead .header-cart {
     margin-left: 36px;
   }
 
-  header .header-categories {
+  header .header-categories > div {
     position: relative;
     display: flex;
     height: 51px;
@@ -262,7 +262,7 @@ header .header-categories {
     border-bottom: 2px solid var(--line);
   }
 
-  header .header-categories ul {
+  header .header-categories > div > ul {
     display: flex;
     white-space: nowrap;
   }
@@ -287,4 +287,8 @@ header .header-categories {
     border: 0;
     background: #fff;
   }
+}
+
+header .header-categories {
+  position: relative;
 }
