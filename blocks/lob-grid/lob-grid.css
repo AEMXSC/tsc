@@ -82,6 +82,19 @@
   color: #fff;
 }
 
+@media (width >= 900px) {
+  .lob-grid.buttons > div {
+    grid-template-columns: repeat(5, minmax(0, 210px));
+    justify-content: center;
+    gap: 20px 64px;
+  }
+}
+
+.lob-grid.buttons a.button {
+  width: 100%;
+  border-radius: 2px;
+}
+
 .lob-grid.beige .lob-grid-cell {
   padding: 24px;
   border-radius: 10px;

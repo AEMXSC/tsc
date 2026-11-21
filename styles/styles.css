@@ -210,8 +210,11 @@ main .section:empty {
 
 /* content pages (Template: content) — TSC LOB panels */
 body.content main {
-  padding: 76px 8px 0;
+  padding: 0 8px;
 }
+
+body.content main > .section.offset-32 { margin-top: 32px; }
+body.content main > .section.offset-76 { margin-top: 76px; }
 
 body.content main > .section {
   margin-top: 16px;
@@ -269,8 +272,11 @@ main .section.content-legal p {
 /* content pages: standalone pictures scale to the page, centred (hometownheroes benefits chart) */
 body.content main .default-content-wrapper picture img {
   width: 100%;
-  max-width: 1241px;
   margin: 0 auto;
+}
+
+body.content main .narrow-media picture img {
+  max-width: 1241px;
 }
 
 body.content main > .section:first-child:not([class*="panel"]) h1 {

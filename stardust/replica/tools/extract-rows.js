@@ -37,7 +37,7 @@
     if (e.tagName === 'A' && !e.querySelector('img, p, h1, h2, h3, h4, div')) { const t = txt(e); if (t) out.push({ t: 'cta', text: t, href: e.href, box: box(e), fs: getComputedStyle(e).fontSize, fw: getComputedStyle(e).fontWeight, color: getComputedStyle(e).color, bg: bg(e) }); return out; }
     if (LEAF.has(e.tagName)) { const it = item(e); if (it) out.push(it); return out; }
     [...e.children].forEach((c) => flatten(c, out));
-    if (!e.children.length && txt(e)) out.push({ t: 'p', text: txt(e), html: e.innerHTML, box: box(e) });
+    if (!e.children.length && txt(e)) out.push({ t: 'p', text: txt(e), html: e.innerHTML, box: box(e), href: e.closest('a') ? e.closest('a').href : undefined });
     return out;
   };
   const horizontal = (e) => { const k = [...e.children].filter(vis); if (k.length < 2) return null; const tops = k.map((c) => Math.round(c.getBoundingClientRect().top)); return new Set(tops).size === 1 || ['grid'].includes(getComputedStyle(e).display) && getComputedStyle(e).gridTemplateColumns.split(' ').length > 1 ? k : null; };

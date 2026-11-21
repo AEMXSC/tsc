@@ -21,6 +21,8 @@ function gridBlock(cols, pageUrl, extraClass = '') {
   const tone = TONE[cols[cols.length - 1].bg] || TONE[cols[0].bg] || '';
   const cls = ['lob-grid', `cols-${cols.length}`, hero ? 'hero' : '', tone, extraClass].filter(Boolean).join(' ');
   // the second CTA in a cell is the secondary action (TSC: black "Manage Account" next to the red apply)
+  const linksOnly = cols.every((c) => c.items.length === 1 && ['p', 'cta'].includes(c.items[0].t) && (c.items[0].href || /<a /.test(c.items[0].html || '')));
+  if (linksOnly) return block(`lob-grid cols-${cols.length} buttons`, [cols.map((c) => { const i = c.items[0]; const href = i.href || ((i.html || '').match(/href="([^"]+)"/) || [])[1]; return `<p><strong><a href="${esc(live(href) || pageUrl)}">${esc(i.text)}</a></strong></p>`; })]);
   const cellHtml = (c) => { let n = 0; return c.items.map((i) => { const h = itemHtml(i, pageUrl); if (i.t !== 'cta' || !h) return h; n += 1; return n > 1 ? h.replace('<strong>', '<em>').replace('</strong>', '</em>') : h; }).join(''); };
   return block(cls, [cols.map(cellHtml)]);
 }
@@ -72,14 +74,21 @@ for (const [page, urlPath] of Object.entries(PAGES)) {
   mergeSideBySide(d.rows).forEach((r) => {
     const key = r.panel ? `p${r.panel.id}` : 'none';
     const style = r.panel ? PANEL[r.panel.bg] : null;
-    if (!sections.length || sections[sections.length - 1].key !== key) sections.push({ key, style, parts: [] });
+    if (!sections.length || sections[sections.length - 1].key !== key) {
+      // first section: the source's gap under the 170px header (spacer components), rounded to the offset classes
+      const gap = sections.length ? 0 : Math.max(0, r.box[1] - 170 - 16);
+      const offset = [0, 32, 76].reduce((a, b) => (Math.abs(b - gap) < Math.abs(a - gap) ? b : a), 0);
+      sections.push({ key, style, parts: [], offset: offset || null, narrow: false });
+    }
+    if (r.layout === 'single' && r.items.some((i) => i.t === 'img' && !i.href && i.box[2] < 1300 && i.box[2] > 900)) sections[sections.length - 1].narrow = true;
     sections[sections.length - 1].parts.push(renderRow(r, page, pageUrl, opts));
   });
   const body = sections.map((s) => {
     let html = s.parts.join('');
     const split = html.includes('<div><div>Style</div><div>split</div></div>');
     if (split) html = html.replace(/<div class="section-metadata"><div><div>Style<\/div><div>split<\/div><\/div><\/div>/g, '');
-    const styles = [s.style, split ? 'split' : null, s.key === 'none' && /<p>/.test(html) && !/<picture>/.test(html) ? 'content-legal' : null].filter(Boolean);
+    const narrow = /<picture>/.test(html) && s.narrow ? 'narrow-media' : null;
+    const styles = [s.style, split ? 'split' : null, narrow, s.offset ? `offset-${s.offset}` : null, s.key === 'none' && /<p>/.test(html) && !/<picture>/.test(html) ? 'content-legal' : null].filter(Boolean);
     return `<div>${html}${styles.length ? meta([['Style', styles.join(', ')]]) : ''}</div>`;
   });
   body.push(`<div>${block('metadata', [['Title', esc(d.title)], ['Description', esc(d.description)], ['Template', 'content'], ['Robots', 'noindex, nofollow']])}</div>`);
