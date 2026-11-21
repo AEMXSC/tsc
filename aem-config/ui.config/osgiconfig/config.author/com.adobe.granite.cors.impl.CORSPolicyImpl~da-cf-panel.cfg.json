@@ -1,0 +1,36 @@
+{
+  "alloworigin": [
+    "https://da.live"
+  ],
+  "alloworiginregexp": [
+    "https://[a-z0-9-]+--[a-z0-9-]+--aemxsc\\.aem\\.page",
+    "https://[a-z0-9-]+--[a-z0-9-]+--aemxsc\\.aem\\.live",
+    "http://localhost:3000"
+  ],
+  "allowedpaths": [
+    "/adobe/sites/cf/.*",
+    "/libs/granite/csrf/token.json"
+  ],
+  "supportedheaders": [
+    "Authorization",
+    "Content-Type",
+    "If-Match",
+    "CSRF-Token",
+    "Origin",
+    "Accept",
+    "X-Requested-With",
+    "Access-Control-Request-Method",
+    "Access-Control-Request-Headers"
+  ],
+  "supportedmethods": [
+    "GET",
+    "HEAD",
+    "PATCH",
+    "OPTIONS"
+  ],
+  "exposedheaders": [
+    "ETag"
+  ],
+  "maxage:Integer": 1800,
+  "supportscredentials": false
+}
