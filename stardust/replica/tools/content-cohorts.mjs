@@ -22,14 +22,20 @@ const pct = (x) => `${(x * 100).toFixed(1)}%`;
 const ruleStats = Object.fromEntries((sizing.rules || []).map((r) => [r.id, r]));
 const PERIOD = '30 days to Nov 20, 2026, modelled from tractorsupply.com content-page entries';
 
-function insight(id) {
-  const r = ruleStats[id];
-  if (!r) return '';
-  const t = r.today || {};
-  const parts = [`${pct(r.share || 0)} of entry views (${PERIOD})`];
-  if (t.didNothing != null) parts.push(`${pct(t.didNothing)} click nothing today`);
-  return `${parts.join('; ')}.`;
-}
+// Qualitative findings only: TSC's Optel aggregates are not published without the customer's
+// clearance (cohorts/cohorts.json stays local; the demo panel works without it).
+const INSIGHTS = {
+  'paid-search': 'Paid-search visitors arrive with a specific job (services, the weekly ad), not to browse: answer the ad first.',
+  email: 'Email visitors are the most engaged entry group: continue the emailed offer.',
+  social: 'Social visitors leave without a click more often than any other group: lead with inspiration.',
+  weather: 'Weather-site visitors go straight to preparedness products: heat, generators, propane.',
+  member: 'Members look for rewards and their account first.',
+  returning: 'Returning visitors go back to credit and local store services.',
+  mobile: 'On phones the store, order status and the weekly ad are the quick tasks.',
+  agent: 'Personal AI agents need facts as text, nothing behind carousels or hover.',
+};
+const insight = (id) => INSIGHTS[id] || '';
+void ruleStats; void pct; void PERIOD;
 
 // add Section Metadata rows to a section, merging into its existing metadata block if it has one
 function withMeta(html, rows) {
