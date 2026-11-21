@@ -1,0 +1,56 @@
+.benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 24px;
+  border-radius: 16px;
+  background: var(--cream);
+}
+
+.benefits > div {
+  display: contents;
+}
+
+.benefits::before {
+  content: "";
+  width: 32px;
+  height: 32px;
+  background: url("../../icons/lock.svg") center / contain no-repeat;
+}
+
+.benefits .benefits-list ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 220px));
+  row-gap: 10px;
+  color: #000;
+  font: 400 12px/12px var(--font-body);
+}
+
+.benefits .benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+@media (width >= 900px) {
+  .benefits {
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+    height: 92px;
+    padding: 16px 0 16px 24px;
+  }
+
+  .benefits::before {
+    margin-right: 16px;
+  }
+
+  .benefits .benefits-head {
+    width: 270px;
+    margin-right: 26px;
+  }
+
+  .benefits .benefits-list {
+    margin-right: 24px;
+  }
+}

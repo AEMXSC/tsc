@@ -1,0 +1,42 @@
+.hero-zone {
+  display: grid;
+  gap: 12px;
+}
+
+.hero-zone-main {
+  position: relative;
+}
+
+.hero-zone img {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.hero-zone-spot {
+  position: absolute;
+  top: 42%;
+  width: 22.2%;
+  height: 52.6%;
+}
+
+.hero-zone-spot-1 { left: 3.03%; }
+.hero-zone-spot-2 { left: 26.97%; }
+.hero-zone-spot-3 { left: 50.92%; }
+.hero-zone-spot-4 { left: 74.86%; }
+
+.hero-zone-side {
+  display: grid;
+  gap: 12px;
+}
+
+@media (width >= 900px) {
+  .hero-zone {
+    grid-template-columns: 67.25fr 32.75fr;
+    column-gap: 24px;
+  }
+
+  .hero-zone-side {
+    grid-template-rows: 1fr 1fr;
+  }
+}

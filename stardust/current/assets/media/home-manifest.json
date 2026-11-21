@@ -1,0 +1,272 @@
+[
+ {
+  "file": "public.jpg",
+  "section": "herozone_copy",
+  "alt": "Sponsored by SKIL. Image of a SKIL cordless power scrubber cleaning a deck surface. Scrub smarter. Cordless scrubbing, made easy. Save $20. Valid thru 12/27/26. Shop now.",
+  "src": "https://imagedelivery.net/IvUYdEnp2tRk9IGugpbDnQ/d9d478c0-0cd9-4e1b-7269-919ef08ca100/public",
+  "w": 920,
+  "h": 470,
+  "type": "image/jpeg",
+  "bytes": 384301
+ },
+ {
+  "file": "public-3.jpg",
+  "section": "retailmediabanner",
+  "alt": "Sponsored by SKIL. An assortment of SKIL power tool images. Buy a 2 pack battery kit or impact wrench kit. Get a select tool free. Valid thru 12/27/26. Shop Now.",
+  "src": "https://imagedelivery.net/IvUYdEnp2tRk9IGugpbDnQ/4335620c-b787-4d87-a5e6-281520732100/public",
+  "w": 1440,
+  "h": 90,
+  "type": "image/jpeg",
+  "bytes": 106639
+ },
+ {
+  "file": "fw45-110226-tsc-hp-banner-freedelivery-d-v1.webp",
+  "section": "retailmediabanner",
+  "alt": "Unlock free delivery on eligible Tractor Supply orders. Standard delivery only. Exclusions apply, including oversized items.",
+  "src": "https://media.tractorsupply.com/is/image/TractorSupplyCompany/FW45-110226-TSC-HP-Banner-FreeDelivery-D-V1?wid=1440&qlt=85,0&resMode=sharp2&op_usm=0.9,1.0,8,0&fmt=png-alpha",
+  "w": 1440,
+  "h": 150,
+  "type": "image/webp",
+  "bytes": 23048
+ },
+ {
+  "file": "nonmember-desktop.webp",
+  "section": "dynamicncbanner",
+  "alt": "Enrollment Logo",
+  "src": "https://media.tractorsupply.com/is/image/TractorSupplyCompany/Nonmember%20Desktop?scl=1",
+  "w": 4104,
+  "h": 372,
+  "type": "image/webp",
+  "bytes": 132350
+ },
+ {
+  "file": "popularcategories-sale.svg",
+  "section": "popularcategories_co",
+  "alt": "Sale",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 1459
+ },
+ {
+  "file": "popularcategories-christmas.svg",
+  "section": "popularcategories_co",
+  "alt": "Christmas",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 1441
+ },
+ {
+  "file": "popularcategories-sporting-goods.svg",
+  "section": "popularcategories_co",
+  "alt": "Sporting Goods",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 1786
+ },
+ {
+  "file": "popularcategories-grills.svg",
+  "section": "popularcategories_co",
+  "alt": "Grills",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 2278
+ },
+ {
+  "file": "popularcategories-tools.svg",
+  "section": "popularcategories_co",
+  "alt": "Tools",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 2177
+ },
+ {
+  "file": "popularcategories-pet.svg",
+  "section": "popularcategories_co",
+  "alt": "Pet",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 3597
+ },
+ {
+  "file": "popularcategories-holiday-gift-guide.svg",
+  "section": "popularcategories_co",
+  "alt": "Holiday Gift Guide",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 1414
+ },
+ {
+  "file": "popularcategories-toys.svg",
+  "section": "popularcategories_co",
+  "alt": "Toys",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 2433
+ },
+ {
+  "file": "popularcategories-gift-card.svg",
+  "section": "popularcategories_co",
+  "alt": "Gift Card",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 2249
+ },
+ {
+  "file": "popularcategories-heating-cooling.svg",
+  "section": "popularcategories_co",
+  "alt": "Heating & Cooling",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 1657
+ },
+ {
+  "file": "popularcategories-outdoor-power-equipment.svg",
+  "section": "popularcategories_co",
+  "alt": "Outdoor Power Equipment",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 3725
+ },
+ {
+  "file": "popularcategories-fencing-gates.svg",
+  "section": "popularcategories_co",
+  "alt": "Fencing & Gates",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 1093
+ },
+ {
+  "file": "popularcategories-clothing-image.svg",
+  "section": "popularcategories_co",
+  "alt": "Clothing Image",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 1066
+ },
+ {
+  "file": "popularcategories-trailers-towing.svg",
+  "section": "popularcategories_co",
+  "alt": "Trailers & Towing",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 1870
+ },
+ {
+  "file": "popularcategories-horse.svg",
+  "section": "popularcategories_co",
+  "alt": "Horse",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml",
+  "bytes": 2648
+ },
+ {
+  "file": "popularbrands-purina-pro-plan.bin",
+  "section": "popularbrands_copy_c",
+  "alt": "Purina Pro Plan",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml;charset=utf-8",
+  "bytes": 9396
+ },
+ {
+  "file": "popularbrands-diamond-pet-foods.bin",
+  "section": "popularbrands_copy_c",
+  "alt": "Diamond Pet Foods",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml;charset=utf-8",
+  "bytes": 18793
+ },
+ {
+  "file": "popularbrands-hill-s.bin",
+  "section": "popularbrands_copy_c",
+  "alt": "Hill's",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml;charset=utf-8",
+  "bytes": 5908
+ },
+ {
+  "file": "popularbrands-4health.bin",
+  "section": "popularbrands_copy_c",
+  "alt": "4Health",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml;charset=utf-8",
+  "bytes": 6267
+ },
+ {
+  "file": "popularbrands-retriever.bin",
+  "section": "popularbrands_copy_c",
+  "alt": "Retriever",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml;charset=utf-8",
+  "bytes": 56322
+ },
+ {
+  "file": "popularbrands-paws-claws.bin",
+  "section": "popularbrands_copy_c",
+  "alt": "Paws & Claws",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml;charset=utf-8",
+  "bytes": 6295
+ },
+ {
+  "file": "popularbrands-victor-super-premium-pet-food.bin",
+  "section": "popularbrands_copy_c",
+  "alt": "Victor Super Premium Pet Food",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml;charset=utf-8",
+  "bytes": 27547
+ },
+ {
+  "file": "popularbrands-pedigree.bin",
+  "section": "popularbrands_copy_c",
+  "alt": "Pedigree",
+  "src": "data-uri",
+  "w": 150,
+  "h": 150,
+  "type": "image/svg+xml;charset=utf-8",
+  "bytes": 21876
+ }
+]

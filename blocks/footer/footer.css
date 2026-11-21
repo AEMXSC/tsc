@@ -1,22 +1,198 @@
-@import url('./footer-tokens.css');
-
-footer { /* @boilerplate */
-  background-color: var(--light-color); /* @boilerplate */
-  font-size: var(--body-font-size-xs); /* @boilerplate */
+/* TSC footer (replica; 1440 gate values, chrome-parity footer deltas applied). */
+footer {
+  margin-top: 24px;
+  background: var(--brand);
+  color: #fff;
 }
 
-footer .footer > div { /* @boilerplate */
-  margin: auto; /* @boilerplate */
-  max-width: var(--footer-max-width); /* @boilerplate */
-  padding: var(--footer-padding); /* @boilerplate */
+footer .footer > div {
+  display: block;
 }
 
-footer .footer p { /* @boilerplate */
-  margin: 0; /* @boilerplate */
+footer .footer-signup .default-content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding: 19px 16px 16px;
+  border-top: 3px solid var(--line);
+  background: #fff;
+  color: var(--ink);
 }
 
-@media (width >= 900px) { /* @boilerplate */
-  footer .footer > div { /* @boilerplate */
-    padding: var(--footer-padding-desktop); /* @boilerplate */
+footer .footer-signup .icon-mail {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border-radius: 50%;
+  background: var(--cream);
+}
+
+footer .footer-signup-copy h2 {
+  font: 700 18px/20px var(--font-head);
+}
+
+footer .footer-signup-copy p {
+  font: 400 14px/18px var(--font-body);
+}
+
+footer .footer-signup-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+footer .footer-signup-fields input {
+  width: 192px;
+  height: 40px;
+  padding: 6px 12px;
+  border: 1px solid var(--field-line);
+  border-radius: 8px;
+  font: 400 16px/23px var(--font-body);
+}
+
+footer .footer-signup-fields input.wide {
+  width: 371px;
+}
+
+footer .footer-signup .button-wrapper a,
+footer .footer-signup p:last-child a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 155px;
+  height: 40px;
+  border-radius: 100px;
+  background: var(--brand);
+  color: #fff;
+  font: 700 14px/16px var(--font-body);
+}
+
+footer .footer-columns .default-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 44px 16px 36px;
+}
+
+footer .footer-col h3 {
+  padding: 8px 0;
+  margin-bottom: 8px;
+  font: 700 24px/28px var(--font-head);
+  white-space: nowrap;
+}
+
+footer .footer-col li {
+  margin-bottom: 8px;
+  font: 700 14px/16px var(--font-body);
+}
+
+footer .footer-col p {
+  font: 400 12px/16px var(--font-body);
+}
+
+footer .footer-col ul + h3 {
+  margin-top: 16px;
+}
+
+footer .footer-connect h3 {
+  padding: 0;
+  margin-bottom: 12px;
+}
+
+footer .footer-connect p + p {
+  margin-top: 8px;
+}
+
+footer .footer-connect .icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 20px;
+}
+
+footer .footer-connect .icon-app-store {
+  width: 108px;
+  height: 36px;
+}
+
+footer .footer-connect .icon-google-play {
+  width: 122px;
+  height: 36px;
+}
+
+footer .footer-legal .default-content-wrapper {
+  padding: 16px 36px;
+  background: var(--cream);
+  color: var(--ink);
+  font: 400 12px/12px var(--font-body);
+}
+
+footer .footer-legal ul {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 4px;
+  margin-bottom: 8px;
+}
+
+footer .footer-legal li {
+  position: relative;
+  font-weight: 700;
+}
+
+footer .footer-legal li + li {
+  margin-left: 12px;
+}
+
+footer .footer-legal li + li::before {
+  content: "•";
+  position: absolute;
+  left: -8px;
+  font-weight: 400;
+}
+
+@media (width >= 900px) {
+  footer .footer-signup .default-content-wrapper {
+    flex-wrap: nowrap;
+    gap: 24px;
+    height: 91px;
+    padding: 19px 36px 16px;
+  }
+
+  footer .footer-signup-copy {
+    width: 323px;
+    margin-left: -15px;
+  }
+
+  footer .footer-signup p:last-child {
+    margin-left: auto;
+  }
+
+  footer .footer-columns .default-content-wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0;
+    padding: 44px 44px 36px;
+  }
+
+  footer .footer-col:nth-child(1) {
+    width: 197px;
+  }
+
+  footer .footer-col:nth-child(2) {
+    width: 174px;
+  }
+
+  footer .footer-col:nth-child(3) {
+    width: 191px;
+  }
+
+  footer .footer-col:nth-child(4) {
+    width: 177px;
+  }
+
+  footer .footer-connect {
+    width: 280px;
   }
 }

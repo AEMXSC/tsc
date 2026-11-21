@@ -1,0 +1,316 @@
+/* Product carousels (replica of the Target / HCL recommendation zones; 1440 gate values). */
+.product-carousel {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-carousel-track {
+  position: relative;
+}
+
+.product-carousel .product-row,
+.product-carousel .compact-row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.product-carousel .carousel-next {
+  position: absolute;
+  top: 186px;
+  right: 24px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 100px;
+  background: #fff;
+  box-shadow: 0 0 12px rgb(0 0 0 / 15%);
+}
+
+/* grid variant */
+.product-carousel.grid {
+  padding: 16px 0 24px 24px;
+  border-radius: 16px;
+  background: var(--cream);
+}
+
+.product-carousel .product-carousel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-right: 24px;
+}
+
+.product-carousel.grid .product-row {
+  margin-top: 40px;
+}
+
+.product-carousel .product-card {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: 200px;
+  height: 412px;
+  padding-bottom: 16px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.product-carousel.sale .product-card {
+  height: 456px;
+}
+
+.product-carousel.trending .product-card {
+  height: 380px;
+}
+
+.product-carousel .product-card-image img {
+  width: 200px;
+  height: 200px;
+  border-radius: 8px 8px 0 0;
+}
+
+.product-carousel .product-card-rating {
+  display: flex;
+  align-items: center;
+  margin: 16px 16px 0;
+  color: var(--muted);
+  font: 700 12px/12px var(--font-body);
+}
+
+.product-carousel .stars {
+  display: flex;
+  margin-right: 4px;
+}
+
+.product-carousel .product-card-count {
+  margin-left: 4px;
+  font-weight: 400;
+}
+
+.product-carousel .product-card-name {
+  display: -webkit-box;
+  height: 32px;
+  margin: 8px 16px 0;
+  overflow: hidden;
+  color: #000;
+  font: 400 14px/16px var(--font-body);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.product-carousel .product-card-price {
+  margin: 7px 16px 0;
+  font: 700 28px/32px var(--font-body);
+}
+
+.product-carousel sup {
+  position: relative;
+  top: 1px;
+  font-size: 14px;
+  line-height: 16px;
+  vertical-align: top;
+}
+
+.product-carousel .product-card-was {
+  margin: 2px 16px 0;
+  padding-bottom: 2px;
+  color: var(--ink);
+  font: 400 12px/12px var(--font-body);
+}
+
+.product-carousel .product-card-save {
+  margin: 0 16px;
+  padding-bottom: 2px;
+  color: var(--brand);
+  font: 700 12px/12px var(--font-body);
+}
+
+.product-carousel .product-card .button {
+  width: 168px;
+  margin: auto 16px 0;
+}
+
+/* sale: Shop All link + category tabs */
+.product-carousel.sale .product-carousel-head p:last-of-type {
+  margin-left: auto;
+}
+
+.product-carousel.sale .product-carousel-head a {
+  color: var(--brand);
+  font: 700 14px/16px var(--font-body);
+  text-decoration: underline;
+}
+
+.product-carousel.sale .product-carousel-head ul {
+  display: flex;
+  flex-basis: 100%;
+  height: 40px;
+  margin-top: 14px;
+  padding: 4px 4px 0;
+  overflow: hidden;
+  border-bottom: 2px solid var(--line);
+  white-space: nowrap;
+}
+
+.product-carousel.sale .product-carousel-head li {
+  height: 34px;
+  padding: 8px 16px 10px;
+  border-radius: 8px 8px 0 0;
+  color: var(--brand);
+  font: 700 14px/16px var(--font-body);
+}
+
+.product-carousel.sale .product-carousel-head li:first-child {
+  background: #fff;
+}
+
+.product-carousel.sale .product-row {
+  margin-top: 26px;
+}
+
+/* trending: badge + subline */
+.product-carousel.trending .product-carousel-head p:first-of-type {
+  margin-top: 4px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: var(--teal);
+  color: #fff;
+  font: 700 12px/12px var(--font-body);
+}
+
+.product-carousel.trending .product-carousel-head p:last-of-type {
+  flex-basis: 100%;
+  color: var(--ink);
+  font: 400 14px/20px var(--font-body);
+}
+
+.product-carousel.trending {
+  height: 524px;
+}
+
+.product-carousel.trending .product-row {
+  margin-top: 16px;
+}
+
+/* compact variant (Target containers) */
+.product-carousel.compact {
+  margin-left: -16px;
+  padding: 24px 24px 0;
+  background: var(--cream-2);
+}
+
+.product-carousel.compact h2 {
+  margin-bottom: 12px;
+  line-height: 29px;
+}
+
+.product-carousel.compact .compact-row {
+  padding-bottom: 17px;
+}
+
+.product-carousel .compact-card {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: 212px;
+  height: 318px;
+  padding: 16px;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.product-carousel .compact-card-link {
+  display: flex;
+  flex-direction: column;
+  color: #000;
+}
+
+.product-carousel .compact-card-link > img {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+}
+
+.product-carousel .compact-card-rating {
+  display: flex;
+  align-items: center;
+  height: 16px;
+  margin-top: 4px;
+  font: 400 14px/16px var(--font-body);
+}
+
+.product-carousel .compact-card-rating .stars {
+  margin-right: 6px;
+}
+
+.product-carousel .compact-card-rating strong {
+  margin-right: 2px;
+}
+
+.product-carousel .compact-card h4 {
+  display: -webkit-box;
+  height: 32px;
+  margin-top: 8px;
+  overflow: hidden;
+  font: 400 14px/16px var(--font-body);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.product-carousel .compact-card-price {
+  margin-top: 8px;
+  font: 700 28px/32px var(--font-body);
+}
+
+.product-carousel .compact-card-price.sale {
+  color: var(--promo-red);
+}
+
+.product-carousel .compact-card-deal {
+  margin-top: 2px;
+  font: 400 11px/11px var(--font-body);
+}
+
+.product-carousel .compact-card-was {
+  margin-right: 3px;
+}
+
+.product-carousel .compact-card-save {
+  color: var(--promo-red);
+}
+
+.product-carousel .compact-card .button {
+  width: 180px;
+  margin-top: auto;
+  padding: 8.5px 10px;
+  line-height: 21px;
+}
+
+.product-carousel.compact .carousel-next {
+  top: 134px;
+  right: 0;
+  width: 36px;
+  height: 36px;
+}
+
+.section:has(.product-carousel.compact) {
+  margin-top: 8px;
+}
+
+.section.split .product-carousel.compact {
+  height: 400px;
+  margin: 0;
+}
+
+.section:has(.product-carousel.sale) {
+  margin-bottom: 24px;
+}
+
+main .section.split:has(.product-carousel) {
+  margin-top: var(--section-gap);
+}

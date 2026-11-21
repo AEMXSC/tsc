@@ -1,0 +1,118 @@
+.store-services {
+  padding: 16px 24px 24px;
+  border-radius: 16px;
+  background: var(--cream);
+}
+
+.store-services .store-services-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.store-services .store-services-head > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.store-services .store-services-head > div:last-child {
+  flex: 1;
+}
+
+.store-services .store-services-head h2 {
+  color: #000;
+}
+
+.store-services .store-services-head p {
+  display: flex;
+  align-items: center;
+  color: var(--ink);
+  font: 400 14px/16px var(--font-body);
+}
+
+.store-services .store-services-head a {
+  color: var(--brand);
+  font: 700 14px/16px var(--font-body);
+  text-decoration: underline;
+}
+
+.store-services .store-services-head > div:last-child p:last-child {
+  margin-left: auto;
+}
+
+.store-services .store-services-head > div:last-child p:last-child a {
+  text-decoration: none;
+}
+
+.store-services ul {
+  display: grid;
+  gap: 24px;
+}
+
+.store-services li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 24px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.store-services .store-services-info {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 16px 22px;
+}
+
+.store-services .store-services-info p:first-child {
+  grid-row: 2;
+  margin: 18px 0 0 10px;
+}
+
+.store-services .store-services-info .icon {
+  width: 32px;
+  height: 32px;
+}
+
+.store-services h3 {
+  grid-column: 1 / -1;
+  max-width: 264px;
+  color: #000;
+  font: 700 18px/20px var(--font-head);
+}
+
+.store-services .store-services-info p:nth-of-type(2) {
+  grid-column: 2;
+  font: 400 16px/19px var(--font-body);
+}
+
+.store-services .store-services-info p:nth-of-type(3) {
+  grid-column: 1 / -1;
+  color: var(--ink);
+  font: 400 14px/16px var(--font-body);
+}
+
+.store-services .store-services-info strong {
+  color: var(--olive);
+}
+
+.store-services .store-services-links > div {
+  display: flex;
+  gap: 66px;
+  padding-left: 34px;
+  color: var(--brand);
+  font: 700 14px/16px var(--font-body);
+}
+
+@media (width >= 900px) {
+  .store-services ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .store-services li {
+    height: 232px;
+  }
+}

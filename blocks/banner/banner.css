@@ -1,0 +1,23 @@
+.banner {
+  display: grid;
+  gap: 24px;
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+}
+
+.banner .banner-link {
+  display: block;
+}
+
+@media (width >= 900px) {
+  .banner.pair {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .section:has(.banner.stack) + .section.pair {
+    margin-top: 20px;
+  }
+}

@@ -1,0 +1,27 @@
+.promo-card img {
+  width: 100%;
+  height: 289px;
+  object-fit: cover;
+}
+
+.promo-card .promo-card-text > div {
+  max-width: 546px;
+  margin: 0 24px;
+}
+
+.promo-card h3 {
+  margin-top: 16px;
+  font: 700 18px/20px var(--font-head);
+}
+
+.promo-card p {
+  margin-top: 8px;
+  color: var(--ink);
+  font: 400 14px/20px var(--font-body);
+}
+
+.promo-card a {
+  color: var(--brand);
+  font: 700 14px/16px var(--font-body);
+  text-decoration: underline;
+}
