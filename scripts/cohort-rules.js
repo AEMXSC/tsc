@@ -17,7 +17,7 @@ export default {
     ['credit', 'credit|tsc-card|klarna'],
   ],
 
-  insights: { src: '/cohorts/cohorts.json', label: 'Optel (modelled)', pages: { '/tsc/cms/credit': 'Credit center', '/tsc/services/petvet': 'PetVet clinics' } },
+  insights: { src: '/cohorts/cohorts.json', label: 'Optel (TSC content pages)', pages: { '/tsc/cms/credit': 'Credit center', '/tsc/services/petvet': 'PetVet clinics' } },
 
   conversion: { click: 'add to cart|choose options|checkout', path: '^/tsc/(cart|checkout)', label: 'add to cart' },
 

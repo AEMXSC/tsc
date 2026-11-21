@@ -2,7 +2,7 @@
  * /new: the cohort page. An unchanged copy of the homepage sections (the `default` experience,
  * identical to what the holdout sees on /), plus one hero-slot section per cohort, seeded from the
  * /conf/tsc Content Fragment variations (homepage-hero) and per-cohort cards (homepage-cards-*).
- * Insights quote the modelled sizing in cohorts/cohorts.json.
+ * Insights quote TSC Optel data: cohorts/cohorts.json and the measured known-customer evidence.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,16 +22,17 @@ const pct = (x) => `${(x * 100).toFixed(1)}%`;
 const ruleStats = Object.fromEntries((sizing.rules || []).map((r) => [r.id, r]));
 const PERIOD = '30 days to Nov 20, 2026, modelled from tractorsupply.com content-page entries';
 
-// Qualitative findings only: TSC's Optel aggregates are not published without the customer's
-// clearance (cohorts/cohorts.json stays local; the demo panel works without it).
+// Findings checked against TSC Optel data (content pages, 30 days to Nov 20, 2026): cohorts.json
+// for each group's clicks; stardust/.work/known-customers.js for the known-customer evidence,
+// measured per view (bots excluded), which the modelled memory rules (member, returning) cannot show.
 const INSIGHTS = {
-  'paid-search': 'Paid-search visitors arrive with a specific job (services, the weekly ad), not to browse: answer the ad first.',
-  email: 'Email visitors are the most engaged entry group: continue the emailed offer.',
-  social: 'Social visitors leave without a click more often than any other group: lead with inspiration.',
+  'paid-search': 'Paid-search visitors arrive with a job, not to browse: their top links are PetVet clinic pricing (5%), the weekly ad (3%) and the store locator (3%). Answer the ad first.',
+  email: 'Email visitors are the most engaged entry group: 24% click nothing (42% across all views) and 32% go on to another page. Continue the emailed offer.',
+  social: 'Social visitors leave without a click more often than any other group: 68% click nothing and 7% go on. Lead with inspiration.',
   weather: 'Weather-site visitors open storm preparedness first: the storm banner, then flashlights and lanterns (small group, 114 sampled views).',
-  member: 'Members look for rewards and their account first.',
-  returning: 'Returning visitors go back to credit and local store services.',
-  mobile: 'On phones the top clicks are the TSC credit card account, PetVet clinic pricing, then the menu and search.',
+  member: "Members go to Neighbor's Club, its FAQ and their account first (17 sampled views: directional). Measured across the site, 3.6% of views click sign-in, account, orders or reward points: the 0.1% for this rule is a modelled estimate.",
+  returning: "Returning customers are many more than this rule's modelled 0.9%. Where the cookie banner applies, 45% of visits arrive with it already answered (a device seen before), and 18% of views show a known customer: card account 6%, sign-in or orders 4%, email 3%, the TSC app 2%. This rule only counts visitors back with a remembered interest.",
+  mobile: 'On phones the top links are the TSC credit card account (7%) and PetVet clinic pricing (5%), then the menu and search. One in five phone views (20%) shows a known customer, so "first visit on a phone" is an upper bound.',
   agent: 'Personal AI agents need facts as text, nothing behind carousels or hover.',
 };
 const insight = (id) => INSIGHTS[id] || '';
