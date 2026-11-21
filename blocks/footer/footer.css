@@ -94,7 +94,24 @@ footer .footer-col p {
 }
 
 footer .footer-col ul + h3 {
-  margin-top: 16px;
+  margin-top: 24px;
+}
+
+footer .footer-col ul + p {
+  display: inline-block;
+  margin-top: 20px;
+  font: 700 14px/16px var(--font-body);
+}
+
+footer .footer-col ul + p + p {
+  display: inline-block;
+  margin-left: 6px;
+  font: 700 16px/24px var(--font-body);
+  text-decoration: underline;
+}
+
+footer .footer-col ul + p + p + p {
+  margin-top: 4px;
 }
 
 footer .footer-connect h3 {
@@ -104,6 +121,10 @@ footer .footer-connect h3 {
 
 footer .footer-connect p + p {
   margin-top: 8px;
+}
+
+footer .footer-connect p + h3 {
+  margin-top: 24px;
 }
 
 footer .footer-connect .icon {
