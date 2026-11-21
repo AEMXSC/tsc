@@ -29,4 +29,4 @@ stardust/source/
 content/.deploy-*
 
 # Optel aggregates for TSC: local only until the customer clears publishing them
-cohorts/
+/cohorts/
