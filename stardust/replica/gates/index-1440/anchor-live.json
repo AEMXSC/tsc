@@ -1,0 +1,18 @@
+{
+  "key": {
+    "url": "http://127.0.0.1:8792/",
+    "width": 1440,
+    "main": "main"
+  },
+  "probedAt": "2026-11-21T10:21:40.787Z",
+  "data": {
+    "doc": 7438,
+    "rootMissing": false,
+    "rootWrapsChrome": false,
+    "sections": [],
+    "footer": [
+      6871,
+      567
+    ]
+  }
+}

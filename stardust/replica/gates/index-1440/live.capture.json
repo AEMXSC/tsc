@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "http://127.0.0.1:8792/",
+  "width": 1440,
+  "vh": 900,
+  "height": 7438,
+  "chunks": 9,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "at": "2026-11-21T10:20:14.552Z"
+}

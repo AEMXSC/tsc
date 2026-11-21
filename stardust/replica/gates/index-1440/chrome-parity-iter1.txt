@@ -1,0 +1,120 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+chrome-parity @ 1440px, tolerance 1px
+  live:  http://127.0.0.1:8792/
+  build: http://127.0.0.1:8791/index-proposed.html
+
+■ header: 34 delta(s) — 28 paired of 31/29 texts, 10/10 icons
+  REGION STYLE backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255)
+  PAIR         "|"  tag <div> → <span>; fontSize 16px → 14px; paddingRight 8px → 0px; paddingLeft 8px → 0px; Δx +4px (473→477); Δw -17px (20→3); Δh -2px (19→17)
+  PAIR         "Learn More"  Δy -4px (12→8); Δw +24px (71→95); Δh +8px (16→24)
+  PAIR         "Grassland (Franklin) TN"  tag <span> → <strong>; fontWeight 700 → 900; Δy -2px (62→60); <button> box 224×52 → 232×44; <button> borderRadius 112px → 0px; <button> paddingTop 8px → 0px; <button> paddingLeft 8px → 0px
+  PAIR         "Deliver to"  tag <p> → <span>; <button> box 122×56 → 116×38; <button> borderRadius 112px → 0px; <button> paddingTop 8px → 0px; <button> paddingLeft 16px → 0px
+  PAIR         "37027"  tag <span> → <strong>; fontWeight 700 → 900; Δw +10px (40→50); Δh +3px (17→20); <button> box 122×56 → 116×38; <button> borderRadius 112px → 0px; <button> paddingTop 8px → 0px; <button> paddingLeft 16px → 0px
+  PAIR         "Ask ScoutAI"  tag <span> → <a>; fontFamily roboto → arial; fontSize 12px → 13.33px; fontWeight 700 → 400; lineHeight 12px → normal; backgroundColor rgba(0, 0, 0, 0) → rgb(160, 40, 23); paddingTop 0px → 12px; paddingRight 0px → 16px; paddingBottom 0px → 12px; paddingLeft 0px → 12px; borderRadius 0px → 100px; Δx -41px (1084→1043); Δy -14px (74→60); Δw +55px (66→121); Δh +28px (12→40); <button> box 114×40 → 121×40
+  PAIR         "Sign In / Enroll"  tag <span> → <strong>; fontWeight 700 → 900; <button> box 190×54 → 138×38; <button> borderRadius 28px → 0px; <button> paddingTop 8px → 0px; <button> paddingLeft 16px → 0px
+  PAIR         "Get rewarded!"  Δw +17px (75→92); <button> box 190×54 → 138×38; <button> borderRadius 28px → 0px; <button> paddingTop 8px → 0px; <button> paddingLeft 16px → 0px
+  PAIR         "Christmas"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (32→16); Δy -14px (135→121); Δw +40px (65→105); Δh +28px (20→48); <a> box 97×48 → 105×48
+  PAIR         "Pet"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -8px (129→121); Δy -14px (135→121); Δw +35px (21→56); Δh +28px (20→48); <a> box 53×48 → 56×48
+  PAIR         "Lawn & Garden"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -5px (182→177); Δy -14px (135→121); Δw +43px (96→139); Δh +28px (20→48); <a> box 128×48 → 139×48
+  PAIR         "Truck & Automotive"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +6px (310→316); Δy -14px (135→121); Δw +46px (125→171); Δh +28px (20→48); <a> box 157×48 → 171×48
+  PAIR         "Sporting Goods"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +20px (467→487); Δy -14px (135→121); Δw +44px (99→143); Δh +28px (20→48); <a> box 131×48 → 143×48
+  PAIR         "Horse"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +32px (598→630); Δy -14px (135→121); Δw +37px (38→75); Δh +28px (20→48); <a> box 70×48 → 75×48
+  PAIR         "Clothing"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +37px (668→705); Δy -14px (135→121); Δw +38px (53→91); Δh +28px (20→48); <a> box 85×48 → 91×48
+  PAIR         "Boots & Shoes"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +42px (754→796); Δy -14px (135→121); Δw +43px (93→136); Δh +28px (20→48); <a> box 125×48 → 136×48
+  PAIR         "Livestock"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +54px (878→932); Δy -14px (135→121); Δw +39px (61→100); Δh +28px (20→48); <a> box 93×48 → 100×48
+  PAIR         "Tools"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +60px (971→1031); Δy -14px (135→121); Δw +36px (35→71); Δh +28px (20→48); <a> box 67×48 → 71×48
+  PAIR         "Poultry"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +65px (1038→1103); Δy -14px (135→121); Δw +37px (45→82); Δh +28px (20→48); <a> box 77×48 → 82×48
+  PAIR         "Toys"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +70px (1115→1185); Δy -14px (135→121); Δw +36px (30→66); Δh +28px (20→48); <a> box 62×48 → 66×48
+  PAIR         "Heating & Cooling"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +73px (1177→1250); Δy -14px (135→121); Δw +46px (114→160); Δh +28px (20→48); <a> box 146×48 → 160×48
+  PAIR         "Home Decor & Furniture"  tag <div> → <a>; fontSize 14px → 16px; fontWeight 500 → 400; lineHeight 20px → 28px; letterSpacing 0.1px → normal; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx +87px (1323→1410); Δy -14px (135→121); Δw +50px (152→202); Δh +28px (20→48); <a> box 184×48 → 202×48
+  MISSING      "at 8 am"  live <p> "at 8 am" has no build element with the same text
+  MISSING      "Open"  live <span> "Open" has no build element with the same text
+  MISSING      "​"  live <span> "​" has no build element with the same text
+  EXTRA        "Open at 8 am"  build <span> "Open at 8 am" has no live source
+  ICON         "Go to details"  icon #0 near "Go to details": signature "viewBox=0 0 24 24 paths=1" → "chevron-right-white.svg"
+  ICON         "Store Locator"  icon #2 near "Store Locator": Δh +12px (32→44); signature "viewBox=0 0 32 28 paths=7" → "store.svg"
+  ICON         "Search"  icon #4 near "Search": signature "viewBox=0 0 24 24 paths=1" → "search.svg"
+  ICON         "Search by Voice"  icon #5 near "Search by Voice": signature "viewBox=0 0 24 24 paths=1" → "mic.svg"
+  ICON         "Ask ScoutAI"  icon #6 near "Ask ScoutAI": signature "viewBox=0 0 24 24 paths=1" → "sparkle-white.svg"
+  ICON         "Sign In / EnrollGet rewarded!"  icon #7 near "Sign In / EnrollGet rewarded!": signature "viewBox=- paths=0" → "user.svg"
+  ICON         "More Categories"  icon #9 near "More Categories": signature "viewBox=0 0 25 24 paths=1" → "more-vertical.svg"
+
+■ footer: 76 delta(s) — 60 paired of 66/60 texts, 9/9 icons
+  REGION BOX   Δy -74px (6871→6797), Δh +8px (567→575)
+  PAIR         "Get the top deals, latest trends and mor"  tag <div> → <h2>; lineHeight 20px → 22px; Δx +15px (85→100); Δy -71px (6898→6827); Δw +7px (321→328); Δh +2px (20→22)
+  PAIR         "Sign up for emails from Tractor Supply t"  tag <div> → <p>; fontSize 14px → 12px; Δx +15px (85→100); Δy -75px (6924→6849); Δw +49px (279→328)
+  PAIR         "Sign Up"  tag <span> → <button>; backgroundColor rgba(0, 0, 0, 0) → rgb(160, 40, 23); paddingRight 0px → 6px; paddingLeft 0px → 6px; borderRadius 0px → 100px; Δx -54px (1304→1250); Δy -85px (6911→6826); Δw +105px (49→154); Δh +24px (16→40); <button> box 152×40 → 154×40
+  PAIR         "Customer Support"  paddingTop 8px → 0px; paddingBottom 8px → 0px; Δy -74px (7006→6932); Δh -16px (44→28)
+  PAIR         "Order Status"  Δy -74px (7058→6984)
+  PAIR         "Return Policy"  Δy -74px (7082→7008)
+  PAIR         "Delivery Options"  Δy -74px (7106→7032)
+  PAIR         "Tax Exemptions"  Δy -74px (7130→7056)
+  PAIR         "Frequently Asked Questions"  Δy -74px (7154→7080)
+  PAIR         "Contact Us"  Δy -74px (7178→7104)
+  PAIR         "Recall Notices"  Δy -74px (7202→7128)
+  PAIR         "Call:"  Δy -82px (7246→7164); Δw -7px (35→28)
+  PAIR         "(877) 718-6750"  fontSize 16px → 14px; lineHeight 24px → 16px; textDecorationLine underline → none; Δx -35px (79→44); Δy -54px (7246→7192); Δw -14px (113→99); Δh -8px (24→16)
+  PAIR         "Mon - Sat: 7am - 9pm CT"  Δy -66px (7274→7208)
+  PAIR         "Sun: 8am - 7pm CT"  Δy -66px (7290→7224)
+  PAIR         "Closed Christmas Day"  Δy -66px (7306→7240)
+  PAIR         "About Us"  paddingTop 8px → 0px; paddingBottom 8px → 0px; Δy -74px (7006→6932); Δw -76px (174→98); Δh -16px (44→28)
+  PAIR         "Who We Are"  Δy -74px (7058→6984)
+  PAIR         "Investor Relations"  Δy -74px (7082→7008)
+  PAIR         "Stewardship"  Δy -74px (7106→7032)
+  PAIR         "Community"  Δy -74px (7130→7056)
+  PAIR         "Military Support"  Δy -74px (7154→7080)
+  PAIR         "Product Catalog"  Δy -74px (7178→7104)
+  PAIR         "Tractor Supply Stores"  Δy -74px (7202→7128)
+  PAIR         ".Pharmacy Verified Website"  Δy -74px (7226→7152)
+  PAIR         "Work With Us"  paddingTop 8px → 0px; paddingBottom 8px → 0px; Δy -74px (7006→6932); Δw -43px (191→148); Δh -16px (44→28)
+  PAIR         "Careers"  Δy -74px (7058→6984)
+  PAIR         "Sponsorship"  Δy -74px (7082→7008)
+  PAIR         "Affiliate Program"  Δy -74px (7106→7032)
+  PAIR         "Potential Vendor Partners"  Δy -74px (7130→7056)
+  PAIR         "Vendor Information"  Δy -74px (7154→7080)
+  PAIR         "Tractor Supply Media Network"  Δy -74px (7178→7104)
+  PAIR         "Neighbor's Club"  paddingTop 8px → 0px; paddingBottom 8px → 0px; Δx -2px (856→854); Δy -74px (7006→6932); Δw -7px (177→170); Δh -16px (44→28)
+  PAIR         "About"  Δx -2px (856→854); Δy -74px (7058→6984)
+  PAIR         "Rewards"  Δx -2px (856→854); Δy -74px (7082→7008)
+  PAIR         "Hometown Heroes"  Δx -2px (856→854); Δy -74px (7106→7032)
+  PAIR         "Frequently Asked Questions"  Δx -2px (856→854); Δy -74px (7130→7056)
+  PAIR         "Terms & Conditions"  Δx -2px (856→854); Δy -74px (7154→7080)
+  PAIR         "Credit Center"  paddingTop 8px → 0px; paddingBottom 8px → 0px; Δx -2px (856→854); Δy -66px (7194→7128); Δw -31px (177→146); Δh -16px (44→28)
+  PAIR         "TSC Credit Card"  Δx -2px (856→854); Δy -66px (7246→7180)
+  PAIR         "Klarna"  Δx -2px (856→854); Δy -66px (7270→7204)
+  PAIR         "Stay Connected"  Δx -3px (1116→1113); Δy -74px (7006→6932); Δw -115px (280→165)
+  PAIR         "Connect & Share with the Tractor Supply "  Δx -3px (1116→1113); Δy -74px (7046→6972)
+  PAIR         "Tractor Supply App"  Δx -3px (1116→1113); Δy -65px (7118→7053); Δw -73px (280→207)
+  PAIR         "Shop on the go with the Tractor Supply A"  Δx -3px (1116→1113); Δy -65px (7158→7093); Δw -51px (280→229)
+  PAIR         "Learn More"  Δx -3px (1116→1113); Δy -67px (7184→7117)
+  PAIR         "Privacy policy"  Δy -66px (7374→7308)
+  PAIR         "Your Privacy Choices"  Δx -12px (123→111); Δy -66px (7374→7308); Δw +20px (138→158)
+  PAIR         "Terms and Conditions"  Δx -4px (274→270); Δy -66px (7374→7308); Δw +20px (118→138)
+  PAIR         "California Transparency Act"  Δx +4px (404→408); Δy -66px (7374→7308); Δw +20px (150→170)
+  PAIR         "Legal Notices"  Δx +12px (566→578); Δy -66px (7374→7308); Δw +20px (74→94)
+  PAIR         "Accessibility"  Δx +20px (652→672); Δy -66px (7374→7308); Δw +20px (69→89)
+  PAIR         "Responsible Disclosure Statement"  Δx +28px (733→761); Δy -66px (7374→7308); Δw +20px (185→205)
+  PAIR         "Surprise (Balance) Medical Billing Discl"  Δx +36px (930→966); Δy -66px (7374→7308); Δw +20px (243→263)
+  PAIR         "Transparency in Coverage"  Δx +44px (1185→1229); Δy -66px (7374→7308); Δw +20px (140→160)
+  PAIR         "Human Rights Policy"  Δy -66px (7390→7324); Δw +21px (112→133)
+  PAIR         "Vendor Code of Conduct"  Δx +9px (160→169); Δy -66px (7390→7324); Δw +20px (132→152)
+  PAIR         "California Notice of Collection"  Δx +16px (304→320); Δy -66px (7390→7324); Δw +20px (162→182)
+  PAIR         "Privacy Requests"  Δx +24px (478→502); Δy -66px (7390→7324); Δw +20px (94→114)
+  PAIR         "© 2026, Tractor Supply Co. All Rights Re"  Δy -66px (7410→7344)
+  MISSING      "First Name*"  live <span> "First Name*" has no build element with the same text
+  MISSING      "First Name*"  live <span> "First Name*" has no build element with the same text
+  MISSING      "Last Name*"  live <span> "Last Name*" has no build element with the same text
+  MISSING      "Last Name*"  live <span> "Last Name*" has no build element with the same text
+  MISSING      "Email*"  live <span> "Email*" has no build element with the same text
+  MISSING      "Email*"  live <span> "Email*" has no build element with the same text
+  ICON         icon #0: signature "viewBox=0 0 24 24 paths=1" → "mail.svg"
+  ICON         "facebook"  icon #1 near "facebook": signature "viewBox=0 0 26 27 paths=2" → "facebook.svg"
+  ICON         "pinterest"  icon #2 near "pinterest": signature "viewBox=0 0 26 27 paths=2" → "pinterest.svg"
+  ICON         "Instagram"  icon #3 near "Instagram": signature "viewBox=0 0 26 27 paths=2" → "instagram.svg"
+  ICON         "youtube"  icon #4 near "youtube": Δh -6px (24→18); signature "viewBox=0 0 26 19 paths=2" → "youtube.svg"
+  ICON         "tiktok"  icon #5 near "tiktok": signature "viewBox=0 0 26 27 paths=2" → "tiktok.svg"
+  ICON         "appstore"  icon #6 near "appstore": signature "viewBox=0 0 132 44 paths=26" → "app-store.svg"
+  ICON         "google playstore"  icon #7 near "google playstore": signature "viewBox=0 0 149 44 paths=10" → "google-play.svg"
+  ICON         "California Consumer Privacy Ac"  icon #8 near "California Consumer Privacy Ac": signature "viewBox=0 0 30 14 paths=4" → "privacy-choices.svg"
+
+✗ 110 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

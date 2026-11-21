@@ -1,0 +1,6 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+clip-probe http://127.0.0.1:8791/index-proposed.html @ 1440px — docH 7436, 828 text nodes, 377 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×22    in h4  ul.compact-row > li.compact-card > a.compact-card-link > h4  "100 lb. steel dot vertical lp cylinder propane tank equipped"  cut 16px
+  🔴 TEXT CLIPPED           ×18    in a.product-card-title  div.product-panel.half > ul.product-row > li.product-card > a.product-card-title  "16% layer pelleted chicken feed, 50 lb. bag"  cut 16px
+Clipped: 40 (text clipped 40, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 106)
+json → stardust/replica/gates/index-1440/clip-iter5.json

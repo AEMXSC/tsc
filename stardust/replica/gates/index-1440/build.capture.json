@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "http://127.0.0.1:8791/index-proposed.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 7436,
+  "chunks": 9,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-21T10:31:26.382Z"
+}

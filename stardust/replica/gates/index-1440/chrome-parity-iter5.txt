@@ -1,0 +1,116 @@
+[live-session] STARDUST_STEALTH=0: automation-signal handling is OFF for this process
+chrome-parity @ 1440px, tolerance 1px
+  live:  http://127.0.0.1:8792/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-11-21T10:21:00.080Z — delete the file to re-probe)
+  build: http://127.0.0.1:8791/index-proposed.html
+
+■ header: 31 delta(s) — 30 paired of 31/30 texts, 10/10 icons
+  REGION STYLE backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255)
+  PAIR         "|"  tag <div> → <span>; lineHeight normal → 19px; Δx -8px (473→465)
+  PAIR         "Learn More"  tag <a> → <span>; Δx -8px (492→484); <a> box 71×16 → 95×24
+  PAIR         "Grassland (Franklin) TN"  tag <span> → <strong>; Δx +4px (270→274); Δy -12px (62→50); Δw -20px (150→130); Δh +20px (20→40); <button> box 224×52 → 220×52; <button> paddingLeft 8px → 16px
+  PAIR         "at 8 am"  tag <p> → <span>; fontSize 12px → 14px; lineHeight 16px → 20px; Δx +4px (270→274); Δy +8px (82→90); Δw -20px (150→130); Δh +4px (16→20); <button> box 224×52 → 220×52; <button> paddingLeft 8px → 16px
+  PAIR         "Open"  fontSize 12px → 14px; lineHeight 16px → 20px; color rgb(87, 100, 70) → rgb(34, 34, 34); Δx +4px (270→274); Δy +8px (83→91); Δw +2px (31→33); Δh +3px (14→17); <button> box 224×52 → 220×52; <button> paddingLeft 8px → 16px
+  PAIR         "Deliver to"  tag <p> → <span>; Δx -8px (492→484); Δy -8px (60→52); Δw -2px (50→48); Δh +18px (18→36); <button> box 122×56 → 120×56
+  PAIR         "37027"  tag <span> → <strong>; Δx -9px (493→484); Δy +8px (80→88); Δw +8px (40→48); Δh +3px (17→20); <button> box 122×56 → 120×56
+  PAIR         "Ask ScoutAI"  Δx -30px (1084→1054); Δy -6px (74→68); Δh +12px (12→24)
+  PAIR         "Sign In / Enroll"  tag <span> → <strong>; Δx -31px (1237→1206); <button> box 190×54 → 187×54
+  PAIR         "Get rewarded!"  Δx -31px (1237→1206); Δw +17px (75→92); <button> box 190×54 → 187×54
+  PAIR         "Christmas"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (32→16); Δy -14px (135→121); Δw +32px (65→97); Δh +28px (20→48)
+  PAIR         "Pet"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (129→113); Δy -14px (135→121); Δw +32px (21→53); Δh +28px (20→48)
+  PAIR         "Lawn & Garden"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (182→166); Δy -14px (135→121); Δw +32px (96→128); Δh +28px (20→48)
+  PAIR         "Truck & Automotive"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (310→294); Δy -14px (135→121); Δw +32px (125→157); Δh +28px (20→48)
+  PAIR         "Sporting Goods"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (467→451); Δy -14px (135→121); Δw +32px (99→131); Δh +28px (20→48)
+  PAIR         "Horse"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (598→582); Δy -14px (135→121); Δw +32px (38→70); Δh +28px (20→48)
+  PAIR         "Clothing"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (668→652); Δy -14px (135→121); Δw +32px (53→85); Δh +28px (20→48)
+  PAIR         "Boots & Shoes"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (754→738); Δy -14px (135→121); Δw +32px (93→125); Δh +28px (20→48)
+  PAIR         "Livestock"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (878→862); Δy -14px (135→121); Δw +32px (61→93); Δh +28px (20→48)
+  PAIR         "Tools"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (971→955); Δy -14px (135→121); Δw +32px (35→67); Δh +28px (20→48)
+  PAIR         "Poultry"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (1038→1022); Δy -14px (135→121); Δw +32px (45→77); Δh +28px (20→48)
+  PAIR         "Toys"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (1115→1099); Δy -14px (135→121); Δw +32px (30→62); Δh +28px (20→48)
+  PAIR         "Heating & Cooling"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (1177→1161); Δy -14px (135→121); Δw +32px (114→146); Δh +28px (20→48)
+  PAIR         "Home Decor & Furniture"  tag <div> → <a>; paddingTop 0px → 14px; paddingRight 0px → 16px; paddingBottom 0px → 14px; paddingLeft 0px → 16px; borderRadius 0px → 2px; Δx -16px (1323→1307); Δy -14px (135→121); Δw +32px (152→184); Δh +28px (20→48)
+  MISSING      "​"  live <span> "​" has no build element with the same text
+  ICON         "Tractor Supply Company"  icon #1 near "Tractor Supply Company": Δw -4px (180→176); signature "viewBox=0 0 180 44 paths=4" → "tsc-logo.svg"
+  ICON         "Store Locator"  icon #2 near "Store Locator": Δh +12px (32→44); signature "viewBox=0 0 32 28 paths=7" → "store.svg"
+  ICON         "Deliver to37027"  icon #3 near "Deliver to37027": signature "viewBox=0 0 32 32 paths=3" → "delivery-truck.svg"
+  ICON         "Sign In / EnrollGet rewarded!"  icon #7 near "Sign In / EnrollGet rewarded!": signature "viewBox=- paths=0" → "user.svg"
+  ICON         "More Categories"  icon #9 near "More Categories": signature "viewBox=0 0 25 24 paths=1" → "more-vertical.svg"
+
+■ footer: 75 delta(s) — 60 paired of 66/60 texts, 9/9 icons
+  REGION BOX   Δy -2px (6871→6869)
+  PAIR         "Get the top deals, latest trends and mor"  tag <div> → <h2>; Δw +2px (321→323)
+  PAIR         "Sign up for emails from Tractor Supply t"  tag <div> → <p>; lineHeight 16px → 18px; Δy -6px (6924→6918); Δw +44px (279→323)
+  PAIR         "Sign Up"  tag <span> → <button>; backgroundColor rgba(0, 0, 0, 0) → rgb(160, 40, 23); paddingRight 0px → 6px; paddingLeft 0px → 6px; borderRadius 0px → 100px; Δx -55px (1304→1249); Δy -14px (6911→6897); Δw +106px (49→155); Δh +24px (16→40); <button> box 152×40 → 155×40
+  PAIR         "Customer Support"  Δy -2px (7006→7004)
+  PAIR         "Order Status"  Δy -2px (7058→7056)
+  PAIR         "Return Policy"  Δy -2px (7082→7080)
+  PAIR         "Delivery Options"  Δy -2px (7106→7104)
+  PAIR         "Tax Exemptions"  Δy -2px (7130→7128)
+  PAIR         "Frequently Asked Questions"  Δy -2px (7154→7152)
+  PAIR         "Contact Us"  Δy -2px (7178→7176)
+  PAIR         "Recall Notices"  Δy -2px (7202→7200)
+  PAIR         "Call:"  Δy -2px (7246→7244); Δw +112px (35→147); Δh +8px (16→24)
+  PAIR         "(877) 718-6750"  tag <p> → <a>; Δh -5px (24→19)
+  PAIR         "Mon - Sat: 7am - 9pm CT"  Δy -2px (7274→7272)
+  PAIR         "Sun: 8am - 7pm CT"  Δy -2px (7290→7288)
+  PAIR         "Closed Christmas Day"  Δy -2px (7306→7304)
+  PAIR         "About Us"  Δy -2px (7006→7004)
+  PAIR         "Who We Are"  Δy -2px (7058→7056)
+  PAIR         "Investor Relations"  Δy -2px (7082→7080)
+  PAIR         "Stewardship"  Δy -2px (7106→7104)
+  PAIR         "Community"  Δy -2px (7130→7128)
+  PAIR         "Military Support"  Δy -2px (7154→7152)
+  PAIR         "Product Catalog"  Δy -2px (7178→7176)
+  PAIR         "Tractor Supply Stores"  Δy -2px (7202→7200)
+  PAIR         ".Pharmacy Verified Website"  Δy -2px (7226→7224); Δh +16px (16→32)
+  PAIR         "Work With Us"  Δy -2px (7006→7004)
+  PAIR         "Careers"  Δy -2px (7058→7056)
+  PAIR         "Sponsorship"  Δy -2px (7082→7080)
+  PAIR         "Affiliate Program"  Δy -2px (7106→7104)
+  PAIR         "Potential Vendor Partners"  Δy -2px (7130→7128)
+  PAIR         "Vendor Information"  Δy -2px (7154→7152)
+  PAIR         "Tractor Supply Media Network"  Δy -2px (7178→7176)
+  PAIR         "Neighbor's Club"  Δy -2px (7006→7004)
+  PAIR         "About"  Δy -2px (7058→7056)
+  PAIR         "Rewards"  Δy -2px (7082→7080)
+  PAIR         "Hometown Heroes"  Δy -2px (7106→7104)
+  PAIR         "Frequently Asked Questions"  Δy -2px (7130→7128)
+  PAIR         "Terms & Conditions"  Δy -2px (7154→7152)
+  PAIR         "Credit Center"  Δy +6px (7194→7200)
+  PAIR         "TSC Credit Card"  Δy +6px (7246→7252)
+  PAIR         "Klarna"  Δy +6px (7270→7276)
+  PAIR         "Stay Connected"  Δy -2px (7006→7004)
+  PAIR         "Connect & Share with the Tractor Supply "  Δy -2px (7046→7044); Δh +16px (16→32)
+  PAIR         "Tractor Supply App"  Δy +23px (7118→7141)
+  PAIR         "Shop on the go with the Tractor Supply A"  Δy +23px (7158→7181); Δw -51px (280→229)
+  PAIR         "Learn More"  Δy +21px (7184→7205)
+  PAIR         "Privacy policy"  Δy -2px (7374→7372)
+  PAIR         "Your Privacy Choices"  Δy -2px (7374→7372)
+  PAIR         "Terms and Conditions"  Δy -2px (7374→7372)
+  PAIR         "California Transparency Act"  Δy -2px (7374→7372)
+  PAIR         "Legal Notices"  Δy -2px (7374→7372)
+  PAIR         "Accessibility"  Δy -2px (7374→7372)
+  PAIR         "Responsible Disclosure Statement"  Δy -2px (7374→7372)
+  PAIR         "Surprise (Balance) Medical Billing Discl"  Δy -2px (7374→7372)
+  PAIR         "Transparency in Coverage"  Δy -2px (7374→7372)
+  PAIR         "Human Rights Policy"  Δx +12px (36→48); Δy -2px (7390→7388)
+  PAIR         "Vendor Code of Conduct"  Δx +12px (160→172); Δy -2px (7390→7388)
+  PAIR         "California Notice of Collection"  Δx +12px (304→316); Δy -2px (7390→7388)
+  PAIR         "Privacy Requests"  Δx +12px (478→490); Δy -2px (7390→7388)
+  PAIR         "© 2026, Tractor Supply Co. All Rights Re"  Δy -2px (7410→7408)
+  MISSING      "First Name*"  live <span> "First Name*" has no build element with the same text
+  MISSING      "First Name*"  live <span> "First Name*" has no build element with the same text
+  MISSING      "Last Name*"  live <span> "Last Name*" has no build element with the same text
+  MISSING      "Last Name*"  live <span> "Last Name*" has no build element with the same text
+  MISSING      "Email*"  live <span> "Email*" has no build element with the same text
+  MISSING      "Email*"  live <span> "Email*" has no build element with the same text
+  ICON         icon #0: signature "viewBox=0 0 24 24 paths=1" → "mail.svg"
+  ICON         "facebook"  icon #1 near "facebook": signature "viewBox=0 0 26 27 paths=2" → "facebook.svg"
+  ICON         "pinterest"  icon #2 near "pinterest": signature "viewBox=0 0 26 27 paths=2" → "pinterest.svg"
+  ICON         "Instagram"  icon #3 near "Instagram": signature "viewBox=0 0 26 27 paths=2" → "instagram.svg"
+  ICON         "youtube"  icon #4 near "youtube": Δh -6px (24→18); signature "viewBox=0 0 26 19 paths=2" → "youtube.svg"
+  ICON         "tiktok"  icon #5 near "tiktok": signature "viewBox=0 0 26 27 paths=2" → "tiktok.svg"
+  ICON         "appstore"  icon #6 near "appstore": signature "viewBox=0 0 132 44 paths=26" → "app-store.svg"
+  ICON         "California Consumer Privacy Ac"  icon #8 near "California Consumer Privacy Ac": signature "viewBox=0 0 30 14 paths=4" → "privacy-choices.svg"
+
+✗ 106 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

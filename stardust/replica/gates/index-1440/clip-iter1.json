@@ -1,0 +1,7384 @@
+{
+ "url": "http://127.0.0.1:8791/index-proposed.html",
+ "at": "2026-11-21T10:21:10.972Z",
+ "width": 1440,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 7372,
+ "pageW": 1440,
+ "counts": {
+  "textClipped": 30,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 99,
+  "offPage": 368,
+  "textNodes": 748,
+  "controls": 380,
+  "total": 30
+ },
+ "findings": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 172,
+   "path": "nav.category-nav > ul > li > a",
+   "text": "home decor & furniture",
+   "clipper": "nav.category-nav",
+   "rect": {
+    "l": 1410,
+    "t": 121,
+    "r": 1612,
+    "b": 169,
+    "w": 202,
+    "h": 48
+   },
+   "clip": {
+    "l": 0,
+    "t": 121,
+    "r": 1440,
+    "b": 169,
+    "w": 1440,
+    "h": 48
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 156,
+   "path": "nav.category-nav > ul > li > a",
+   "text": "home decor & furniture",
+   "clipper": "nav.category-nav",
+   "rect": {
+    "l": 1426,
+    "t": 135,
+    "r": 1596,
+    "b": 154,
+    "w": 170,
+    "h": 19
+   },
+   "clip": {
+    "l": 0,
+    "t": 121,
+    "r": 1440,
+    "b": 169,
+    "w": 1440,
+    "h": 48
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 8,
+   "hiddenLines": 0,
+   "path": "ul > li > a > span",
+   "text": "outdoor power equipment",
+   "clipper": "ul",
+   "rect": {
+    "l": 1230,
+    "t": 944,
+    "r": 1282,
+    "b": 961,
+    "w": 51,
+    "h": 17
+   },
+   "clip": {
+    "l": 50,
+    "t": 851,
+    "r": 1390,
+    "b": 985,
+    "w": 1340,
+    "h": 134
+   },
+   "lines": 3
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 28,
+   "path": "section.popular-categories > ul > li > a",
+   "text": "fencing & gates",
+   "clipper": "ul",
+   "rect": {
+    "l": 1326,
+    "t": 851,
+    "r": 1418,
+    "b": 985,
+    "w": 92,
+    "h": 134
+   },
+   "clip": {
+    "l": 50,
+    "t": 851,
+    "r": 1390,
+    "b": 985,
+    "w": 1340,
+    "h": 134
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 13,
+   "path": "ul > li > a > span",
+   "text": "fencing & gates",
+   "clipper": "ul",
+   "rect": {
+    "l": 1341,
+    "t": 952,
+    "r": 1403,
+    "b": 969,
+    "w": 62,
+    "h": 17
+   },
+   "clip": {
+    "l": 50,
+    "t": 851,
+    "r": 1390,
+    "b": 985,
+    "w": 1340,
+    "h": 134
+   },
+   "lines": 2
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 166,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-image",
+   "text": "producer's pride scratch grains poultry feed, 50 lb. bag",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 674,
+    "t": 1376,
+    "r": 874,
+    "b": 1576,
+    "w": 200,
+    "h": 200
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-score",
+   "text": "4.6",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 774,
+    "t": 1593,
+    "r": 791,
+    "b": 1607,
+    "w": 17,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(5785)",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 795,
+    "t": 1593,
+    "r": 831,
+    "b": 1607,
+    "w": 35,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 150,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride scratch grains poultry feed, 50 lb. bag",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 690,
+    "t": 1616,
+    "r": 858,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 144,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride scratch grains poultry feed, 50 lb. bag",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 690,
+    "t": 1615,
+    "r": 842,
+    "b": 1632,
+    "w": 152,
+    "h": 17
+   },
+   "clip": {
+    "l": 690,
+    "t": 1616,
+    "r": 858,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 30,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > p.product-card-price",
+   "text": "$15",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 690,
+    "t": 1670,
+    "r": 738,
+    "b": 1704,
+    "w": 48,
+    "h": 34
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-price > sup",
+   "text": ".49",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 738,
+    "t": 1671,
+    "r": 758,
+    "b": 1688,
+    "w": 20,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 150,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 690,
+    "t": 1732,
+    "r": 858,
+    "b": 1772,
+    "w": 168,
+    "h": 40
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 739,
+    "t": 1743,
+    "r": 809,
+    "b": 1760,
+    "w": 70,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-image",
+   "text": "producer's pride 16% layer crumble chicken feed, 50 lb. bag",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 886,
+    "t": 1376,
+    "r": 1086,
+    "b": 1576,
+    "w": 200,
+    "h": 200
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-score",
+   "text": "4.5",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 986,
+    "t": 1593,
+    "r": 1003,
+    "b": 1607,
+    "w": 17,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(1074)",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1007,
+    "t": 1593,
+    "r": 1043,
+    "b": 1607,
+    "w": 35,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 16% layer crumble chicken feed, 50 lb. bag",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 902,
+    "t": 1616,
+    "r": 1070,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 16% layer crumble chicken feed, 50 lb. bag",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 902,
+    "t": 1615,
+    "r": 1033,
+    "b": 1632,
+    "w": 131,
+    "h": 17
+   },
+   "clip": {
+    "l": 902,
+    "t": 1616,
+    "r": 1070,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > p.product-card-price",
+   "text": "$17",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 902,
+    "t": 1670,
+    "r": 950,
+    "b": 1704,
+    "w": 48,
+    "h": 34
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-price > sup",
+   "text": ".19",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 950,
+    "t": 1671,
+    "r": 970,
+    "b": 1688,
+    "w": 20,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 902,
+    "t": 1732,
+    "r": 1070,
+    "b": 1772,
+    "w": 168,
+    "h": 40
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 951,
+    "t": 1743,
+    "r": 1021,
+    "b": 1760,
+    "w": 70,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-image",
+   "text": "producer's pride 12% sweet textured livestock feed, 50 lb. b",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1098,
+    "t": 1376,
+    "r": 1298,
+    "b": 1576,
+    "w": 200,
+    "h": 200
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-score",
+   "text": "4.6",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1198,
+    "t": 1593,
+    "r": 1215,
+    "b": 1607,
+    "w": 17,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(4086)",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1219,
+    "t": 1593,
+    "r": 1255,
+    "b": 1607,
+    "w": 35,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 12% sweet textured livestock feed, 50 lb. b",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1114,
+    "t": 1616,
+    "r": 1282,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 12% sweet textured livestock feed, 50 lb. b",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 1114,
+    "t": 1615,
+    "r": 1245,
+    "b": 1632,
+    "w": 131,
+    "h": 17
+   },
+   "clip": {
+    "l": 1114,
+    "t": 1616,
+    "r": 1282,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > p.product-card-price",
+   "text": "$14",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1114,
+    "t": 1670,
+    "r": 1162,
+    "b": 1704,
+    "w": 48,
+    "h": 34
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-price > sup",
+   "text": ".49",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1162,
+    "t": 1671,
+    "r": 1182,
+    "b": 1688,
+    "w": 20,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1114,
+    "t": 1732,
+    "r": 1282,
+    "b": 1772,
+    "w": 168,
+    "h": 40
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1163,
+    "t": 1743,
+    "r": 1233,
+    "b": 1760,
+    "w": 70,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-image",
+   "text": "retriever complete nutrition adult savory chicken mini chunk",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1310,
+    "t": 1376,
+    "r": 1510,
+    "b": 1576,
+    "w": 200,
+    "h": 200
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-score",
+   "text": "4.5",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1410,
+    "t": 1593,
+    "r": 1427,
+    "b": 1607,
+    "w": 17,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 27,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(4037)",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1431,
+    "t": 1593,
+    "r": 1467,
+    "b": 1607,
+    "w": 35,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "retriever complete nutrition adult savory chicken mini chunk",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1326,
+    "t": 1616,
+    "r": 1494,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 1,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "retriever complete nutrition adult savory chicken mini chunk",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 1326,
+    "t": 1615,
+    "r": 1445,
+    "b": 1632,
+    "w": 119,
+    "h": 17
+   },
+   "clip": {
+    "l": 1326,
+    "t": 1616,
+    "r": 1494,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "lines": 5
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > p.product-card-price",
+   "text": "$26",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1326,
+    "t": 1670,
+    "r": 1374,
+    "b": 1704,
+    "w": 48,
+    "h": 34
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.product-row > li.product-card > p.product-card-price > sup",
+   "text": ".99",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1374,
+    "t": 1671,
+    "r": 1394,
+    "b": 1688,
+    "w": 20,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1326,
+    "t": 1732,
+    "r": 1494,
+    "b": 1772,
+    "w": 168,
+    "h": 40
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 5,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1375,
+    "t": 1743,
+    "r": 1445,
+    "b": 1760,
+    "w": 70,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 1292,
+    "r": 708,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "standlee premium western forage premium alfalfa hay pellet h",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 772,
+    "t": 1615,
+    "r": 886,
+    "b": 1632,
+    "w": 114,
+    "h": 17
+   },
+   "clip": {
+    "l": 772,
+    "t": 1616,
+    "r": 940,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "lines": 4
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 166,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-image",
+   "text": "tractor supply pelletized bedding for horses and small anima",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1392,
+    "t": 1376,
+    "r": 1592,
+    "b": 1576,
+    "w": 200,
+    "h": 200
+   },
+   "clip": {
+    "l": 732,
+    "t": 1292,
+    "r": 1426,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 150,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "tractor supply pelletized bedding for horses and small anima",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1408,
+    "t": 1616,
+    "r": 1576,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "clip": {
+    "l": 732,
+    "t": 1292,
+    "r": 1426,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 136,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "tractor supply pelletized bedding for horses and small anima",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 1408,
+    "t": 1615,
+    "r": 1562,
+    "b": 1632,
+    "w": 154,
+    "h": 17
+   },
+   "clip": {
+    "l": 1408,
+    "t": 1616,
+    "r": 1576,
+    "b": 1664,
+    "w": 168,
+    "h": 48
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 14,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > p.product-card-price",
+   "text": "$7",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1408,
+    "t": 1670,
+    "r": 1440,
+    "b": 1704,
+    "w": 32,
+    "h": 34
+   },
+   "clip": {
+    "l": 732,
+    "t": 1292,
+    "r": 1426,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 150,
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.product-panel.half",
+   "rect": {
+    "l": 1408,
+    "t": 1732,
+    "r": 1576,
+    "b": 1772,
+    "w": 168,
+    "h": 40
+   },
+   "clip": {
+    "l": 732,
+    "t": 1292,
+    "r": 1426,
+    "b": 1812,
+    "w": 694,
+    "h": 520
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 1,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "worthington 100 lb. steel dot vertical lp cylinder propane t",
+   "clipper": "h4",
+   "rect": {
+    "l": 38,
+    "t": 2196,
+    "r": 195,
+    "b": 2213,
+    "w": 157,
+    "h": 17
+   },
+   "clip": {
+    "l": 38,
+    "t": 2197,
+    "r": 218,
+    "b": 2229,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 1,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "winchester safes 36 long gun 22.5 cu. ft. electronic lock gu",
+   "clipper": "h4",
+   "rect": {
+    "l": 262,
+    "t": 2196,
+    "r": 425,
+    "b": 2213,
+    "w": 163,
+    "h": 17
+   },
+   "clip": {
+    "l": 262,
+    "t": 2197,
+    "r": 442,
+    "b": 2229,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "mr. heater liquid propane big buddy portable heater, 450 sq.",
+   "clipper": "h4",
+   "rect": {
+    "l": 710,
+    "t": 2196,
+    "r": 872,
+    "b": 2213,
+    "w": 162,
+    "h": 17
+   },
+   "clip": {
+    "l": 710,
+    "t": 2197,
+    "r": 890,
+    "b": 2229,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 1,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "starlink mini internet kit, kickstand, pipe adapter, 15m dc ",
+   "clipper": "h4",
+   "rect": {
+    "l": 1158,
+    "t": 2196,
+    "r": 1310,
+    "b": 2213,
+    "w": 152,
+    "h": 17
+   },
+   "clip": {
+    "l": 1158,
+    "t": 2197,
+    "r": 1338,
+    "b": 2229,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 160,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "4.7 out of 5 stars with 641 reviews4.7 (641) champion power ",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 2047,
+    "r": 1562,
+    "b": 2259,
+    "w": 180,
+    "h": 212
+   },
+   "clip": {
+    "l": 22,
+    "t": 2031,
+    "r": 1402,
+    "b": 2366,
+    "w": 1380,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 1,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "champion power equipment 5000/4000 w rv ready portable gener",
+   "clipper": "h4",
+   "rect": {
+    "l": 1382,
+    "t": 2196,
+    "r": 1559,
+    "b": 2213,
+    "w": 177,
+    "h": 17
+   },
+   "clip": {
+    "l": 1382,
+    "t": 2197,
+    "r": 1562,
+    "b": 2229,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 47,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$629.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 2237,
+    "r": 1449,
+    "b": 2259,
+    "w": 67,
+    "h": 22
+   },
+   "clip": {
+    "l": 22,
+    "t": 2031,
+    "r": 1402,
+    "b": 2366,
+    "w": 1380,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 160,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 2293,
+    "r": 1562,
+    "b": 2333,
+    "w": 180,
+    "h": 40
+   },
+   "clip": {
+    "l": 22,
+    "t": 2031,
+    "r": 1402,
+    "b": 2366,
+    "w": 1380,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 68,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1436,
+    "t": 2304,
+    "r": 1508,
+    "b": 2321,
+    "w": 71,
+    "h": 17
+   },
+   "clip": {
+    "l": 22,
+    "t": 2031,
+    "r": 1402,
+    "b": 2366,
+    "w": 1380,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "us stove 900 sq. ft. wood-burning epa certified small cast-i",
+   "clipper": "h4",
+   "rect": {
+    "l": 38,
+    "t": 2811,
+    "r": 203,
+    "b": 2828,
+    "w": 165,
+    "h": 17
+   },
+   "clip": {
+    "l": 38,
+    "t": 2812,
+    "r": 218,
+    "b": 2844,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "pit boss 5-series vertical pellet smoker with wi-fi, black a",
+   "clipper": "h4",
+   "rect": {
+    "l": 486,
+    "t": 2811,
+    "r": 642,
+    "b": 2828,
+    "w": 156,
+    "h": 17
+   },
+   "clip": {
+    "l": 486,
+    "t": 2812,
+    "r": 666,
+    "b": 2844,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "pit boss 1000d3 wood pellet grill and smoker, black",
+   "clipper": "h4",
+   "rect": {
+    "l": 710,
+    "t": 2811,
+    "r": 853,
+    "b": 2828,
+    "w": 143,
+    "h": 17
+   },
+   "clip": {
+    "l": 710,
+    "t": 2812,
+    "r": 890,
+    "b": 2844,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "coleman powersports 196cc 2-seater gas-powered go kart",
+   "clipper": "h4",
+   "rect": {
+    "l": 934,
+    "t": 2811,
+    "r": 1072,
+    "b": 2828,
+    "w": 138,
+    "h": 17
+   },
+   "clip": {
+    "l": 934,
+    "t": 2812,
+    "r": 1114,
+    "b": 2844,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 160,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "0.0 out of 5 stars with 0 reviews0.0 (0) paradise horses 22 ",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 2662,
+    "r": 1562,
+    "b": 2889,
+    "w": 180,
+    "h": 227
+   },
+   "clip": {
+    "l": 22,
+    "t": 2646,
+    "r": 1402,
+    "b": 2981,
+    "w": 1380,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "paradise horses 22 pc. farm vet toy playset, 10 in., ages 3+",
+   "clipper": "h4",
+   "rect": {
+    "l": 1382,
+    "t": 2811,
+    "r": 1562,
+    "b": 2828,
+    "w": 180,
+    "h": 17
+   },
+   "clip": {
+    "l": 1382,
+    "t": 2812,
+    "r": 1562,
+    "b": 2844,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 37,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$27.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 2852,
+    "r": 1439,
+    "b": 2874,
+    "w": 57,
+    "h": 22
+   },
+   "clip": {
+    "l": 22,
+    "t": 2646,
+    "r": 1402,
+    "b": 2981,
+    "w": 1380,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 38,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-was",
+   "text": "was $34.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 2877,
+    "r": 1440,
+    "b": 2890,
+    "w": 58,
+    "h": 13
+   },
+   "clip": {
+    "l": 22,
+    "t": 2646,
+    "r": 1402,
+    "b": 2981,
+    "w": 1380,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 160,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 2908,
+    "r": 1562,
+    "b": 2948,
+    "w": 180,
+    "h": 40
+   },
+   "clip": {
+    "l": 22,
+    "t": 2646,
+    "r": 1402,
+    "b": 2981,
+    "w": 1380,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 68,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1436,
+    "t": 2920,
+    "r": 1508,
+    "b": 2937,
+    "w": 71,
+    "h": 17
+   },
+   "clip": {
+    "l": 22,
+    "t": 2646,
+    "r": 1402,
+    "b": 2981,
+    "w": 1380,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 15,
+   "path": "section.product-panel.sale > ul.product-tabs > li > button",
+   "text": "boots & shoes",
+   "clipper": "section.product-panel.sale",
+   "rect": {
+    "l": 1317,
+    "t": 3323,
+    "r": 1441,
+    "b": 3357,
+    "w": 124,
+    "h": 34
+   },
+   "clip": {
+    "l": 14,
+    "t": 3253,
+    "r": 1426,
+    "b": 3865,
+    "w": 1412,
+    "h": 612
+   }
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 84,
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.product-card-image",
+   "text": "rugged ranch outdoor wooden dog house",
+   "clipper": "section.product-panel.sale",
+   "rect": {
+    "l": 1310,
+    "t": 3385,
+    "r": 1510,
+    "b": 3585,
+    "w": 200,
+    "h": 200
+   },
+   "clip": {
+    "l": 14,
+    "t": 3253,
+    "r": 1426,
+    "b": 3865,
+    "w": 1412,
+    "h": 612
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 6,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(9)",
+   "clipper": "section.product-panel.sale",
+   "rect": {
+    "l": 1431,
+    "t": 3602,
+    "r": 1446,
+    "b": 3616,
+    "w": 15,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 3253,
+    "r": 1426,
+    "b": 3865,
+    "w": 1412,
+    "h": 612
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 68,
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.product-card-title",
+   "text": "rugged ranch outdoor wooden dog house",
+   "clipper": "section.product-panel.sale",
+   "rect": {
+    "l": 1326,
+    "t": 3625,
+    "r": 1494,
+    "b": 3673,
+    "w": 168,
+    "h": 48
+   },
+   "clip": {
+    "l": 14,
+    "t": 3253,
+    "r": 1426,
+    "b": 3865,
+    "w": 1412,
+    "h": 612
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 44,
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.product-card-title",
+   "text": "rugged ranch outdoor wooden dog house",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 1326,
+    "t": 3624,
+    "r": 1470,
+    "b": 3641,
+    "w": 144,
+    "h": 17
+   },
+   "clip": {
+    "l": 1326,
+    "t": 3625,
+    "r": 1494,
+    "b": 3673,
+    "w": 168,
+    "h": 48
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 22,
+   "path": "ul.product-row > li.product-card > p.product-card-price > sup",
+   "text": ".99-$237",
+   "clipper": "section.product-panel.sale",
+   "rect": {
+    "l": 1390,
+    "t": 3680,
+    "r": 1448,
+    "b": 3697,
+    "w": 58,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 3253,
+    "r": 1426,
+    "b": 3865,
+    "w": 1412,
+    "h": 612
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 17,
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > p.product-card-was",
+   "text": "was $199.99-$339.99",
+   "clipper": "section.product-panel.sale",
+   "rect": {
+    "l": 1326,
+    "t": 3713,
+    "r": 1443,
+    "b": 3727,
+    "w": 117,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 3253,
+    "r": 1426,
+    "b": 3865,
+    "w": 1412,
+    "h": 612
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 68,
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.button.pill",
+   "text": "choose options",
+   "clipper": "section.product-panel.sale",
+   "rect": {
+    "l": 1326,
+    "t": 3785,
+    "r": 1494,
+    "b": 3825,
+    "w": 168,
+    "h": 40
+   },
+   "clip": {
+    "l": 14,
+    "t": 3253,
+    "r": 1426,
+    "b": 3865,
+    "w": 1412,
+    "h": 612
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 33,
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.button.pill",
+   "text": "choose options",
+   "clipper": "section.product-panel.sale",
+   "rect": {
+    "l": 1361,
+    "t": 3796,
+    "r": 1459,
+    "b": 3813,
+    "w": 98,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 3253,
+    "r": 1426,
+    "b": 3865,
+    "w": 1412,
+    "h": 612
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "triple crown diamond senior horse feed, 50 lb. bag",
+   "clipper": "h4",
+   "rect": {
+    "l": 38,
+    "t": 4310,
+    "r": 176,
+    "b": 4327,
+    "w": 138,
+    "h": 17
+   },
+   "clip": {
+    "l": 38,
+    "t": 4311,
+    "r": 218,
+    "b": 4343,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "purina beggin' strips original with bacon flavor dog treats,",
+   "clipper": "h4",
+   "rect": {
+    "l": 262,
+    "t": 4310,
+    "r": 441,
+    "b": 4327,
+    "w": 179,
+    "h": 17
+   },
+   "clip": {
+    "l": 262,
+    "t": 4311,
+    "r": 442,
+    "b": 4343,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 1,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "sportmix 21/8 performance bite size adult meat meal recipe d",
+   "clipper": "h4",
+   "rect": {
+    "l": 486,
+    "t": 4310,
+    "r": 660,
+    "b": 4327,
+    "w": 174,
+    "h": 17
+   },
+   "clip": {
+    "l": 486,
+    "t": 4311,
+    "r": 666,
+    "b": 4343,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "pork chomps roasted pork twist dog chew treats, 15 ct.",
+   "clipper": "h4",
+   "rect": {
+    "l": 710,
+    "t": 4310,
+    "r": 881,
+    "b": 4327,
+    "w": 171,
+    "h": 17
+   },
+   "clip": {
+    "l": 710,
+    "t": 4311,
+    "r": 890,
+    "b": 4343,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "impeckables crawler crunch all-natural chicken treats, 6 lb.",
+   "clipper": "h4",
+   "rect": {
+    "l": 934,
+    "t": 4310,
+    "r": 1069,
+    "b": 4327,
+    "w": 135,
+    "h": 17
+   },
+   "clip": {
+    "l": 934,
+    "t": 4311,
+    "r": 1114,
+    "b": 4343,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 1,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "4health small breed turkey and chicken stew flavor wet dog f",
+   "clipper": "h4",
+   "rect": {
+    "l": 1158,
+    "t": 4310,
+    "r": 1327,
+    "b": 4327,
+    "w": 169,
+    "h": 17
+   },
+   "clip": {
+    "l": 1158,
+    "t": 4311,
+    "r": 1338,
+    "b": 4343,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 5
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 36,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > span.compact-card-badge",
+   "text": "top rated",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1375,
+    "t": 4148,
+    "r": 1438,
+    "b": 4165,
+    "w": 63,
+    "h": 17
+   },
+   "clip": {
+    "l": 22,
+    "t": 4145,
+    "r": 1402,
+    "b": 4480,
+    "w": 1380,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 160,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "5.0 out of 5 stars with 1 reviews5.0 (1) wholesomes healthy ",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 4161,
+    "r": 1562,
+    "b": 4373,
+    "w": 180,
+    "h": 212
+   },
+   "clip": {
+    "l": 22,
+    "t": 4145,
+    "r": 1402,
+    "b": 4480,
+    "w": 1380,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "wholesomes healthy kitten complete care with real chicken",
+   "clipper": "h4",
+   "rect": {
+    "l": 1382,
+    "t": 4310,
+    "r": 1554,
+    "b": 4327,
+    "w": 172,
+    "h": 17
+   },
+   "clip": {
+    "l": 1382,
+    "t": 4311,
+    "r": 1562,
+    "b": 4343,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 37,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$16.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 4351,
+    "r": 1439,
+    "b": 4373,
+    "w": 57,
+    "h": 22
+   },
+   "clip": {
+    "l": 22,
+    "t": 4145,
+    "r": 1402,
+    "b": 4480,
+    "w": 1380,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 160,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1382,
+    "t": 4407,
+    "r": 1562,
+    "b": 4447,
+    "w": 180,
+    "h": 40
+   },
+   "clip": {
+    "l": 22,
+    "t": 4145,
+    "r": 1402,
+    "b": 4480,
+    "w": 1380,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 68,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1436,
+    "t": 4419,
+    "r": 1508,
+    "b": 4436,
+    "w": 71,
+    "h": 17
+   },
+   "clip": {
+    "l": 22,
+    "t": 4145,
+    "r": 1402,
+    "b": 4480,
+    "w": 1380,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 3,
+   "hiddenLines": 0,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride all-purpose whole corn livestock feed, 50 l",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 54,
+    "t": 5203,
+    "r": 179,
+    "b": 5220,
+    "w": 125,
+    "h": 17
+   },
+   "clip": {
+    "l": 54,
+    "t": 5204,
+    "r": 222,
+    "b": 5249,
+    "w": 168,
+    "h": 45
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 3,
+   "hiddenLines": 0,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-title",
+   "text": "tractor supply flake premium pine shavings, 8 cu. ft.",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 690,
+    "t": 5203,
+    "r": 816,
+    "b": 5220,
+    "w": 126,
+    "h": 17
+   },
+   "clip": {
+    "l": 690,
+    "t": 5204,
+    "r": 858,
+    "b": 5249,
+    "w": 168,
+    "h": 45
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 3,
+   "hiddenLines": 0,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-title",
+   "text": "tractor supply pelletized bedding for horses and small anima",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 902,
+    "t": 5203,
+    "r": 1056,
+    "b": 5220,
+    "w": 154,
+    "h": 17
+   },
+   "clip": {
+    "l": 902,
+    "t": 5204,
+    "r": 1070,
+    "b": 5249,
+    "w": 168,
+    "h": 45
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 3,
+   "hiddenLines": 0,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride scratch grains poultry feed, 50 lb. bag",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 1114,
+    "t": 5203,
+    "r": 1266,
+    "b": 5220,
+    "w": 152,
+    "h": 17
+   },
+   "clip": {
+    "l": 1114,
+    "t": 5204,
+    "r": 1282,
+    "b": 5249,
+    "w": 168,
+    "h": 45
+   },
+   "lines": 3
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 84,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-image",
+   "text": "producer's pride 12% sweet textured livestock feed, 50 lb. b",
+   "clipper": "section.product-panel.trending",
+   "rect": {
+    "l": 1310,
+    "t": 4964,
+    "r": 1510,
+    "b": 5164,
+    "w": 200,
+    "h": 200
+   },
+   "clip": {
+    "l": 14,
+    "t": 4876,
+    "r": 1426,
+    "b": 5368,
+    "w": 1412,
+    "h": 492
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 27,
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(4086)",
+   "clipper": "section.product-panel.trending",
+   "rect": {
+    "l": 1431,
+    "t": 5181,
+    "r": 1467,
+    "b": 5195,
+    "w": 35,
+    "h": 14
+   },
+   "clip": {
+    "l": 14,
+    "t": 4876,
+    "r": 1426,
+    "b": 5368,
+    "w": 1412,
+    "h": 492
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 68,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 12% sweet textured livestock feed, 50 lb. b",
+   "clipper": "section.product-panel.trending",
+   "rect": {
+    "l": 1326,
+    "t": 5204,
+    "r": 1494,
+    "b": 5249,
+    "w": 168,
+    "h": 45
+   },
+   "clip": {
+    "l": 14,
+    "t": 4876,
+    "r": 1426,
+    "b": 5368,
+    "w": 1412,
+    "h": 492
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 3,
+   "hiddenLines": 0,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 12% sweet textured livestock feed, 50 lb. b",
+   "clipper": "a.product-card-title",
+   "rect": {
+    "l": 1326,
+    "t": 5203,
+    "r": 1457,
+    "b": 5220,
+    "w": 131,
+    "h": 17
+   },
+   "clip": {
+    "l": 1326,
+    "t": 5204,
+    "r": 1494,
+    "b": 5249,
+    "w": 168,
+    "h": 45
+   },
+   "lines": 3
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 68,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "section.product-panel.trending",
+   "rect": {
+    "l": 1326,
+    "t": 5288,
+    "r": 1494,
+    "b": 5328,
+    "w": 168,
+    "h": 40
+   },
+   "clip": {
+    "l": 14,
+    "t": 4876,
+    "r": 1426,
+    "b": 5368,
+    "w": 1412,
+    "h": 492
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 19,
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "section.product-panel.trending",
+   "rect": {
+    "l": 1375,
+    "t": 5299,
+    "r": 1445,
+    "b": 5316,
+    "w": 70,
+    "h": 17
+   },
+   "clip": {
+    "l": 14,
+    "t": 4876,
+    "r": 1426,
+    "b": 5368,
+    "w": 1412,
+    "h": 492
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 33,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "(9386)",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 679,
+    "t": 5633,
+    "r": 714,
+    "b": 5647,
+    "w": 35,
+    "h": 14
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "tractor supply pelletized bedding for horses and small anima",
+   "clipper": "h4",
+   "rect": {
+    "l": 54,
+    "t": 5654,
+    "r": 208,
+    "b": 5671,
+    "w": 154,
+    "h": 17
+   },
+   "clip": {
+    "l": 54,
+    "t": 5655,
+    "r": 234,
+    "b": 5687,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "4.6",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 882,
+    "t": 5633,
+    "r": 899,
+    "b": 5647,
+    "w": 17,
+    "h": 14
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "(14)",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 903,
+    "t": 5633,
+    "r": 924,
+    "b": 5647,
+    "w": 22,
+    "h": 14
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "4.9",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1106,
+    "t": 5633,
+    "r": 1123,
+    "b": 5647,
+    "w": 17,
+    "h": 14
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "(463)",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1127,
+    "t": 5633,
+    "r": 1155,
+    "b": 5647,
+    "w": 29,
+    "h": 14
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "4.7 out of 5 stars with 3 reviews4.7 (3) red shed 24 in. blo",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 726,
+    "t": 5505,
+    "r": 906,
+    "b": 5732,
+    "w": 180,
+    "h": 227
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "4.7",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1330,
+    "t": 5633,
+    "r": 1347,
+    "b": 5647,
+    "w": 17,
+    "h": 14
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "(3)",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1351,
+    "t": 5633,
+    "r": 1366,
+    "b": 5647,
+    "w": 15,
+    "h": 14
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "red shed 24 in. blow mold led goose christmas decoration",
+   "clipper": "h4",
+   "rect": {
+    "l": 726,
+    "t": 5654,
+    "r": 891,
+    "b": 5671,
+    "w": 165,
+    "h": 17
+   },
+   "clip": {
+    "l": 726,
+    "t": 5655,
+    "r": 906,
+    "b": 5687,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$31.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 726,
+    "t": 5695,
+    "r": 783,
+    "b": 5717,
+    "w": 57,
+    "h": 22
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-was",
+   "text": "was $39.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 726,
+    "t": 5720,
+    "r": 784,
+    "b": 5733,
+    "w": 58,
+    "h": 13
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-save",
+   "text": "save $8.00",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 787,
+    "t": 5720,
+    "r": 841,
+    "b": 5733,
+    "w": 54,
+    "h": 13
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 726,
+    "t": 5751,
+    "r": 906,
+    "b": 5791,
+    "w": 180,
+    "h": 40
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 780,
+    "t": 5763,
+    "r": 852,
+    "b": 5780,
+    "w": 71,
+    "h": 17
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "4.4 out of 5 stars with 1822 reviews4.4 (1822) producer's pr",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 950,
+    "t": 5505,
+    "r": 1130,
+    "b": 5717,
+    "w": 180,
+    "h": 212
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "producer's pride 16% layer pelleted chicken feed, 50 lb. bag",
+   "clipper": "h4",
+   "rect": {
+    "l": 950,
+    "t": 5654,
+    "r": 1118,
+    "b": 5671,
+    "w": 168,
+    "h": 17
+   },
+   "clip": {
+    "l": 950,
+    "t": 5655,
+    "r": 1130,
+    "b": 5687,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$17.19",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 950,
+    "t": 5695,
+    "r": 1007,
+    "b": 5717,
+    "w": 57,
+    "h": 22
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 950,
+    "t": 5751,
+    "r": 1130,
+    "b": 5791,
+    "w": 180,
+    "h": 40
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1004,
+    "t": 5763,
+    "r": 1076,
+    "b": 5780,
+    "w": 71,
+    "h": 17
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "0.0 out of 5 stars with 0 reviews0.0 (0) red shed gingerbrea",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1174,
+    "t": 5505,
+    "r": 1354,
+    "b": 5732,
+    "w": 180,
+    "h": 227
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "red shed gingerbread cat christmas throw pillow, 15 in.",
+   "clipper": "h4",
+   "rect": {
+    "l": 1174,
+    "t": 5654,
+    "r": 1337,
+    "b": 5671,
+    "w": 163,
+    "h": 17
+   },
+   "clip": {
+    "l": 1174,
+    "t": 5655,
+    "r": 1354,
+    "b": 5687,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$15.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1174,
+    "t": 5695,
+    "r": 1231,
+    "b": 5717,
+    "w": 57,
+    "h": 22
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-was",
+   "text": "was $19.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1174,
+    "t": 5720,
+    "r": 1232,
+    "b": 5733,
+    "w": 58,
+    "h": 13
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-save",
+   "text": "save $4.00",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1235,
+    "t": 5720,
+    "r": 1289,
+    "b": 5733,
+    "w": 54,
+    "h": 13
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1174,
+    "t": 5751,
+    "r": 1354,
+    "b": 5791,
+    "w": 180,
+    "h": 40
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1228,
+    "t": 5763,
+    "r": 1300,
+    "b": 5780,
+    "w": 71,
+    "h": 17
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "0.0 out of 5 stars with 0 reviews0.0 (0) red shed 96 in. out",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1398,
+    "t": 5505,
+    "r": 1578,
+    "b": 5732,
+    "w": 180,
+    "h": 227
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   }
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "cut": 16,
+   "hiddenLines": 0,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "red shed 96 in. outdoor inflatable chicken coop christmas de",
+   "clipper": "h4",
+   "rect": {
+    "l": 1398,
+    "t": 5654,
+    "r": 1548,
+    "b": 5671,
+    "w": 150,
+    "h": 17
+   },
+   "clip": {
+    "l": 1398,
+    "t": 5655,
+    "r": 1578,
+    "b": 5687,
+    "w": 180,
+    "h": 32
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 25,
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$119.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1398,
+    "t": 5695,
+    "r": 1465,
+    "b": 5717,
+    "w": 67,
+    "h": 22
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 22,
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-was",
+   "text": "was $149.99",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1398,
+    "t": 5720,
+    "r": 1462,
+    "b": 5733,
+    "w": 64,
+    "h": 13
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "clipper": "div.compact-track",
+   "rect": {
+    "l": 1398,
+    "t": 5751,
+    "r": 1578,
+    "b": 5791,
+    "w": 180,
+    "h": 40
+   },
+   "clip": {
+    "l": 38,
+    "t": 5489,
+    "r": 681,
+    "b": 5824,
+    "w": 643,
+    "h": 335
+   }
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 36,
+   "y": 9,
+   "w": 429,
+   "h": 22
+  },
+  {
+   "x": 477,
+   "y": 12,
+   "w": 3,
+   "h": 17
+  },
+  {
+   "x": 492,
+   "y": 11,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 900,
+   "y": 11,
+   "w": 77,
+   "h": 17
+  },
+  {
+   "x": 1009,
+   "y": 11,
+   "w": 106,
+   "h": 17
+  },
+  {
+   "x": 1147,
+   "y": 11,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1250,
+   "y": 11,
+   "w": 58,
+   "h": 17
+  },
+  {
+   "x": 1339,
+   "y": 11,
+   "w": 65,
+   "h": 17
+  },
+  {
+   "x": 270,
+   "y": 61,
+   "w": 150,
+   "h": 17
+  },
+  {
+   "x": 270,
+   "y": 81,
+   "w": 83,
+   "h": 17
+  },
+  {
+   "x": 492,
+   "y": 63,
+   "w": 50,
+   "h": 14
+  },
+  {
+   "x": 492,
+   "y": 80,
+   "w": 41,
+   "h": 17
+  },
+  {
+   "x": 1074,
+   "y": 73,
+   "w": 73,
+   "h": 15
+  },
+  {
+   "x": 1237,
+   "y": 61,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 1237,
+   "y": 83,
+   "w": 75,
+   "h": 14
+  },
+  {
+   "x": 32,
+   "y": 135,
+   "w": 73,
+   "h": 19
+  },
+  {
+   "x": 137,
+   "y": 135,
+   "w": 24,
+   "h": 19
+  },
+  {
+   "x": 193,
+   "y": 135,
+   "w": 107,
+   "h": 19
+  },
+  {
+   "x": 332,
+   "y": 135,
+   "w": 139,
+   "h": 19
+  },
+  {
+   "x": 503,
+   "y": 135,
+   "w": 111,
+   "h": 19
+  },
+  {
+   "x": 646,
+   "y": 135,
+   "w": 43,
+   "h": 19
+  },
+  {
+   "x": 721,
+   "y": 135,
+   "w": 59,
+   "h": 19
+  },
+  {
+   "x": 812,
+   "y": 135,
+   "w": 104,
+   "h": 19
+  },
+  {
+   "x": 948,
+   "y": 135,
+   "w": 68,
+   "h": 19
+  },
+  {
+   "x": 1047,
+   "y": 135,
+   "w": 39,
+   "h": 19
+  },
+  {
+   "x": 1119,
+   "y": 135,
+   "w": 50,
+   "h": 19
+  },
+  {
+   "x": 1201,
+   "y": 135,
+   "w": 34,
+   "h": 19
+  },
+  {
+   "x": 1266,
+   "y": 135,
+   "w": 128,
+   "h": 19
+  },
+  {
+   "x": 1426,
+   "y": 135,
+   "w": 170,
+   "h": 19
+  },
+  {
+   "x": 86,
+   "y": 211,
+   "w": 249,
+   "h": 29
+  },
+  {
+   "x": 86,
+   "y": 239,
+   "w": 170,
+   "h": 29
+  },
+  {
+   "x": 410,
+   "y": 216,
+   "w": 86,
+   "h": 14
+  },
+  {
+   "x": 630,
+   "y": 216,
+   "w": 144,
+   "h": 14
+  },
+  {
+   "x": 410,
+   "y": 250,
+   "w": 158,
+   "h": 14
+  },
+  {
+   "x": 630,
+   "y": 250,
+   "w": 116,
+   "h": 14
+  },
+  {
+   "x": 862,
+   "y": 231,
+   "w": 176,
+   "h": 17
+  },
+  {
+   "x": 50,
+   "y": 802,
+   "w": 261,
+   "h": 29
+  },
+  {
+   "x": 82,
+   "y": 960,
+   "w": 27,
+   "h": 17
+  },
+  {
+   "x": 180,
+   "y": 960,
+   "w": 65,
+   "h": 17
+  },
+  {
+   "x": 301,
+   "y": 952,
+   "w": 54,
+   "h": 17
+  },
+  {
+   "x": 308,
+   "y": 968,
+   "w": 40,
+   "h": 17
+  },
+  {
+   "x": 428,
+   "y": 960,
+   "w": 33,
+   "h": 17
+  },
+  {
+   "x": 543,
+   "y": 960,
+   "w": 34,
+   "h": 17
+  },
+  {
+   "x": 665,
+   "y": 960,
+   "w": 21,
+   "h": 17
+  },
+  {
+   "x": 755,
+   "y": 952,
+   "w": 74,
+   "h": 17
+  },
+  {
+   "x": 774,
+   "y": 968,
+   "w": 37,
+   "h": 17
+  },
+  {
+   "x": 893,
+   "y": 960,
+   "w": 30,
+   "h": 17
+  },
+  {
+   "x": 996,
+   "y": 960,
+   "w": 56,
+   "h": 17
+  },
+  {
+   "x": 1109,
+   "y": 952,
+   "w": 62,
+   "h": 17
+  },
+  {
+   "x": 1116,
+   "y": 968,
+   "w": 48,
+   "h": 17
+  },
+  {
+   "x": 1230,
+   "y": 944,
+   "w": 51,
+   "h": 17
+  },
+  {
+   "x": 1236,
+   "y": 960,
+   "w": 40,
+   "h": 17
+  },
+  {
+   "x": 1222,
+   "y": 976,
+   "w": 67,
+   "h": 17
+  },
+  {
+   "x": 1341,
+   "y": 952,
+   "w": 62,
+   "h": 17
+  },
+  {
+   "x": 1354,
+   "y": 968,
+   "w": 37,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 1307,
+   "w": 117,
+   "h": 29
+  },
+  {
+   "x": 138,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 159,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 54,
+   "y": 1615,
+   "w": 131,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 1631,
+   "w": 141,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 1647,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 1670,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 102,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 103,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 350,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 371,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 266,
+   "y": 1615,
+   "w": 154,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 1631,
+   "w": 147,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 1647,
+   "w": 130,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 1670,
+   "w": 32,
+   "h": 34
+  },
+  {
+   "x": 298,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 315,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 562,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 583,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 478,
+   "y": 1615,
+   "w": 126,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 1631,
+   "w": 162,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 1647,
+   "w": 35,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 1670,
+   "w": 32,
+   "h": 34
+  },
+  {
+   "x": 510,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 527,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 774,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 795,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 690,
+   "y": 1615,
+   "w": 152,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 1631,
+   "w": 162,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 1647,
+   "w": 24,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 1670,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 738,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 739,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 986,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1007,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 902,
+   "y": 1615,
+   "w": 131,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 1631,
+   "w": 143,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 1647,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 1670,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 950,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 1198,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1219,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 1114,
+   "y": 1615,
+   "w": 131,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 1631,
+   "w": 158,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 1647,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 1670,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 1162,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 1163,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 1410,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1431,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 1326,
+   "y": 1615,
+   "w": 119,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 1631,
+   "w": 136,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 1647,
+   "w": 123,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 1663,
+   "w": 152,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 1670,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 1374,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 1375,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 756,
+   "y": 1307,
+   "w": 108,
+   "h": 29
+  },
+  {
+   "x": 856,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 877,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 772,
+   "y": 1615,
+   "w": 114,
+   "h": 17
+  },
+  {
+   "x": 772,
+   "y": 1631,
+   "w": 158,
+   "h": 17
+  },
+  {
+   "x": 772,
+   "y": 1647,
+   "w": 148,
+   "h": 17
+  },
+  {
+   "x": 772,
+   "y": 1663,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 772,
+   "y": 1670,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 820,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 821,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 1068,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1089,
+   "y": 1593,
+   "w": 22,
+   "h": 14
+  },
+  {
+   "x": 984,
+   "y": 1615,
+   "w": 149,
+   "h": 17
+  },
+  {
+   "x": 984,
+   "y": 1631,
+   "w": 125,
+   "h": 17
+  },
+  {
+   "x": 984,
+   "y": 1670,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 1032,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 1019,
+   "y": 1743,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 1280,
+   "y": 1593,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1301,
+   "y": 1593,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 1196,
+   "y": 1615,
+   "w": 158,
+   "h": 17
+  },
+  {
+   "x": 1196,
+   "y": 1631,
+   "w": 123,
+   "h": 17
+  },
+  {
+   "x": 1196,
+   "y": 1670,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 1244,
+   "y": 1671,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 1245,
+   "y": 1743,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 1408,
+   "y": 1615,
+   "w": 154,
+   "h": 17
+  },
+  {
+   "x": 1408,
+   "y": 1631,
+   "w": 147,
+   "h": 17
+  },
+  {
+   "x": 1408,
+   "y": 1647,
+   "w": 130,
+   "h": 17
+  },
+  {
+   "x": 1408,
+   "y": 1670,
+   "w": 32,
+   "h": 34
+  },
+  {
+   "x": 22,
+   "y": 1990,
+   "w": 313,
+   "h": 29
+  },
+  {
+   "x": 31,
+   "y": 2034,
+   "w": 63,
+   "h": 17
+  },
+  {
+   "x": 642,
+   "y": 2175,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 663,
+   "y": 2175,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 38,
+   "y": 2196,
+   "w": 157,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 2212,
+   "w": 151,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 2228,
+   "w": 176,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 2237,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 92,
+   "y": 2304,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 866,
+   "y": 2175,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 887,
+   "y": 2175,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 262,
+   "y": 2196,
+   "w": 163,
+   "h": 17
+  },
+  {
+   "x": 262,
+   "y": 2212,
+   "w": 160,
+   "h": 17
+  },
+  {
+   "x": 262,
+   "y": 2228,
+   "w": 169,
+   "h": 17
+  },
+  {
+   "x": 262,
+   "y": 2237,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 262,
+   "y": 2262,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 329,
+   "y": 2262,
+   "w": 66,
+   "h": 13
+  },
+  {
+   "x": 316,
+   "y": 2304,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1090,
+   "y": 2175,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1111,
+   "y": 2175,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 486,
+   "y": 2196,
+   "w": 167,
+   "h": 17
+  },
+  {
+   "x": 486,
+   "y": 2212,
+   "w": 99,
+   "h": 17
+  },
+  {
+   "x": 486,
+   "y": 2237,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 540,
+   "y": 2304,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1314,
+   "y": 2175,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1335,
+   "y": 2175,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 710,
+   "y": 2196,
+   "w": 162,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 2212,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 2228,
+   "w": 178,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 2237,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 764,
+   "y": 2304,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 2196,
+   "w": 176,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 2212,
+   "w": 24,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 2237,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 988,
+   "y": 2304,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 2196,
+   "w": 152,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 2212,
+   "w": 150,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 2228,
+   "w": 177,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 2237,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 1198,
+   "y": 2304,
+   "w": 100,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2196,
+   "w": 177,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2212,
+   "w": 147,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2228,
+   "w": 178,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2237,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 1436,
+   "y": 2304,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 14,
+   "y": 2390,
+   "w": 423,
+   "h": 38
+  },
+  {
+   "x": 22,
+   "y": 2605,
+   "w": 310,
+   "h": 29
+  },
+  {
+   "x": 642,
+   "y": 2790,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 663,
+   "y": 2790,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 38,
+   "y": 2811,
+   "w": 165,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 2827,
+   "w": 171,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 2827,
+   "w": 168,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 2843,
+   "w": 180,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 2852,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 38,
+   "y": 2877,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 105,
+   "y": 2877,
+   "w": 66,
+   "h": 13
+  },
+  {
+   "x": 92,
+   "y": 2920,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 866,
+   "y": 2790,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 887,
+   "y": 2790,
+   "w": 22,
+   "h": 14
+  },
+  {
+   "x": 262,
+   "y": 2811,
+   "w": 144,
+   "h": 17
+  },
+  {
+   "x": 262,
+   "y": 2827,
+   "w": 42,
+   "h": 17
+  },
+  {
+   "x": 262,
+   "y": 2852,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 262,
+   "y": 2877,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 329,
+   "y": 2877,
+   "w": 60,
+   "h": 13
+  },
+  {
+   "x": 316,
+   "y": 2920,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1090,
+   "y": 2790,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1111,
+   "y": 2790,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 486,
+   "y": 2811,
+   "w": 156,
+   "h": 17
+  },
+  {
+   "x": 486,
+   "y": 2827,
+   "w": 153,
+   "h": 17
+  },
+  {
+   "x": 486,
+   "y": 2843,
+   "w": 109,
+   "h": 17
+  },
+  {
+   "x": 486,
+   "y": 2852,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 486,
+   "y": 2877,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 553,
+   "y": 2877,
+   "w": 60,
+   "h": 13
+  },
+  {
+   "x": 540,
+   "y": 2920,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1314,
+   "y": 2790,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1335,
+   "y": 2790,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 710,
+   "y": 2811,
+   "w": 143,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 2827,
+   "w": 143,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 2843,
+   "w": 34,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 2852,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 710,
+   "y": 2877,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 777,
+   "y": 2877,
+   "w": 60,
+   "h": 13
+  },
+  {
+   "x": 764,
+   "y": 2920,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 2811,
+   "w": 138,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 2827,
+   "w": 180,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 2827,
+   "w": 165,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 2843,
+   "w": 47,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 2852,
+   "w": 82,
+   "h": 22
+  },
+  {
+   "x": 934,
+   "y": 2877,
+   "w": 72,
+   "h": 13
+  },
+  {
+   "x": 1009,
+   "y": 2877,
+   "w": 66,
+   "h": 13
+  },
+  {
+   "x": 988,
+   "y": 2920,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 2811,
+   "w": 126,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 2852,
+   "w": 82,
+   "h": 22
+  },
+  {
+   "x": 1158,
+   "y": 2877,
+   "w": 72,
+   "h": 13
+  },
+  {
+   "x": 1233,
+   "y": 2877,
+   "w": 66,
+   "h": 13
+  },
+  {
+   "x": 1212,
+   "y": 2920,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2811,
+   "w": 180,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2827,
+   "w": 173,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2827,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2843,
+   "w": 16,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 2852,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 1382,
+   "y": 2877,
+   "w": 58,
+   "h": 13
+  },
+  {
+   "x": 1436,
+   "y": 2920,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 3268,
+   "w": 204,
+   "h": 29
+  },
+  {
+   "x": 1349,
+   "y": 3274,
+   "w": 53,
+   "h": 17
+  },
+  {
+   "x": 58,
+   "y": 3330,
+   "w": 62,
+   "h": 17
+  },
+  {
+   "x": 152,
+   "y": 3330,
+   "w": 165,
+   "h": 17
+  },
+  {
+   "x": 349,
+   "y": 3330,
+   "w": 28,
+   "h": 17
+  },
+  {
+   "x": 409,
+   "y": 3330,
+   "w": 45,
+   "h": 17
+  },
+  {
+   "x": 487,
+   "y": 3330,
+   "w": 60,
+   "h": 17
+  },
+  {
+   "x": 579,
+   "y": 3330,
+   "w": 125,
+   "h": 17
+  },
+  {
+   "x": 736,
+   "y": 3330,
+   "w": 109,
+   "h": 17
+  },
+  {
+   "x": 877,
+   "y": 3330,
+   "w": 88,
+   "h": 17
+  },
+  {
+   "x": 997,
+   "y": 3330,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 1121,
+   "y": 3330,
+   "w": 114,
+   "h": 17
+  },
+  {
+   "x": 1267,
+   "y": 3330,
+   "w": 34,
+   "h": 17
+  },
+  {
+   "x": 1333,
+   "y": 3330,
+   "w": 92,
+   "h": 17
+  },
+  {
+   "x": 138,
+   "y": 3602,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 159,
+   "y": 3602,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 54,
+   "y": 3624,
+   "w": 138,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 3640,
+   "w": 129,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 3656,
+   "w": 41,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 3679,
+   "w": 64,
+   "h": 34
+  },
+  {
+   "x": 118,
+   "y": 3680,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 3713,
+   "w": 70,
+   "h": 14
+  },
+  {
+   "x": 54,
+   "y": 3727,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 103,
+   "y": 3796,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 350,
+   "y": 3602,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 371,
+   "y": 3602,
+   "w": 22,
+   "h": 14
+  },
+  {
+   "x": 266,
+   "y": 3624,
+   "w": 148,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 3640,
+   "w": 154,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 3656,
+   "w": 99,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 3679,
+   "w": 64,
+   "h": 34
+  },
+  {
+   "x": 330,
+   "y": 3680,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 3713,
+   "w": 70,
+   "h": 14
+  },
+  {
+   "x": 266,
+   "y": 3727,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 301,
+   "y": 3796,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 562,
+   "y": 3602,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 583,
+   "y": 3602,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 478,
+   "y": 3624,
+   "w": 142,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 3640,
+   "w": 159,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 3656,
+   "w": 135,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 3679,
+   "w": 64,
+   "h": 34
+  },
+  {
+   "x": 542,
+   "y": 3680,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 3713,
+   "w": 70,
+   "h": 14
+  },
+  {
+   "x": 478,
+   "y": 3727,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 527,
+   "y": 3796,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 774,
+   "y": 3602,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 795,
+   "y": 3602,
+   "w": 15,
+   "h": 14
+  },
+  {
+   "x": 690,
+   "y": 3624,
+   "w": 168,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 3679,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 738,
+   "y": 3680,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 3713,
+   "w": 63,
+   "h": 14
+  },
+  {
+   "x": 690,
+   "y": 3727,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 739,
+   "y": 3796,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 986,
+   "y": 3602,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1007,
+   "y": 3602,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 902,
+   "y": 3624,
+   "w": 145,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 3640,
+   "w": 116,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 3656,
+   "w": 50,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 3679,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 950,
+   "y": 3680,
+   "w": 58,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 3713,
+   "w": 110,
+   "h": 14
+  },
+  {
+   "x": 902,
+   "y": 3727,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 937,
+   "y": 3796,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 1198,
+   "y": 3602,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1219,
+   "y": 3602,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 1114,
+   "y": 3624,
+   "w": 111,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 3640,
+   "w": 156,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 3656,
+   "w": 66,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 3679,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 1162,
+   "y": 3680,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 3713,
+   "w": 63,
+   "h": 14
+  },
+  {
+   "x": 1114,
+   "y": 3727,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 1149,
+   "y": 3796,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 1410,
+   "y": 3602,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1431,
+   "y": 3602,
+   "w": 15,
+   "h": 14
+  },
+  {
+   "x": 1326,
+   "y": 3624,
+   "w": 144,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 3640,
+   "w": 124,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 3679,
+   "w": 64,
+   "h": 34
+  },
+  {
+   "x": 1390,
+   "y": 3680,
+   "w": 58,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 3713,
+   "w": 117,
+   "h": 14
+  },
+  {
+   "x": 1326,
+   "y": 3727,
+   "w": 60,
+   "h": 14
+  },
+  {
+   "x": 1361,
+   "y": 3796,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 14,
+   "y": 3889,
+   "w": 415,
+   "h": 38
+  },
+  {
+   "x": 22,
+   "y": 4104,
+   "w": 237,
+   "h": 29
+  },
+  {
+   "x": 31,
+   "y": 4148,
+   "w": 126,
+   "h": 17
+  },
+  {
+   "x": 642,
+   "y": 4289,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 663,
+   "y": 4289,
+   "w": 22,
+   "h": 14
+  },
+  {
+   "x": 38,
+   "y": 4310,
+   "w": 138,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 4326,
+   "w": 155,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 4342,
+   "w": 24,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 4351,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 38,
+   "y": 4376,
+   "w": 58,
+   "h": 13
+  },
+  {
+   "x": 99,
+   "y": 4376,
+   "w": 54,
+   "h": 13
+  },
+  {
+   "x": 92,
+   "y": 4419,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 255,
+   "y": 4148,
+   "w": 63,
+   "h": 17
+  },
+  {
+   "x": 866,
+   "y": 4289,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 887,
+   "y": 4289,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 262,
+   "y": 4310,
+   "w": 179,
+   "h": 17
+  },
+  {
+   "x": 262,
+   "y": 4326,
+   "w": 139,
+   "h": 17
+  },
+  {
+   "x": 262,
+   "y": 4342,
+   "w": 126,
+   "h": 17
+  },
+  {
+   "x": 262,
+   "y": 4351,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 302,
+   "y": 4419,
+   "w": 100,
+   "h": 17
+  },
+  {
+   "x": 479,
+   "y": 4148,
+   "w": 63,
+   "h": 17
+  },
+  {
+   "x": 1090,
+   "y": 4289,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1111,
+   "y": 4289,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 486,
+   "y": 4310,
+   "w": 174,
+   "h": 17
+  },
+  {
+   "x": 486,
+   "y": 4326,
+   "w": 159,
+   "h": 17
+  },
+  {
+   "x": 486,
+   "y": 4342,
+   "w": 170,
+   "h": 17
+  },
+  {
+   "x": 486,
+   "y": 4351,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 540,
+   "y": 4419,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1314,
+   "y": 4289,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1335,
+   "y": 4289,
+   "w": 22,
+   "h": 14
+  },
+  {
+   "x": 710,
+   "y": 4310,
+   "w": 171,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 4326,
+   "w": 165,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 4342,
+   "w": 16,
+   "h": 17
+  },
+  {
+   "x": 710,
+   "y": 4351,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 750,
+   "y": 4419,
+   "w": 100,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 4310,
+   "w": 135,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 4326,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 4342,
+   "w": 72,
+   "h": 17
+  },
+  {
+   "x": 934,
+   "y": 4351,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 934,
+   "y": 4376,
+   "w": 58,
+   "h": 13
+  },
+  {
+   "x": 995,
+   "y": 4376,
+   "w": 54,
+   "h": 13
+  },
+  {
+   "x": 988,
+   "y": 4419,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 4310,
+   "w": 169,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 4326,
+   "w": 180,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 4326,
+   "w": 168,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 4342,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 1158,
+   "y": 4351,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 1158,
+   "y": 4376,
+   "w": 58,
+   "h": 13
+  },
+  {
+   "x": 1219,
+   "y": 4376,
+   "w": 54,
+   "h": 13
+  },
+  {
+   "x": 1212,
+   "y": 4419,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1375,
+   "y": 4148,
+   "w": 63,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 4310,
+   "w": 172,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 4326,
+   "w": 153,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 4342,
+   "w": 50,
+   "h": 17
+  },
+  {
+   "x": 1382,
+   "y": 4351,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 1436,
+   "y": 4419,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 37,
+   "y": 4503,
+   "w": 264,
+   "h": 29
+  },
+  {
+   "x": 38,
+   "y": 4891,
+   "w": 223,
+   "h": 29
+  },
+  {
+   "x": 277,
+   "y": 4901,
+   "w": 55,
+   "h": 14
+  },
+  {
+   "x": 38,
+   "y": 4929,
+   "w": 435,
+   "h": 17
+  },
+  {
+   "x": 138,
+   "y": 5181,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 159,
+   "y": 5181,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 54,
+   "y": 5203,
+   "w": 125,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 5219,
+   "w": 127,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 5235,
+   "w": 161,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 5255,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 102,
+   "y": 5256,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 103,
+   "y": 5299,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 350,
+   "y": 5181,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 371,
+   "y": 5181,
+   "w": 22,
+   "h": 14
+  },
+  {
+   "x": 266,
+   "y": 5203,
+   "w": 158,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 5219,
+   "w": 62,
+   "h": 17
+  },
+  {
+   "x": 266,
+   "y": 5255,
+   "w": 32,
+   "h": 34
+  },
+  {
+   "x": 298,
+   "y": 5256,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 315,
+   "y": 5299,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 562,
+   "y": 5181,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 583,
+   "y": 5181,
+   "w": 42,
+   "h": 14
+  },
+  {
+   "x": 478,
+   "y": 5203,
+   "w": 127,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 5219,
+   "w": 156,
+   "h": 17
+  },
+  {
+   "x": 478,
+   "y": 5255,
+   "w": 32,
+   "h": 34
+  },
+  {
+   "x": 510,
+   "y": 5256,
+   "w": 50,
+   "h": 17
+  },
+  {
+   "x": 513,
+   "y": 5299,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 774,
+   "y": 5181,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 795,
+   "y": 5181,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 690,
+   "y": 5203,
+   "w": 126,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 5219,
+   "w": 162,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 5235,
+   "w": 35,
+   "h": 17
+  },
+  {
+   "x": 690,
+   "y": 5255,
+   "w": 32,
+   "h": 34
+  },
+  {
+   "x": 722,
+   "y": 5256,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 739,
+   "y": 5299,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 986,
+   "y": 5181,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1007,
+   "y": 5181,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 902,
+   "y": 5203,
+   "w": 154,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 5219,
+   "w": 147,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 5235,
+   "w": 130,
+   "h": 17
+  },
+  {
+   "x": 902,
+   "y": 5255,
+   "w": 32,
+   "h": 34
+  },
+  {
+   "x": 934,
+   "y": 5256,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 951,
+   "y": 5299,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 1198,
+   "y": 5181,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1219,
+   "y": 5181,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 1114,
+   "y": 5203,
+   "w": 152,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 5219,
+   "w": 162,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 5235,
+   "w": 24,
+   "h": 17
+  },
+  {
+   "x": 1114,
+   "y": 5255,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 1162,
+   "y": 5256,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 1163,
+   "y": 5299,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 1410,
+   "y": 5181,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1431,
+   "y": 5181,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 1326,
+   "y": 5203,
+   "w": 131,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 5219,
+   "w": 158,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 5235,
+   "w": 98,
+   "h": 17
+  },
+  {
+   "x": 1326,
+   "y": 5255,
+   "w": 48,
+   "h": 34
+  },
+  {
+   "x": 1374,
+   "y": 5256,
+   "w": 20,
+   "h": 17
+  },
+  {
+   "x": 1375,
+   "y": 5299,
+   "w": 70,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 5432,
+   "w": 237,
+   "h": 29
+  },
+  {
+   "x": 47,
+   "y": 5492,
+   "w": 126,
+   "h": 17
+  },
+  {
+   "x": 658,
+   "y": 5633,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 679,
+   "y": 5633,
+   "w": 35,
+   "h": 14
+  },
+  {
+   "x": 54,
+   "y": 5654,
+   "w": 154,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 5670,
+   "w": 147,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 5686,
+   "w": 130,
+   "h": 17
+  },
+  {
+   "x": 54,
+   "y": 5695,
+   "w": 47,
+   "h": 22
+  },
+  {
+   "x": 108,
+   "y": 5763,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 882,
+   "y": 5633,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 903,
+   "y": 5633,
+   "w": 22,
+   "h": 14
+  },
+  {
+   "x": 278,
+   "y": 5654,
+   "w": 164,
+   "h": 17
+  },
+  {
+   "x": 278,
+   "y": 5670,
+   "w": 167,
+   "h": 17
+  },
+  {
+   "x": 278,
+   "y": 5695,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 278,
+   "y": 5720,
+   "w": 58,
+   "h": 13
+  },
+  {
+   "x": 339,
+   "y": 5720,
+   "w": 54,
+   "h": 13
+  },
+  {
+   "x": 332,
+   "y": 5763,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 495,
+   "y": 5492,
+   "w": 63,
+   "h": 17
+  },
+  {
+   "x": 1106,
+   "y": 5633,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1127,
+   "y": 5633,
+   "w": 29,
+   "h": 14
+  },
+  {
+   "x": 502,
+   "y": 5654,
+   "w": 171,
+   "h": 17
+  },
+  {
+   "x": 502,
+   "y": 5670,
+   "w": 122,
+   "h": 17
+  },
+  {
+   "x": 502,
+   "y": 5695,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 556,
+   "y": 5763,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1330,
+   "y": 5633,
+   "w": 17,
+   "h": 14
+  },
+  {
+   "x": 1351,
+   "y": 5633,
+   "w": 15,
+   "h": 14
+  },
+  {
+   "x": 726,
+   "y": 5654,
+   "w": 165,
+   "h": 17
+  },
+  {
+   "x": 726,
+   "y": 5670,
+   "w": 136,
+   "h": 17
+  },
+  {
+   "x": 726,
+   "y": 5686,
+   "w": 68,
+   "h": 17
+  },
+  {
+   "x": 726,
+   "y": 5695,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 726,
+   "y": 5720,
+   "w": 58,
+   "h": 13
+  },
+  {
+   "x": 787,
+   "y": 5720,
+   "w": 54,
+   "h": 13
+  },
+  {
+   "x": 780,
+   "y": 5763,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 950,
+   "y": 5654,
+   "w": 168,
+   "h": 17
+  },
+  {
+   "x": 950,
+   "y": 5670,
+   "w": 178,
+   "h": 17
+  },
+  {
+   "x": 950,
+   "y": 5670,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 950,
+   "y": 5686,
+   "w": 24,
+   "h": 17
+  },
+  {
+   "x": 950,
+   "y": 5695,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 1004,
+   "y": 5763,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1174,
+   "y": 5654,
+   "w": 163,
+   "h": 17
+  },
+  {
+   "x": 1174,
+   "y": 5670,
+   "w": 168,
+   "h": 17
+  },
+  {
+   "x": 1174,
+   "y": 5686,
+   "w": 15,
+   "h": 17
+  },
+  {
+   "x": 1174,
+   "y": 5695,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 1174,
+   "y": 5720,
+   "w": 58,
+   "h": 13
+  },
+  {
+   "x": 1235,
+   "y": 5720,
+   "w": 54,
+   "h": 13
+  },
+  {
+   "x": 1228,
+   "y": 5763,
+   "w": 71,
+   "h": 17
+  },
+  {
+   "x": 1398,
+   "y": 5654,
+   "w": 150,
+   "h": 17
+  },
+  {
+   "x": 1398,
+   "y": 5670,
+   "w": 148,
+   "h": 17
+  },
+  {
+   "x": 1398,
+   "y": 5686,
+   "w": 135,
+   "h": 17
+  },
+  {
+   "x": 1398,
+   "y": 5695,
+   "w": 67,
+   "h": 22
+  },
+  {
+   "x": 1398,
+   "y": 5720,
+   "w": 64,
+   "h": 13
+  },
+  {
+   "x": 745,
+   "y": 5712,
+   "w": 268,
+   "h": 22
+  },
+  {
+   "x": 745,
+   "y": 5742,
+   "w": 546,
+   "h": 17
+  },
+  {
+   "x": 745,
+   "y": 5768,
+   "w": 72,
+   "h": 17
+  },
+  {
+   "x": 38,
+   "y": 5847,
+   "w": 151,
+   "h": 29
+  },
+  {
+   "x": 225,
+   "y": 5853,
+   "w": 146,
+   "h": 17
+  },
+  {
+   "x": 384,
+   "y": 5853,
+   "w": 48,
+   "h": 17
+  },
+  {
+   "x": 1351,
+   "y": 5853,
+   "w": 51,
+   "h": 17
+  },
+  {
+   "x": 62,
+   "y": 5907,
+   "w": 156,
+   "h": 22
+  },
+  {
+   "x": 120,
+   "y": 5950,
+   "w": 207,
+   "h": 19
+  },
+  {
+   "x": 120,
+   "y": 5969,
+   "w": 191,
+   "h": 19
+  },
+  {
+   "x": 120,
+   "y": 5988,
+   "w": 199,
+   "h": 19
+  },
+  {
+   "x": 62,
+   "y": 6048,
+   "w": 58,
+   "h": 17
+  },
+  {
+   "x": 120,
+   "y": 6048,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 96,
+   "y": 6086,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 223,
+   "y": 6086,
+   "w": 100,
+   "h": 17
+  },
+  {
+   "x": 409,
+   "y": 5907,
+   "w": 111,
+   "h": 22
+  },
+  {
+   "x": 467,
+   "y": 5950,
+   "w": 143,
+   "h": 19
+  },
+  {
+   "x": 467,
+   "y": 5969,
+   "w": 195,
+   "h": 19
+  },
+  {
+   "x": 467,
+   "y": 5988,
+   "w": 199,
+   "h": 19
+  },
+  {
+   "x": 467,
+   "y": 6007,
+   "w": 53,
+   "h": 19
+  },
+  {
+   "x": 409,
+   "y": 6048,
+   "w": 58,
+   "h": 17
+  },
+  {
+   "x": 467,
+   "y": 6048,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 443,
+   "y": 6086,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 570,
+   "y": 6086,
+   "w": 100,
+   "h": 17
+  },
+  {
+   "x": 756,
+   "y": 5907,
+   "w": 106,
+   "h": 22
+  },
+  {
+   "x": 814,
+   "y": 5950,
+   "w": 187,
+   "h": 19
+  },
+  {
+   "x": 814,
+   "y": 5969,
+   "w": 177,
+   "h": 19
+  },
+  {
+   "x": 814,
+   "y": 5988,
+   "w": 190,
+   "h": 19
+  },
+  {
+   "x": 814,
+   "y": 6007,
+   "w": 151,
+   "h": 19
+  },
+  {
+   "x": 756,
+   "y": 6048,
+   "w": 58,
+   "h": 17
+  },
+  {
+   "x": 814,
+   "y": 6048,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 790,
+   "y": 6086,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 917,
+   "y": 6086,
+   "w": 100,
+   "h": 17
+  },
+  {
+   "x": 1103,
+   "y": 5907,
+   "w": 136,
+   "h": 22
+  },
+  {
+   "x": 1161,
+   "y": 5950,
+   "w": 178,
+   "h": 19
+  },
+  {
+   "x": 1161,
+   "y": 5969,
+   "w": 162,
+   "h": 19
+  },
+  {
+   "x": 1161,
+   "y": 5988,
+   "w": 205,
+   "h": 19
+  },
+  {
+   "x": 1161,
+   "y": 6007,
+   "w": 182,
+   "h": 19
+  },
+  {
+   "x": 1103,
+   "y": 6048,
+   "w": 58,
+   "h": 17
+  },
+  {
+   "x": 1161,
+   "y": 6048,
+   "w": 166,
+   "h": 17
+  },
+  {
+   "x": 1137,
+   "y": 6086,
+   "w": 61,
+   "h": 17
+  },
+  {
+   "x": 1264,
+   "y": 6086,
+   "w": 100,
+   "h": 17
+  },
+  {
+   "x": 14,
+   "y": 6164,
+   "w": 1357,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6183,
+   "w": 844,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6218,
+   "w": 1404,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6237,
+   "w": 590,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6272,
+   "w": 1334,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6291,
+   "w": 1394,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6310,
+   "w": 1387,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6329,
+   "w": 1385,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6348,
+   "w": 1396,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6367,
+   "w": 625,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6402,
+   "w": 1383,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6421,
+   "w": 1383,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6440,
+   "w": 1403,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6459,
+   "w": 1395,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6478,
+   "w": 1387,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6497,
+   "w": 1380,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6516,
+   "w": 1401,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6535,
+   "w": 1400,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6554,
+   "w": 1398,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6573,
+   "w": 1273,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6608,
+   "w": 771,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6643,
+   "w": 1397,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6662,
+   "w": 1391,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6681,
+   "w": 1373,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6700,
+   "w": 206,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6735,
+   "w": 1359,
+   "h": 19
+  },
+  {
+   "x": 14,
+   "y": 6754,
+   "w": 1149,
+   "h": 19
+  },
+  {
+   "x": 100,
+   "y": 6827,
+   "w": 321,
+   "h": 22
+  },
+  {
+   "x": 100,
+   "y": 6850,
+   "w": 239,
+   "h": 14
+  },
+  {
+   "x": 1302,
+   "y": 6837,
+   "w": 49,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 6931,
+   "w": 197,
+   "h": 29
+  },
+  {
+   "x": 44,
+   "y": 6983,
+   "w": 79,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7007,
+   "w": 84,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7031,
+   "w": 103,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7055,
+   "w": 100,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7079,
+   "w": 177,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7103,
+   "w": 69,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7127,
+   "w": 90,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7163,
+   "w": 28,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7191,
+   "w": 99,
+   "h": 17
+  },
+  {
+   "x": 44,
+   "y": 7209,
+   "w": 132,
+   "h": 14
+  },
+  {
+   "x": 44,
+   "y": 7225,
+   "w": 101,
+   "h": 14
+  },
+  {
+   "x": 44,
+   "y": 7241,
+   "w": 118,
+   "h": 14
+  },
+  {
+   "x": 324,
+   "y": 6931,
+   "w": 98,
+   "h": 29
+  },
+  {
+   "x": 324,
+   "y": 6983,
+   "w": 77,
+   "h": 17
+  },
+  {
+   "x": 324,
+   "y": 7007,
+   "w": 114,
+   "h": 17
+  },
+  {
+   "x": 324,
+   "y": 7031,
+   "w": 78,
+   "h": 17
+  },
+  {
+   "x": 324,
+   "y": 7055,
+   "w": 73,
+   "h": 17
+  },
+  {
+   "x": 324,
+   "y": 7079,
+   "w": 102,
+   "h": 17
+  },
+  {
+   "x": 324,
+   "y": 7103,
+   "w": 102,
+   "h": 17
+  },
+  {
+   "x": 324,
+   "y": 7127,
+   "w": 136,
+   "h": 17
+  },
+  {
+   "x": 324,
+   "y": 7151,
+   "w": 174,
+   "h": 17
+  },
+  {
+   "x": 581,
+   "y": 6931,
+   "w": 148,
+   "h": 29
+  },
+  {
+   "x": 581,
+   "y": 6983,
+   "w": 49,
+   "h": 17
+  },
+  {
+   "x": 581,
+   "y": 7007,
+   "w": 79,
+   "h": 17
+  },
+  {
+   "x": 581,
+   "y": 7031,
+   "w": 107,
+   "h": 17
+  },
+  {
+   "x": 581,
+   "y": 7055,
+   "w": 163,
+   "h": 17
+  },
+  {
+   "x": 581,
+   "y": 7079,
+   "w": 122,
+   "h": 17
+  },
+  {
+   "x": 581,
+   "y": 7103,
+   "w": 191,
+   "h": 17
+  },
+  {
+   "x": 854,
+   "y": 6931,
+   "w": 170,
+   "h": 29
+  },
+  {
+   "x": 854,
+   "y": 6983,
+   "w": 38,
+   "h": 17
+  },
+  {
+   "x": 854,
+   "y": 7007,
+   "w": 54,
+   "h": 17
+  },
+  {
+   "x": 854,
+   "y": 7031,
+   "w": 117,
+   "h": 17
+  },
+  {
+   "x": 854,
+   "y": 7055,
+   "w": 177,
+   "h": 17
+  },
+  {
+   "x": 854,
+   "y": 7079,
+   "w": 124,
+   "h": 17
+  },
+  {
+   "x": 854,
+   "y": 7127,
+   "w": 146,
+   "h": 29
+  },
+  {
+   "x": 854,
+   "y": 7179,
+   "w": 101,
+   "h": 17
+  },
+  {
+   "x": 854,
+   "y": 7203,
+   "w": 41,
+   "h": 17
+  },
+  {
+   "x": 1113,
+   "y": 6931,
+   "w": 165,
+   "h": 29
+  },
+  {
+   "x": 1113,
+   "y": 6973,
+   "w": 280,
+   "h": 14
+  },
+  {
+   "x": 1113,
+   "y": 7052,
+   "w": 207,
+   "h": 29
+  },
+  {
+   "x": 1113,
+   "y": 7094,
+   "w": 229,
+   "h": 14
+  },
+  {
+   "x": 1113,
+   "y": 7116,
+   "w": 72,
+   "h": 17
+  },
+  {
+   "x": 36,
+   "y": 7307,
+   "w": 75,
+   "h": 14
+  },
+  {
+   "x": 131,
+   "y": 7307,
+   "w": 114,
+   "h": 14
+  },
+  {
+   "x": 290,
+   "y": 7307,
+   "w": 118,
+   "h": 14
+  },
+  {
+   "x": 428,
+   "y": 7307,
+   "w": 150,
+   "h": 14
+  },
+  {
+   "x": 598,
+   "y": 7307,
+   "w": 74,
+   "h": 14
+  },
+  {
+   "x": 692,
+   "y": 7307,
+   "w": 69,
+   "h": 14
+  },
+  {
+   "x": 781,
+   "y": 7307,
+   "w": 185,
+   "h": 14
+  },
+  {
+   "x": 986,
+   "y": 7307,
+   "w": 243,
+   "h": 14
+  },
+  {
+   "x": 1249,
+   "y": 7307,
+   "w": 140,
+   "h": 14
+  },
+  {
+   "x": 56,
+   "y": 7323,
+   "w": 112,
+   "h": 14
+  },
+  {
+   "x": 189,
+   "y": 7323,
+   "w": 132,
+   "h": 14
+  },
+  {
+   "x": 340,
+   "y": 7323,
+   "w": 162,
+   "h": 14
+  },
+  {
+   "x": 523,
+   "y": 7323,
+   "w": 94,
+   "h": 14
+  },
+  {
+   "x": 36,
+   "y": 7343,
+   "w": 251,
+   "h": 14
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 22,
+   "clipper": "h4",
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > h4",
+   "text": "worthington 100 lb. steel dot vertical lp cylinder propane t",
+   "cutMin": 16,
+   "cutMax": 16
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 7,
+   "clipper": "a.product-card-title",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "retriever complete nutrition adult savory chicken mini chunk",
+   "cutMin": 3,
+   "cutMax": 16
+  },
+  {
+   "kind": "TEXT CLIPPED",
+   "advisory": false,
+   "n": 1,
+   "clipper": "ul",
+   "path": "ul > li > a > span",
+   "text": "outdoor power equipment",
+   "cutMin": 8,
+   "cutMax": 8
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 6,
+   "clipper": "div.compact-track",
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "cutMin": 0,
+   "cutMax": 68
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 6,
+   "clipper": "div.compact-track",
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "4.6",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "div.product-panel.half",
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-score",
+   "text": "4.6",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "div.product-panel.half",
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(5785)",
+   "cutMin": 0,
+   "cutMax": 27
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "div.product-panel.half",
+   "path": "ul.product-row > li.product-card > p.product-card-price > sup",
+   "text": ".49",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "cutMin": 0,
+   "cutMax": 5
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "div.compact-track",
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "4.7 out of 5 stars with 3 reviews4.7 (3) red shed 24 in. blo",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "div.compact-track",
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$31.99",
+   "cutMin": 0,
+   "cutMax": 25
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 4,
+   "clipper": "div.compact-track",
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "a.product-card-title",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride scratch grains poultry feed, 50 lb. bag",
+   "cutMin": 44,
+   "cutMax": 144
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-image",
+   "text": "producer's pride 16% layer crumble chicken feed, 50 lb. bag",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 16% layer crumble chicken feed, 50 lb. bag",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > p.product-card-price",
+   "text": "$17",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.compact-track",
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.compact-card-link",
+   "text": "4.7 out of 5 stars with 641 reviews4.7 (641) champion power ",
+   "cutMin": 160,
+   "cutMax": 160
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.compact-track",
+   "path": "ul.compact-row > li.compact-card > a.compact-card-link > span.compact-card-price",
+   "text": "$629.99",
+   "cutMin": 37,
+   "cutMax": 47
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.compact-track",
+   "path": "div.compact-track > ul.compact-row > li.compact-card > a.button.pill",
+   "text": "add to cart",
+   "cutMin": 160,
+   "cutMax": 160
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.compact-track",
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-was",
+   "text": "was $39.99",
+   "cutMin": 0,
+   "cutMax": 22
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-image",
+   "text": "producer's pride scratch grains poultry feed, 50 lb. bag",
+   "cutMin": 166,
+   "cutMax": 166
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride scratch grains poultry feed, 50 lb. bag",
+   "cutMin": 150,
+   "cutMax": 150
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > p.product-card-price",
+   "text": "$15",
+   "cutMin": 14,
+   "cutMax": 30
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.product-panel.half",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "cutMin": 150,
+   "cutMax": 150
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "a.product-card-title",
+   "path": "div.product-panel.half > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 16% layer crumble chicken feed, 50 lb. bag",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.compact-track",
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-save",
+   "text": "save $8.00",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "nav.category-nav",
+   "path": "nav.category-nav > ul > li > a",
+   "text": "home decor & furniture",
+   "cutMin": 172,
+   "cutMax": 172
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "nav.category-nav",
+   "path": "nav.category-nav > ul > li > a",
+   "text": "home decor & furniture",
+   "cutMin": 156,
+   "cutMax": 156
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul",
+   "path": "section.popular-categories > ul > li > a",
+   "text": "fencing & gates",
+   "cutMin": 28,
+   "cutMax": 28
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul",
+   "path": "ul > li > a > span",
+   "text": "fencing & gates",
+   "cutMin": 13,
+   "cutMax": 13
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.compact-track",
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-deal > span.compact-card-was",
+   "text": "was $34.99",
+   "cutMin": 38,
+   "cutMax": 38
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.sale",
+   "path": "section.product-panel.sale > ul.product-tabs > li > button",
+   "text": "boots & shoes",
+   "cutMin": 15,
+   "cutMax": 15
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.sale",
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.product-card-image",
+   "text": "rugged ranch outdoor wooden dog house",
+   "cutMin": 84,
+   "cutMax": 84
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.sale",
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(9)",
+   "cutMin": 6,
+   "cutMax": 6
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.sale",
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.product-card-title",
+   "text": "rugged ranch outdoor wooden dog house",
+   "cutMin": 68,
+   "cutMax": 68
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.sale",
+   "path": "ul.product-row > li.product-card > p.product-card-price > sup",
+   "text": ".99-$237",
+   "cutMin": 22,
+   "cutMax": 22
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.sale",
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > p.product-card-was",
+   "text": "was $199.99-$339.99",
+   "cutMin": 17,
+   "cutMax": 17
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.sale",
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.button.pill",
+   "text": "choose options",
+   "cutMin": 68,
+   "cutMax": 68
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.sale",
+   "path": "section.product-panel.sale > ul.product-row > li.product-card > a.button.pill",
+   "text": "choose options",
+   "cutMin": 33,
+   "cutMax": 33
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.compact-track",
+   "path": "div.compact-track > ul.compact-row > li.compact-card > span.compact-card-badge",
+   "text": "top rated",
+   "cutMin": 36,
+   "cutMax": 36
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.trending",
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-image",
+   "text": "producer's pride 12% sweet textured livestock feed, 50 lb. b",
+   "cutMin": 84,
+   "cutMax": 84
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.trending",
+   "path": "ul.product-row > li.product-card > p.product-card-rating > span.product-card-count",
+   "text": "(4086)",
+   "cutMin": 27,
+   "cutMax": 27
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.trending",
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.product-card-title",
+   "text": "producer's pride 12% sweet textured livestock feed, 50 lb. b",
+   "cutMin": 68,
+   "cutMax": 68
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.trending",
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "cutMin": 68,
+   "cutMax": 68
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "section.product-panel.trending",
+   "path": "section.product-panel.trending > ul.product-row > li.product-card > a.button.pill",
+   "text": "add to cart",
+   "cutMin": 19,
+   "cutMax": 19
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.compact-track",
+   "path": "li.compact-card > a.compact-card-link > span.compact-card-rating > span",
+   "text": "(9386)",
+   "cutMin": 33,
+   "cutMax": 33
+  }
+ ],
+ "tier": "chrome"
+}
