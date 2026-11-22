@@ -518,7 +518,8 @@ async function loadLazy(doc) {
 function loadDelayed() {
   import('./consent-check.js');
   // Experience Workspace preview only: the Content Fragments panel updates fragment sections live
-  if (window.self !== window.top && window.location.hostname.endsWith('.aem.page')) {
+  // (Experience Workspace serves the preview from DA's live-preview proxy, *.preview.da.live)
+  if (window.self !== window.top && /\.(aem\.page|(stage-)?preview\.da\.live)$/.test(window.location.hostname)) {
     import('./cf-bridge.js').then((m) => m.default({
       decorateButtons, decorateIcons, decorateBlock, loadBlock,
     }));
