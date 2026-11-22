@@ -517,6 +517,12 @@ async function loadLazy(doc) {
  */
 function loadDelayed() {
   import('./consent-check.js');
+  // Experience Workspace preview only: the Content Fragments panel updates fragment sections live
+  if (window.self !== window.top && window.location.hostname.endsWith('.aem.page')) {
+    import('./cf-bridge.js').then((m) => m.default({
+      decorateButtons, decorateIcons, decorateBlock, loadBlock,
+    }));
+  }
   if (new URLSearchParams(window.location.search).has('demo')) {
     loadCSS(`${window.hlx.codeBasePath}/styles/cohort-panel.css`);
     import('./cohort-panel.js').then((m) => m.default(cohortRules));

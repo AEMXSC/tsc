@@ -75,6 +75,9 @@ function bodyHtml(body) {
   return `<ul>${pairs.map(([, label, p]) => `<li><a href="${LIVE}${esc(p)}">${esc(label.trim())}</a></li>`).join('')}</ul>`;
 }
 
+// the AEM fragment each cohort hero comes from (da-content-fragments panel: edit + live preview)
+const HERO_FRAGMENT = '/content/dam/tsc/homepage-hero';
+
 // fragment URLs are tractorsupply.com paths; an authored one may already be absolute (card servicing)
 const abs = (u) => (/^https?:\/\//.test(u || '') ? u : `${LIVE}${u}`);
 
@@ -87,7 +90,7 @@ function cohortHero(v) {
   const tiles = tilesFor(id);
   const rows = [[text]];
   if (tiles) rows.push([tiles]);
-  return section(block('cohort-hero', rows), block('section-metadata', [['Slot', 'hero'], ['Cohorts', id], ['Insight', note(`hero-${id}`, insight(id))]]));
+  return section(block('cohort-hero', rows), block('section-metadata', [['Slot', 'hero'], ['Cohorts', id], ['Insight', note(`hero-${id}`, insight(id))], ['Fragment', HERO_FRAGMENT], ['Variation', id]]));
 }
 
 export default function cohortDoc() {
