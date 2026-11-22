@@ -85,10 +85,14 @@ const abs = (u) => (/^https?:\/\//.test(u || '') ? u : `${LIVE}${u}`);
 // the hero's text row comes from the same template and renderer as the Content Fragments panel
 // (da-content-fragments), so a panel "Apply to page" and this build give the same markup
 const HERO_TEMPLATE = fs.readFileSync(path.join(ROOT, 'tools/content-fragments/templates/tsc-cohort-hero.html'), 'utf8').trim();
+// the site's redirects (published as /redirects.json, which the panel reads): links to moved pages stay local
+const REDIRECTS = Object.fromEntries(fs.readFileSync(path.join(ROOT, 'stardust/redirects.tsv'), 'utf8')
+  .split('\n').map((l) => l.trim().split('\t')).filter(([s, d]) => s && d));
 
 function cohortHero(v) {
   const id = v.name;
-  const hero = render(HERO_TEMPLATE, fragmentData(v, { path: HERO_FRAGMENT, variation: id, linkBase: LIVE }));
+  const hero = render(HERO_TEMPLATE, fragmentData(v, { path: HERO_FRAGMENT, variation: id, linkBase: LIVE, redirects: REDIRECTS,
+  }));
   const tiles = tilesFor(id);
   // tiles (other fragments) are the block's second row, after the template's text row
   const heroBlock = tiles ? `${hero.slice(0, -'</div>'.length)}<div><div>${tiles}</div></div></div>` : hero;
