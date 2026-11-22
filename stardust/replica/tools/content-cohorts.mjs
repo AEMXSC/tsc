@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { block, section, esc, ROOT } from './build-content.mjs';
 import { homeSections } from './content-home.mjs';
+import { render, fragmentData } from '../../../scripts/cf-render.js';
 
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
 const cfs = read('stardust/.work/tsc-cfs.json').items;
@@ -81,16 +82,17 @@ const HERO_FRAGMENT = '/content/dam/tsc/homepage-hero';
 // fragment URLs are tractorsupply.com paths; an authored one may already be absolute (card servicing)
 const abs = (u) => (/^https?:\/\//.test(u || '') ? u : `${LIVE}${u}`);
 
+// the hero's text row comes from the same template and renderer as the Content Fragments panel
+// (da-content-fragments), so a panel "Apply to page" and this build give the same markup
+const HERO_TEMPLATE = fs.readFileSync(path.join(ROOT, 'tools/content-fragments/templates/tsc-cohort-hero.html'), 'utf8').trim();
+
 function cohortHero(v) {
-  const f = fields(v);
   const id = v.name;
-  const text = `<p>${esc(f.eyebrow)}</p><h2>${esc(f.title)}</h2>${bodyHtml(f.body)}`
-    + `<p><strong><a href="${esc(abs(f.ctaUrl))}">${esc(f.ctaLabel)}</a></strong></p>`
-    + (f.secondaryLabel ? `<p><em><a href="${esc(abs(f.secondaryUrl))}">${esc(f.secondaryLabel)}</a></em></p>` : '');
+  const hero = render(HERO_TEMPLATE, fragmentData(v, { path: HERO_FRAGMENT, variation: id, linkBase: LIVE }));
   const tiles = tilesFor(id);
-  const rows = [[text]];
-  if (tiles) rows.push([tiles]);
-  return section(block('cohort-hero', rows), block('section-metadata', [['Slot', 'hero'], ['Cohorts', id], ['Insight', note(`hero-${id}`, insight(id))], ['Fragment', HERO_FRAGMENT], ['Variation', id]]));
+  // tiles (other fragments) are the block's second row, after the template's text row
+  const heroBlock = tiles ? `${hero.slice(0, -'</div>'.length)}<div><div>${tiles}</div></div></div>` : hero;
+  return section(heroBlock, block('section-metadata', [['Slot', 'hero'], ['Cohorts', id], ['Insight', note(`hero-${id}`, insight(id))], ['Fragment', HERO_FRAGMENT], ['Variation', id]]));
 }
 
 export default function cohortDoc() {
