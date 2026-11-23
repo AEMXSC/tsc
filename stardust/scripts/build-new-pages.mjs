@@ -42,6 +42,7 @@ const creditPage = page([
     [['Slot', 'paths'], ['Cohorts', 'cardholder'], ['Style', 'info']]),
   section(`<h2>Quick answers</h2>${faq(creditQa)}`, [['Style', 'info']]),
   byHeading('Get more with a TSC Credit Card'),
+  byHeading('Helpful tools for Life Out Here'),
   legal,
 ], [
   ['Title', 'TSC Credit Card: pay your bill, rewards and financing | Tractor Supply Co.'],

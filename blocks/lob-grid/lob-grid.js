@@ -17,6 +17,25 @@ function linkPictures(cell) {
     link.append(picture);
     p.replaceWith(link);
     next.remove();
+    // an underlined call to action after the image ("Get Started") links to the same place; the
+    // image link then duplicates it, so it leaves the tab order. Otherwise the image link is named
+    // by the caption that follows (its picture's alt is often empty).
+    const after = [];
+    for (let el = link.nextElementSibling; el && !el.matches('.lob-grid-image'); el = el.nextElementSibling) after.push(el);
+    const cta = after.find((el) => el.tagName === 'P' && el.children.length === 1
+      && el.firstElementChild.tagName === 'U' && el.textContent.trim() === el.firstElementChild.textContent.trim());
+    if (cta) {
+      const ctaLink = document.createElement('a');
+      ctaLink.href = link.href;
+      ctaLink.className = 'lob-grid-cta';
+      ctaLink.append(cta.firstElementChild);
+      cta.append(ctaLink);
+      link.tabIndex = -1;
+      link.setAttribute('aria-hidden', 'true');
+    } else if (!link.querySelector('img')?.alt) {
+      const caption = link.nextElementSibling?.textContent.trim();
+      if (caption) link.setAttribute('aria-label', caption);
+    }
   });
 }
 
