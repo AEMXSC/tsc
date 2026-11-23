@@ -6,37 +6,12 @@
  *   node stardust/scripts/build-new-pages.mjs
  * Writes content/new/credit.html and content/new/store-franklin-tn-37069-2314.html.
  */
-import fs from 'node:fs';
+import {
+  read, write, section, faq, faqLd, page, btn, TSC,
+} from './page-kit.mjs';
 
-const root = new URL('../../', import.meta.url);
-const read = (p) => fs.readFileSync(new URL(p, root), 'utf8');
-const write = (p, s) => {
-  fs.mkdirSync(new URL('.', new URL(p, root)), { recursive: true });
-  fs.writeFileSync(new URL(p, root), s);
-};
 const credit = read('content/cms/credit.html').split('\n');
 const home = read('content/index.html');
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-
-const row = (...cells) => `<div>${cells.map((c) => `<div>${c}</div>`).join('')}</div>`;
-const block = (name, rows) => `<div class="${name}">${rows.join('')}</div>`;
-const meta = (pairs) => block('section-metadata', pairs.map(([k, v]) => row(k, v)));
-const section = (inner, pairs) => `<div>${inner}${pairs ? meta(pairs) : ''}</div>`;
-const ENT = {
-  '&amp;': '&', '&rsquo;': '’', '&ndash;': '–', '&middot;': '·',
-};
-const strip = (h) => h.replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, (e) => ENT[e] ?? e).replace(/\s+/g, ' ').trim();
-const faq = (qa) => block('accordion', qa.map(([q, a]) => row(q, a)));
-const faqLd = (qa) => ({
-  '@type': 'FAQPage',
-  mainEntity: qa.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })),
-});
-const page = (sections, metaRows) => `<body>\n<header></header>\n<main>\n${sections.join('\n')}\n<div>${block('metadata', metaRows.map(([k, v]) => row(k, esc(v))))}</div>\n</main>\n<footer></footer>\n</body>\n`;
-const btn = (href, text, primary) => (primary
-  ? `<p><strong><a href="${href}">${text}</a></strong></p>`
-  : `<p><em><a href="${href}">${text}</a></em></p>`);
-
-const TSC = 'https://www.tractorsupply.com';
 const CITI_MANAGE = 'https://citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action?siteId=PLCN_TRACTORSUPPLY#signon';
 const CITI_APPLY = 'https://citiretailservices.citibankonline.com/apply/tractor-supply-credit-card?app=UNSOL&amp;siteId=PLCN_TRACTORSUPPLY&amp;sc=03201';
 
@@ -88,7 +63,13 @@ const STORE = {
   zip: '37069',
   phone: '615-595-5700',
   opens: '8:00 am',
+  // store card on tractorsupply.com/tsc/services/petvet with this store selected (saved 2026-11-21)
+  hours: 'Mon&ndash;Sat 8:00 am &ndash; 9:00 pm, Sun 9:00 am &ndash; 7:00 pm',
+  openingHours: ['Mo-Sa 08:00-21:00', 'Su 09:00-19:00'],
 };
+// The homepage's services block says PetVet is available here, but the PetVet page with this
+// store selected says "Not Available at this store": the more specific page wins.
+const PETVET_HERE = false;
 const addr = `${STORE.street}, ${STORE.city}, ${STORE.region} ${STORE.zip}`;
 const maps = `https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(addr).replace(/%20/g, '+')}`;
 const tel = `tel:+1${STORE.phone.replace(/-/g, '')}`;
@@ -96,15 +77,19 @@ const services = (() => {
   const i = home.indexOf('<div class="store-services');
   const end = home.indexOf('</div></div></div>\n', i);
   if (i < 0 || end < 0) throw new Error('index.html has no store-services block');
-  return home.slice(i, end + 18);
+  const block = home.slice(i, end + 18);
+  if (PETVET_HERE) return block;
+  return block.replace('<p><strong>Available</strong> at Grassland (Franklin) TN</p></div><div><p><a href="https://www.tractorsupply.com/tsc/services/petvet">More Info</a></p><p><a href="https://www.tractorsupply.com/tsc/store-locator?storeFilter=PET%20VET%20CLINIC">Other Locations</a>',
+    '<p><strong>Not available</strong> at Grassland (Franklin) TN</p></div><div><p><a href="https://www.tractorsupply.com/tsc/services/petvet">More Info</a></p><p><a href="https://www.tractorsupply.com/tsc/store-locator?storeFilter=PET%20VET%20CLINIC">Nearby clinics</a>');
 })();
+if (!PETVET_HERE && !services.includes('<strong>Not available</strong>')) throw new Error('PetVet availability was not corrected in the services block');
 
 const storeQa = [
-  [`What time does Tractor Supply ${STORE.name} open?`, `<p>The store opens at ${STORE.opens}. Hours can change on holidays: call the store at <a href="${tel}">${STORE.phone}</a>.</p>`],
+  [`What are the hours of Tractor Supply ${STORE.name}?`, `<p>${STORE.hours}. Hours can change on holidays: call the store at <a href="${tel}">${STORE.phone}</a>.</p>`],
   [`Where is Tractor Supply ${STORE.name}?`, `<p>${addr}. <a href="${maps}">Get directions</a>.</p>`],
   ['Can I refill a propane tank here?', `<p>Yes. Propane tank refill is available at this store. <a href="${TSC}/tsc/services/propane-refill">How propane refill works</a>.</p>`],
   ['Can I rent a trailer here?', `<p>Yes. Trailer rental is available at this store. <a href="${TSC}/tsc/services/trailer-rental">Trailer rental details</a>.</p>`],
-  ['Is there a PetVet clinic? Do I need an appointment?', `<p>Yes, this store has a PetVet clinic, and no appointment is needed. <a href="${TSC}/tsc/services/petvet">PetVet services and pricing</a>.</p>`],
+  ['Is there a PetVet clinic at this store?', `<p>No, this store does not have a PetVet clinic. <a href="${TSC}/tsc/store-locator?storeFilter=PET%20VET%20CLINIC">Find a nearby PetVet clinic</a>: most need no appointment, but check with the store, as some require one.</p>`],
   ['How much is the pet wash?', '<p>The self-serve pet wash station costs $9.99, with professional-grade grooming equipment. Preferred and Preferred Plus Neighbor&rsquo;s Club members get quarterly credits they can use for a free pet wash.</p>'],
 ];
 
@@ -119,8 +104,9 @@ const storeLd = {
       address: {
         '@type': 'PostalAddress', streetAddress: STORE.street, addressLocality: STORE.city, addressRegion: STORE.region, postalCode: STORE.zip, addressCountry: 'US',
       },
+      openingHours: STORE.openingHours,
       parentOrganization: { '@type': 'Organization', name: 'Tractor Supply Co.', url: TSC },
-      amenityFeature: ['Propane Tank Refill', 'Trailer Rental', 'PetVet Clinic', 'Pet Wash Station']
+      amenityFeature: ['Propane Tank Refill', 'Trailer Rental', 'Pet Wash Station', ...(PETVET_HERE ? ['PetVet Clinic'] : [])]
         .map((n) => ({ '@type': 'LocationFeatureSpecification', name: n, value: true })),
     },
     faqLd(storeQa),
@@ -128,7 +114,7 @@ const storeLd = {
 };
 
 const storePage = page([
-  section(`<h1>Tractor Supply ${STORE.name}</h1><p>Store #${STORE.number}</p><p>${addr}</p><p><strong>Opens at ${STORE.opens}</strong> &middot; <a href="${tel}">${STORE.phone}</a></p>${btn(maps, 'Get directions', true)}${btn(tel, 'Call the store')}${btn(`${TSC}/tsc/store-locator`, 'Make this my store')}`,
+  section(`<h1>Tractor Supply ${STORE.name}</h1><p>Store #${STORE.number}</p><p>${addr}</p><p><strong>${STORE.hours}</strong> &middot; <a href="${tel}">${STORE.phone}</a></p>${btn(maps, 'Get directions', true)}${btn(tel, 'Call the store')}${btn(`${TSC}/tsc/store-locator`, 'Make this my store')}`,
     [['Style', 'info']]),
   section(services),
   section(`<h2>Neighbor&rsquo;s Club perks at this store</h2><p>Preferred Neighbor&rsquo;s Club members get 2 credits a quarter, and Preferred Plus members 3, for a free pet wash, a free full-day trailer rental or free delivery. Each benefit uses one credit.&#9674;</p>${btn(`${TSC}/tsc/cms/neighbors-club`, 'Join Neighbor&rsquo;s Club', true)}`,
@@ -141,8 +127,8 @@ const storePage = page([
   section('<p>&#9674;Preferred Neighbor&rsquo;s Club members receive 2 credits per quarter and Preferred Plus Neighbor&rsquo;s Club members receive 3 credits per quarter to redeem for one of the listed benefits (Pet Wash, Trailer Rental, Free Delivery). Each benefit requires one credit per use. Free Pet Wash is available at participating Tractor Supply locations. Free Trailer Rental (full day) not available in all locations. Heavy-Duty and Dump Trailers are not eligible for the Free Trailer Rental credit. Free Delivery available for select items only.</p><p>&#8224;Offer is valid for new accounts opened in store only from 11/9/26 - 11/29/26. Subject to credit approval. To qualify, you must be a member of Neighbor&rsquo;s Club, get approved for a TSC Credit Card in-store during the promotional period, and make a qualifying Tractor Supply purchase of $100 or more with your new TSC Store Card or TSC Visa Card within the promotional period. Limit one offer per New Account. Additional exclusions apply.</p>',
     [['Style', 'legal']]),
 ], [
-  ['Title', `Tractor Supply ${STORE.name} | Store #${STORE.number} | Hours, Propane, PetVet`],
-  ['Description', `Tractor Supply ${STORE.name}, ${addr}. Opens at ${STORE.opens}. Propane refill, trailer rental, PetVet clinic (no appointment) and $9.99 pet wash.`],
+  ['Title', `Tractor Supply ${STORE.name} | Store #${STORE.number} | Hours, Propane, Trailer Rental`],
+  ['Description', `Tractor Supply ${STORE.name}, ${addr}. Open Mon-Sat 8 am-9 pm, Sun 9 am-7 pm. Propane refill, trailer rental and a $9.99 pet wash.`],
   ['Robots', 'noindex, nofollow'],
   ['Template', 'content'],
   ['Cohorts', 'on'],

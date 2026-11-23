@@ -25,7 +25,19 @@ export default function decorate(block) {
       // aria-controls/aria-labelledby link label <-> body for screen readers,
       // since toggling only relies on a CSS class today.
       label.setAttribute('aria-controls', bodyId);
-      label.addEventListener('click', () => li.classList.toggle('active'));
+      // a keyboard-operable disclosure button that reports its state
+      label.setAttribute('role', 'button');
+      label.setAttribute('tabindex', '0');
+      label.setAttribute('aria-expanded', 'false');
+      const toggle = () => {
+        label.setAttribute('aria-expanded', String(li.classList.toggle('active')));
+      };
+      label.addEventListener('click', toggle);
+      label.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        e.preventDefault();
+        toggle();
+      });
     }
     if (body !== null && body !== undefined) {
       body.className = 'accordion-item-body';

@@ -313,10 +313,82 @@ body.content main > .section:first-child:not([class*="panel"]) h1 {
   text-align: center;
 }
 
+main .section.info .default-content-wrapper ul {
+  padding-left: 20px;
+  list-style: disc;
+}
+
+main .section.info .default-content-wrapper li + li {
+  margin-top: 6px;
+}
+
+/* FAQ (accordion) in an info section: divided rows, a chevron, readable answers */
 main .section.info .accordion-wrapper {
-  margin-top: 12px;
+  margin: 12px 0 0;
+}
+
+main .section.info .accordion > ul {
+  border-top: 1px solid var(--field-line);
+}
+
+main .section.info .accordion .accordion-item {
+  border-bottom: 1px solid var(--field-line);
 }
 
 main .section.info .accordion .accordion-item-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0;
+  padding: 16px 4px;
+  color: var(--ink);
+  font: 500 17px/24px var(--font-body);
+  list-style: none;
+}
+
+main .section.info .accordion .accordion-item-label:hover {
+  color: var(--brand);
+}
+
+main .section.info .accordion .accordion-item-label:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+main .section.info .accordion .accordion-item-label::after {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border-right: 2px solid currentcolor;
+  border-bottom: 2px solid currentcolor;
+  transform: translateY(-3px) rotate(45deg);
+  transition: transform 0.2s;
+}
+
+main .section.info .accordion .active .accordion-item-label::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+main .section.info .accordion .accordion-item-body {
+  max-width: 72ch;
+  padding: 0 4px 18px;
   font: 400 16px/24px var(--font-body);
+}
+
+main .section.info .accordion .accordion-item-body p {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main .section.info .accordion .accordion-item-label::after {
+    transition: none;
+  }
+}
+
+main .section.info :is(p, li, .accordion-item-body) a:not(.button) {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
