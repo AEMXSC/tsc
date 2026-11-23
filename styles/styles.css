@@ -230,6 +230,35 @@ main .section:is(.panel, .panel-dark, .panel-green, .panel-peach, .panel-teal) {
   font: 400 14px/18px var(--font-head);
 }
 
+/* text-led answer sections (store and credit pages): readable body copy, buttons in one row */
+main .section.info {
+  padding: 20px;
+  border-radius: 20px;
+  background: #fbf7f3;
+  color: var(--ink);
+  font: 400 16px/24px var(--font-body);
+}
+
+main .section.info .default-content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+main .section.info .default-content-wrapper > :not(.button-wrapper) {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+main .section.info .default-content-wrapper > :is(h1, h2) {
+  margin-bottom: 4px;
+}
+
+main .section.info .button-wrapper {
+  margin: 8px 0 0;
+}
+
 main .section.panel { background: #fbf7f3; }
 main .section.panel-green { background: #dfebc5; }
 main .section.panel-peach { background: #fff2df; }
@@ -282,4 +311,12 @@ body.content main .narrow-media picture img {
 body.content main > .section:first-child:not([class*="panel"]) h1 {
   font: 700 28px/52px var(--font-head);
   text-align: center;
+}
+
+main .section.info .accordion-wrapper {
+  margin-top: 12px;
+}
+
+main .section.info .accordion .accordion-item-label {
+  font: 400 16px/24px var(--font-body);
 }
