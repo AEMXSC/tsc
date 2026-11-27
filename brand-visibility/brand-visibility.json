@@ -1,8 +1,8 @@
 {
  "meta": {
   "brand": "Tractor Supply",
-  "asOf": "2026-11-26",
-  "window": "Optel 21 Oct to 20 Nov 2026 (AEM content pages); Brand Visibility prompt research and brand queries, US, November 2026",
+  "asOf": "2026-11-27",
+  "window": "Optel 21 Oct to 20 Nov 2026 (AEM content pages); Brand Visibility prompt research (November) and brand queries (27 Nov 2026), US, all engines",
   "jobRule": {
    "Defend": "Named in at least 1 of 10 brand mentions in the answer, or in the top 2. Keep what is cited working.",
    "Win": "Named in 5 to 10% of mentions while someone else owns the answer. Take share from the leader.",
@@ -37,9 +37,9 @@
    },
    {
     "name": "Brand Visibility brand queries",
-    "status": "partial",
-    "used": "Share, rank and leaders on the map",
-    "detail": "One query per theme, three brands read (Tractor Supply and the two named most). Several queries say 'farm store', which favours Tractor Supply. Directional."
+    "status": "included",
+    "used": "Share of answers, rank, leaders and next competitor",
+    "detail": "One query per theme, all brands named in the answers counted, Tractor Supply name variants added up. Queries: “store credit card rewards”, “gifts for farmers”, “pet vaccination clinic”, “vegetable garden supplies”, “propane tank refill and exchange”, “baby chicks for sale”, “winter storm preparedness supplies”, “store loyalty rewards program”, “deer hunting supplies”. Directional: the share moves with the wording."
    },
    {
     "name": "Operational telemetry (Optel)",
@@ -69,10 +69,6 @@
  },
  "notes": [
   {
-   "title": "Jobs set by hand for this preview",
-   "text": "The share on the map is Tractor Supply's mentions among the three brands read per theme, not among all brand mentions, so the share rule would overstate it. Each theme's job comes from the reads instead. Re-read the brands per theme to replace it."
-  },
-  {
    "title": "AI visitors are rare on the content pages",
    "text": "About 2,200 of 1.43 million visits to Tractor Supply's AEM content pages came from AI assistants in the window (Optel, sampled)."
   },
@@ -89,7 +85,7 @@
   {
    "id": "credit",
    "label": "Credit and payments",
-   "job": "Win",
+   "job": "Claim",
    "potential": {
     "prompts": 1612255,
     "promptsBefore": null,
@@ -102,28 +98,32 @@
    },
    "standing": {
     "share": 0,
-    "rank": 3,
-    "mentions": 6,
+    "rank": null,
+    "mentions": 7,
     "leaders": [
      [
       "Visa",
-      14122
+      14081
      ],
      [
       "Mastercard",
-      11358
+      11309
      ],
      [
-      "Tractor Supply",
-      6
+      "American Express",
+      10267
+     ],
+     [
+      "Chase",
+      8655
      ]
     ],
     "peer": {
-     "name": "Mastercard",
-     "mentions": 11358,
+     "name": "Walmart",
+     "mentions": 8629,
      "ratio": 0
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"store credit card rewards\", 82,443 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -147,7 +147,7 @@
       },
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named 6 times in the theme query, Visa 14,122."
+       "text": "Tractor Supply named 7 times in “store credit card rewards” answers, Visa 14,081."
       }
      ]
     },
@@ -182,29 +182,33 @@
     }
    },
    "standing": {
-    "share": 2.3,
-    "rank": 3,
-    "mentions": 527,
+    "share": 6.4,
+    "rank": 5,
+    "mentions": 2861,
     "leaders": [
      [
-      "Etsy",
-      11516
-     ],
-     [
       "Amazon",
-      11209
+      6310
      ],
      [
-      "Tractor Supply",
-      527
+      "Reddit",
+      5895
+     ],
+     [
+      "Etsy",
+      5759
+     ],
+     [
+      "Uncommon Goods",
+      5152
      ]
     ],
     "peer": {
      "name": "Amazon",
-     "mentions": 11209,
-     "ratio": 0
+     "mentions": 6310,
+     "ratio": 0.5
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"gifts for farmers\", 44,723 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -228,7 +232,7 @@
       },
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named 527 times in the theme query, Etsy 11,516."
+       "text": "Tractor Supply named 2,861 times in “gifts for farmers” answers, Amazon 6,310."
       }
      ]
     },
@@ -251,7 +255,7 @@
   {
    "id": "pet-health",
    "label": "Pet health and care",
-   "job": "Win",
+   "job": "Claim",
    "potential": {
     "prompts": 3784611,
     "promptsBefore": null,
@@ -263,29 +267,33 @@
     }
    },
    "standing": {
-    "share": 18.7,
-    "rank": 3,
-    "mentions": 671,
+    "share": 3.3,
+    "rank": 8,
+    "mentions": 823,
     "leaders": [
      [
       "Petco",
-      1685
+      1681
+     ],
+     [
+      "Google",
+      1269
      ],
      [
       "PetSmart",
-      1226
+      1267
      ],
      [
-      "Tractor Supply",
-      671
+      "Yelp",
+      1236
      ]
     ],
     "peer": {
-     "name": "PetSmart",
-     "mentions": 1226,
+     "name": "Petco",
+     "mentions": 1681,
      "ratio": 0.5
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"pet vaccination clinic\", 24,639 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -319,7 +327,7 @@
      "evidence": [
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named 671 times in the theme query, Petco 1,685."
+       "text": "Tractor Supply named 823 times in “pet vaccination clinic” answers, Petco 1,681."
       }
      ]
     }
@@ -328,7 +336,7 @@
   {
    "id": "garden",
    "label": "Garden and growing",
-   "job": "Win",
+   "job": "Claim",
    "potential": {
     "prompts": 2846031,
     "promptsBefore": null,
@@ -340,29 +348,33 @@
     }
    },
    "standing": {
-    "share": 5,
-    "rank": 3,
-    "mentions": 370,
+    "share": 4,
+    "rank": 7,
+    "mentions": 1095,
     "leaders": [
      [
+      "Lowe's",
+      2769
+     ],
+     [
+      "Home Depot",
+      2763
+     ],
+     [
       "Walmart",
-      4310
+      2441
      ],
      [
-      "Ball",
-      2711
-     ],
-     [
-      "Tractor Supply",
-      370
+      "Reddit",
+      1946
      ]
     ],
     "peer": {
-     "name": "Ball",
-     "mentions": 2711,
-     "ratio": 0.1
+     "name": "Lowe's",
+     "mentions": 2769,
+     "ratio": 0.4
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"vegetable garden supplies\", 27,169 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -396,7 +408,7 @@
      "evidence": [
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named about 370 times in the theme query, Walmart 4,310."
+       "text": "Tractor Supply named 1,095 times in “vegetable garden supplies” answers, Lowe's 2,769."
       }
      ]
     }
@@ -417,29 +429,33 @@
     }
    },
    "standing": {
-    "share": 16,
-    "rank": 3,
-    "mentions": 721,
+    "share": 5.5,
+    "rank": 4,
+    "mentions": 1290,
     "leaders": [
      [
       "AmeriGas",
-      2189
+      2427
+     ],
+     [
+      "Blue Rhino",
+      1540
      ],
      [
       "Walmart",
-      1584
+      1298
      ],
      [
       "Tractor Supply",
-      721
+      1290
      ]
     ],
     "peer": {
-     "name": "Walmart",
-     "mentions": 1584,
+     "name": "AmeriGas",
+     "mentions": 2427,
      "ratio": 0.5
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"propane tank refill and exchange\", 23,545 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -473,7 +489,7 @@
      "evidence": [
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named 721 times in the theme query, AmeriGas 2,189."
+       "text": "Tractor Supply named 1,290 times in “propane tank refill and exchange” answers, AmeriGas 2,427."
       }
      ]
     }
@@ -494,29 +510,33 @@
     }
    },
    "standing": {
-    "share": 21.1,
-    "rank": 3,
-    "mentions": 967,
+    "share": 6,
+    "rank": 5,
+    "mentions": 1516,
     "leaders": [
      [
       "Cackle Hatchery",
-      1942
+      1987
      ],
      [
-      "Meyer",
-      1671
+      "Reddit",
+      1890
      ],
      [
-      "Tractor Supply",
-      967
+      "Meyer Hatchery",
+      1685
+     ],
+     [
+      "Facebook",
+      1517
      ]
     ],
     "peer": {
-     "name": "Meyer",
-     "mentions": 1671,
-     "ratio": 0.6
+     "name": "Cackle Hatchery",
+     "mentions": 1987,
+     "ratio": 0.8
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"baby chicks for sale\", 25,194 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -540,7 +560,7 @@
       },
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named 967 times in the theme query, Cackle Hatchery 1,942."
+       "text": "Tractor Supply named 1,516 times in “baby chicks for sale” answers, Cackle Hatchery 1,987."
       }
      ]
     },
@@ -563,7 +583,7 @@
   {
    "id": "prepare",
    "label": "Weather and self-reliance",
-   "job": "Win",
+   "job": "Claim",
    "potential": {
     "prompts": 9495287,
     "promptsBefore": null,
@@ -575,29 +595,33 @@
     }
    },
    "standing": {
-    "share": 10.6,
-    "rank": 3,
-    "mentions": 960,
+    "share": 1.5,
+    "rank": 19,
+    "mentions": 390,
     "leaders": [
      [
-      "Generac",
-      4869
+      "Reddit",
+      1716
      ],
      [
-      "Home Depot",
-      3225
+      "Walmart",
+      1387
      ],
      [
-      "Tractor Supply",
-      960
+      "Amazon",
+      1256
+     ],
+     [
+      "American Red Cross",
+      1069
      ]
     ],
     "peer": {
-     "name": "Home Depot",
-     "mentions": 3225,
+     "name": "Walmart",
+     "mentions": 1387,
      "ratio": 0.3
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"winter storm preparedness supplies\", 26,653 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -621,7 +645,7 @@
       },
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named about 960 times in the theme query, Generac 4,869."
+       "text": "Tractor Supply named 390 times in “winter storm preparedness supplies” answers, Walmart 1,387."
       }
      ]
     },
@@ -644,7 +668,7 @@
   {
    "id": "loyalty",
    "label": "Neighbor's Club and app",
-   "job": "Defend",
+   "job": "Claim",
    "potential": {
     "prompts": 515713,
     "promptsBefore": null,
@@ -656,29 +680,33 @@
     }
    },
    "standing": {
-    "share": 0.1,
-    "rank": 3,
-    "mentions": 9,
+    "share": 0,
+    "rank": null,
+    "mentions": 21,
     "leaders": [
      [
-      "Amazon",
-      4123
+      "Walmart",
+      3824
      ],
      [
       "Target",
-      3352
+      3304
      ],
      [
-      "Tractor Supply",
-      9
+      "Amazon",
+      2705
+     ],
+     [
+      "Mastercard",
+      2317
      ]
     ],
     "peer": {
-     "name": "Target",
-     "mentions": 3352,
+     "name": "Walmart",
+     "mentions": 3824,
      "ratio": 0
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"store loyalty rewards program\", 45,227 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -702,7 +730,7 @@
       },
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named 9 times in the theme query, Amazon 4,123."
+       "text": "Tractor Supply named 21 times in “store loyalty rewards program” answers, Walmart 3,824."
       }
      ]
     },
@@ -725,7 +753,7 @@
   {
    "id": "outdoors",
    "label": "Hunting and outdoors",
-   "job": "Win",
+   "job": "Claim",
    "potential": {
     "prompts": 2107449,
     "promptsBefore": null,
@@ -737,29 +765,33 @@
     }
    },
    "standing": {
-    "share": 12.3,
-    "rank": 3,
-    "mentions": 440,
+    "share": 2.6,
+    "rank": 12,
+    "mentions": 657,
     "leaders": [
      [
+      "Reddit",
+      1541
+     ],
+     [
       "Kuiu",
-      1802
+      1430
      ],
      [
       "Cabela's",
-      1333
+      1362
      ],
      [
-      "Tractor Supply",
-      440
+      "Bass Pro Shops",
+      1195
      ]
     ],
     "peer": {
      "name": "Cabela's",
-     "mentions": 1333,
-     "ratio": 0.3
+     "mentions": 1362,
+     "ratio": 0.5
     },
-    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "tracked": "Query \"deer hunting supplies\", 25,147 brand mentions in the answers, US, all engines, pulled 27 Nov 2026.",
     "queries": []
    },
    "strategy": {
@@ -783,7 +815,7 @@
       },
       {
        "kind": "Brand Visibility",
-       "text": "Tractor Supply named about 440 times in the theme query, Kuiu 1,802."
+       "text": "Tractor Supply named 657 times in “deer hunting supplies” answers, Cabela's 1,362."
       }
      ]
     }
