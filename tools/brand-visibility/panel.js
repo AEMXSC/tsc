@@ -79,24 +79,36 @@ const peerName = (p) => p.name || p.best || '';
 
 /* ---------- saving choices ---------- */
 
+const daChoicesUrl = () => `https://admin.da.live/source/${state.target.org}/${state.target.site}/${CHOICES_PATH}`;
+
+/* the saved choices: from DA with the Workspace token, else none (standalone) */
+async function loadChoices() {
+  if (!canSave()) return null;
+  try {
+    const r = await fetch(daChoicesUrl(), { headers: { Authorization: `Bearer ${state.token}` }, cache: 'no-store' });
+    return r.ok ? await r.json() : null;
+  } catch {
+    return null;
+  }
+}
+
 async function saveChoice(id, choice) {
   const prev = state.saved;
   state.saved = choicesDoc(state.saved, id, choice);
   state.save = { status: canSave() ? 'saving' : 'local', error: null };
   render();
   if (!canSave()) return;
-  const { org, site } = state.target;
-  const base = `https://api.aem.live/${org}/sites/${site}`;
-  const auth = { Authorization: `Bearer ${state.token}` };
+  /* tsc is a DA site: the choices live in DA's source store, private, never previewed
+     (DA preview rejects nested JSON, and the Source Bus API is not this site's store). */
   try {
-    const put = await fetch(`${base}/source/${CHOICES_PATH}`, {
+    const form = new FormData();
+    form.append('data', new Blob([JSON.stringify(state.saved, null, 1)], { type: 'application/json' }));
+    const put = await fetch(daChoicesUrl(), {
       method: 'PUT',
-      headers: { ...auth, 'Content-Type': 'application/json' },
-      body: JSON.stringify(state.saved, null, 1),
+      headers: { Authorization: `Bearer ${state.token}` },
+      body: form,
     });
     if (!put.ok) throw new Error(`saving returned ${put.status}`);
-    const pre = await fetch(`${base}/preview/${CHOICES_PATH}`, { method: 'POST', headers: auth });
-    if (!pre.ok) throw new Error(`preview returned ${pre.status}`);
     state.save = { status: 'saved', error: null };
   } catch (e) {
     state.saved = prev;
@@ -543,7 +555,7 @@ function render() {
 async function load() {
   const [data, saved] = await Promise.all([
     fetch(DATA, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${DATA} returned ${r.status}`)))),
-    fetch(`/${CHOICES_PATH}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    loadChoices(),
   ]);
   state.data = data;
   state.saved = saved;
