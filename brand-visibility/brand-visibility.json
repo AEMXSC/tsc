@@ -1,0 +1,793 @@
+{
+ "meta": {
+  "brand": "Tractor Supply",
+  "asOf": "2026-11-26",
+  "window": "Optel 21 Oct to 20 Nov 2026 (AEM content pages); Brand Visibility prompt research and brand queries, US, November 2026",
+  "jobRule": {
+   "Defend": "Named in at least 1 of 10 brand mentions in the answer, or in the top 2. Keep what is cited working.",
+   "Win": "Named in 5 to 10% of mentions while someone else owns the answer. Take share from the leader.",
+   "Claim": "Under 5% of mentions. The answer is being written without the brand. Publish the page it needs."
+  },
+  "goals": {
+   "seen": {
+    "label": "Be seen and preferred",
+    "text": "The answer reads the brand’s page and names the brand as the source, not a publisher or a competitor.",
+    "pages": "Research, data studies, guides, insight",
+    "metric": "Share of answers and citations"
+   },
+   "chosen": {
+    "label": "Be chosen",
+    "text": "The person clicks the link in the answer, lands on a deep page and can act right away.",
+    "pages": "Tools, offers, product and service pages, next steps, contact",
+    "metric": "Engaged AI visits and leads"
+   }
+  },
+  "labels": {
+   "peer": "next competitor",
+   "peers": "Competitors",
+   "growth": "Growth area",
+   "notes": "Across the site"
+  },
+  "dataSources": [
+   {
+    "name": "Brand Visibility prompt research",
+    "status": "included",
+    "used": "Prompts a month per theme",
+    "detail": "US, topics with relevance 91 or more, each counted once, November 2026."
+   },
+   {
+    "name": "Brand Visibility brand queries",
+    "status": "partial",
+    "used": "Share, rank and leaders on the map",
+    "detail": "One query per theme, three brands read (Tractor Supply and the two named most). Several queries say 'farm store', which favours Tractor Supply. Directional."
+   },
+   {
+    "name": "Operational telemetry (Optel)",
+    "status": "partial",
+    "used": "Visits and AI visits per theme",
+    "detail": "AEM content pages only (/tsc/cms, /tsc/services), 21 Oct to 20 Nov 2026. Homepage, catalog, product and cart pages are not measured."
+   },
+   {
+    "name": "Public strategy statements",
+    "status": "included",
+    "used": "Growth areas and the default Focus",
+    "detail": "FY2025 10-K and the Q3 2026 earnings release (22 Oct 2026)."
+   },
+   {
+    "name": "CDN logs",
+    "status": "missing",
+    "used": "Agent fetches and citation attempts per page",
+    "detail": "Brand Visibility's CDN feed for tractorsupply.com has no data after the week of 7 Sep 2026."
+   },
+   {
+    "name": "Leads and conversions",
+    "status": "missing",
+    "used": "Measuring Be chosen",
+    "detail": "Orders and store visits are not connected."
+   }
+  ]
+ },
+ "notes": [
+  {
+   "title": "Jobs set by hand for this preview",
+   "text": "The share on the map is Tractor Supply's mentions among the three brands read per theme, not among all brand mentions, so the share rule would overstate it. Each theme's job comes from the reads instead. Re-read the brands per theme to replace it."
+  },
+  {
+   "title": "AI visitors are rare on the content pages",
+   "text": "About 2,200 of 1.43 million visits to Tractor Supply's AEM content pages came from AI assistants in the window (Optel, sampled)."
+  },
+  {
+   "title": "The homepage needs scripts to show its text",
+   "text": "A reader without JavaScript gets 107 words on the homepage and 988 with it. Product pages show 17 words without it (Brand Visibility)."
+  },
+  {
+   "title": "Agents met server errors",
+   "text": "AI agents got 4,828 server errors between 17 Aug and 13 Sep 2026, 2,368 of them from ChatGPT (Brand Visibility, CDN logs)."
+  }
+ ],
+ "themes": [
+  {
+   "id": "credit",
+   "label": "Credit and payments",
+   "job": "Win",
+   "potential": {
+    "prompts": 1612255,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 298900,
+    "aiVisits": 500,
+    "bySite": {
+     "tractorsupply.com": 298900
+    }
+   },
+   "standing": {
+    "share": 0,
+    "rank": 3,
+    "mentions": 6,
+    "leaders": [
+     [
+      "Visa",
+      14122
+     ],
+     [
+      "Mastercard",
+      11358
+     ],
+     [
+      "Tractor Supply",
+      6
+     ]
+    ],
+    "peer": {
+     "name": "Mastercard",
+     "mentions": 11358,
+     "ratio": 0
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": false,
+    "text": "Not named as a growth area in public statements.",
+    "source": null
+   },
+   "focus": "watch",
+   "suggestions": [
+    {
+     "id": "credit-1",
+     "goal": "seen",
+     "title": "State the card terms as text",
+     "page": "https://www.tractorsupply.com/tsc/cms/credit",
+     "site": "tractorsupply.com",
+     "what": "Put who can apply, the rewards and the financing terms in the first screen as sentences, one question per section, so an answer can quote them.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "The most visited credit page: about 190,300 visits in the window."
+      },
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named 6 times in the theme query, Visa 14,122."
+      }
+     ]
+    },
+    {
+     "id": "credit-2",
+     "goal": "chosen",
+     "title": "Lead the gift card page with its two tasks",
+     "page": "https://www.tractorsupply.com/tsc/cms/gift-card",
+     "site": "tractorsupply.com",
+     "what": "Check a balance and buy a gift card as the first two actions, above any promotion.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 100,500 visits in the window."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holiday",
+   "label": "Holiday and gifting",
+   "job": "Win",
+   "potential": {
+    "prompts": 11129026,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 288100,
+    "aiVisits": 200,
+    "bySite": {
+     "tractorsupply.com": 288100
+    }
+   },
+   "standing": {
+    "share": 2.3,
+    "rank": 3,
+    "mentions": 527,
+    "leaders": [
+     [
+      "Etsy",
+      11516
+     ],
+     [
+      "Amazon",
+      11209
+     ],
+     [
+      "Tractor Supply",
+      527
+     ]
+    ],
+    "peer": {
+     "name": "Amazon",
+     "mentions": 11209,
+     "ratio": 0
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": false,
+    "text": "Not named as a growth area in public statements.",
+    "source": null
+   },
+   "focus": "watch",
+   "suggestions": [
+    {
+     "id": "holiday-1",
+     "goal": "chosen",
+     "title": "Gift guides by recipient",
+     "page": "https://www.tractorsupply.com/tsc/cms/holiday",
+     "site": "tractorsupply.com",
+     "what": "Gift guides by recipient, with price and stock on the page as text.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 108,500 visits in the window."
+      },
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named 527 times in the theme query, Etsy 11,516."
+      }
+     ]
+    },
+    {
+     "id": "holiday-2",
+     "goal": "chosen",
+     "title": "Date the Black Friday offers",
+     "page": "https://www.tractorsupply.com/tsc/cms/black-friday-now",
+     "site": "tractorsupply.com",
+     "what": "Each offer with its end date as text, so an answer does not quote an expired deal.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 39,300 visits in the window."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pet-health",
+   "label": "Pet health and care",
+   "job": "Win",
+   "potential": {
+    "prompts": 3784611,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 187200,
+    "aiVisits": 300,
+    "bySite": {
+     "tractorsupply.com": 187200
+    }
+   },
+   "standing": {
+    "share": 18.7,
+    "rank": 3,
+    "mentions": 671,
+    "leaders": [
+     [
+      "Petco",
+      1685
+     ],
+     [
+      "PetSmart",
+      1226
+     ],
+     [
+      "Tractor Supply",
+      671
+     ]
+    ],
+    "peer": {
+     "name": "PetSmart",
+     "mentions": 1226,
+     "ratio": 0.5
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": true,
+    "text": "Q3 2026 release (22 Oct 2026): CEO names 'value, pet, digital and convenience'; sales growth from the VIP Petcare acquisition; companion animal below average but improving. 10-K: Allivet bought 30 Dec 2024 for $135.0M",
+    "source": null
+   },
+   "focus": "focus",
+   "suggestions": [
+    {
+     "id": "pet-health-1",
+     "goal": "chosen",
+     "title": "Put booking and prices first on PetVet",
+     "page": "https://www.tractorsupply.com/tsc/services/petvet",
+     "site": "tractorsupply.com",
+     "what": "The nearest clinic and a way to book in the first screen, with vaccine and service prices as text, not images.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 95,600 visits in the window. The Q3 2026 release names pet as a focus."
+      }
+     ]
+    },
+    {
+     "id": "pet-health-2",
+     "goal": "seen",
+     "title": "Give the puppy vaccine schedule as a table",
+     "page": "https://www.tractorsupply.com/tsc/cms/life-out-here/pet/dogs/puppy-vaccinations",
+     "site": "tractorsupply.com",
+     "what": "Ages and vaccines as a table, with a named vet as author and a review date.",
+     "evidence": [
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named 671 times in the theme query, Petco 1,685."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garden",
+   "label": "Garden and growing",
+   "job": "Win",
+   "potential": {
+    "prompts": 2846031,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 142400,
+    "aiVisits": 500,
+    "bySite": {
+     "tractorsupply.com": 142400
+    }
+   },
+   "standing": {
+    "share": 5,
+    "rank": 3,
+    "mentions": 370,
+    "leaders": [
+     [
+      "Walmart",
+      4310
+     ],
+     [
+      "Ball",
+      2711
+     ],
+     [
+      "Tractor Supply",
+      370
+     ]
+    ],
+    "peer": {
+     "name": "Ball",
+     "mentions": 2711,
+     "ratio": 0.1
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": false,
+    "text": "Not named as a growth area in public statements.",
+    "source": null
+   },
+   "focus": "watch",
+   "suggestions": [
+    {
+     "id": "garden-1",
+     "goal": "chosen",
+     "title": "One seasonal next step on the garden center",
+     "page": "https://www.tractorsupply.com/tsc/cms/garden-center",
+     "site": "tractorsupply.com",
+     "what": "A short line on what to plant now and one next step to the stocked items.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 81,500 visits in the window."
+      }
+     ]
+    },
+    {
+     "id": "garden-2",
+     "goal": "seen",
+     "title": "Rebuild the canning guide as steps",
+     "page": "https://www.tractorsupply.com/tsc/cms/life-out-here/garden-home-land/fresh-recipes/guide-to-water-bath-canning",
+     "site": "tractorsupply.com",
+     "what": "Numbered steps with the supplies in each step, a named author and a date.",
+     "evidence": [
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named about 370 times in the theme query, Walmart 4,310."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rentals",
+   "label": "Delivery, pickup and rentals",
+   "job": "Win",
+   "potential": {
+    "prompts": 3234390,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 135700,
+    "aiVisits": 0,
+    "bySite": {
+     "tractorsupply.com": 135700
+    }
+   },
+   "standing": {
+    "share": 16,
+    "rank": 3,
+    "mentions": 721,
+    "leaders": [
+     [
+      "AmeriGas",
+      2189
+     ],
+     [
+      "Walmart",
+      1584
+     ],
+     [
+      "Tractor Supply",
+      721
+     ]
+    ],
+    "peer": {
+     "name": "Walmart",
+     "mentions": 1584,
+     "ratio": 0.5
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": true,
+    "text": "FY2025 10-K: direct sales program for the 'Out Here' business-to-business market; Final Mile 'a key initiative for driving our direct sales business and our digital sales'; same day delivery on select products",
+    "source": null
+   },
+   "focus": "focus",
+   "suggestions": [
+    {
+     "id": "rentals-1",
+     "goal": "chosen",
+     "title": "Direct sales: who it is for and how to start",
+     "page": "https://www.tractorsupply.com/tsc/cms/direct-sales",
+     "site": "tractorsupply.com",
+     "what": "Who the program serves, the minimum order and how to get a quote, in the first screen.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 123,700 visits in the window. The FY2025 10-K names the direct sales program."
+      }
+     ]
+    },
+    {
+     "id": "rentals-2",
+     "goal": "chosen",
+     "title": "Trailer rental as facts",
+     "page": "https://www.tractorsupply.com/tsc/services/trailer-rental",
+     "site": "tractorsupply.com",
+     "what": "Sizes, price and how to book as text a model can quote.",
+     "evidence": [
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named 721 times in the theme query, AmeriGas 2,189."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poultry",
+   "label": "Chicks and poultry",
+   "job": "Win",
+   "potential": {
+    "prompts": 1844836,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 105100,
+    "aiVisits": 100,
+    "bySite": {
+     "tractorsupply.com": 105100
+    }
+   },
+   "standing": {
+    "share": 21.1,
+    "rank": 3,
+    "mentions": 967,
+    "leaders": [
+     [
+      "Cackle Hatchery",
+      1942
+     ],
+     [
+      "Meyer",
+      1671
+     ],
+     [
+      "Tractor Supply",
+      967
+     ]
+    ],
+    "peer": {
+     "name": "Meyer",
+     "mentions": 1671,
+     "ratio": 0.6
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": false,
+    "text": "Not named as a growth area in public statements.",
+    "source": null
+   },
+   "focus": "watch",
+   "suggestions": [
+    {
+     "id": "poultry-1",
+     "goal": "seen",
+     "title": "Make Chick Days quotable",
+     "page": "https://www.tractorsupply.com/tsc/cms/chick-days",
+     "site": "tractorsupply.com",
+     "what": "Dates, breeds and availability as text, with the chick-care guides linked as one set.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 73,300 visits in the window."
+      },
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named 967 times in the theme query, Cackle Hatchery 1,942."
+      }
+     ]
+    },
+    {
+     "id": "poultry-2",
+     "goal": "seen",
+     "title": "Answer the laying question in the first sentence",
+     "page": "https://www.tractorsupply.com/tsc/cms/life-out-here/the-coop/coop-tips/reasons-chickens-stop-laying-eggs",
+     "site": "tractorsupply.com",
+     "what": "The answer first, then the reasons as a numbered list with the product for each.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 2,000 visits in the window."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prepare",
+   "label": "Weather and self-reliance",
+   "job": "Win",
+   "potential": {
+    "prompts": 9495287,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 88700,
+    "aiVisits": 300,
+    "bySite": {
+     "tractorsupply.com": 88700
+    }
+   },
+   "standing": {
+    "share": 10.6,
+    "rank": 3,
+    "mentions": 960,
+    "leaders": [
+     [
+      "Generac",
+      4869
+     ],
+     [
+      "Home Depot",
+      3225
+     ],
+     [
+      "Tractor Supply",
+      960
+     ]
+    ],
+    "peer": {
+     "name": "Home Depot",
+     "mentions": 3225,
+     "ratio": 0.3
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": false,
+    "text": "Not named as a growth area in public statements.",
+    "source": null
+   },
+   "focus": "watch",
+   "suggestions": [
+    {
+     "id": "prepare-1",
+     "goal": "seen",
+     "title": "A checklist per storm",
+     "page": "https://www.tractorsupply.com/tsc/cms/storm-preparedness",
+     "site": "tractorsupply.com",
+     "what": "A checklist per storm type, with the stocked items linked from each line.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 15,000 visits in the window."
+      },
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named about 960 times in the theme query, Generac 4,869."
+      }
+     ]
+    },
+    {
+     "id": "prepare-2",
+     "goal": "chosen",
+     "title": "Propane refill facts first",
+     "page": "https://www.tractorsupply.com/tsc/services/propane-refill",
+     "site": "tractorsupply.com",
+     "what": "Price, hours and how the refill works as text, with the store finder in the first screen.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 14,500 visits in the window."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "loyalty",
+   "label": "Neighbor's Club and app",
+   "job": "Defend",
+   "potential": {
+    "prompts": 515713,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 43100,
+    "aiVisits": 300,
+    "bySite": {
+     "tractorsupply.com": 43100
+    }
+   },
+   "standing": {
+    "share": 0.1,
+    "rank": 3,
+    "mentions": 9,
+    "leaders": [
+     [
+      "Amazon",
+      4123
+     ],
+     [
+      "Target",
+      3352
+     ],
+     [
+      "Tractor Supply",
+      9
+     ]
+    ],
+    "peer": {
+     "name": "Target",
+     "mentions": 3352,
+     "ratio": 0
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": true,
+    "text": "FY2025 10-K: 'we use customer insights to strengthen engagement and personalize experiences across channels' (Neighbor's Club); growth strategy part 1 is 'personal, localized, and memorable customer engagements'",
+    "source": null
+   },
+   "focus": "focus",
+   "suggestions": [
+    {
+     "id": "loyalty-1",
+     "goal": "seen",
+     "title": "Explain Neighbor's Club in plain sentences",
+     "page": "https://www.tractorsupply.com/tsc/cms/neighbors-club",
+     "site": "tractorsupply.com",
+     "what": "Join, earn points and use the app, each as a sentence with its numbers, under the same program name every time.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 19,700 visits in the window. The FY2025 10-K names personalized engagement through Neighbor's Club."
+      },
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named 9 times in the theme query, Amazon 4,123."
+      }
+     ]
+    },
+    {
+     "id": "loyalty-2",
+     "goal": "seen",
+     "title": "Make each FAQ answer stand alone",
+     "page": "https://www.tractorsupply.com/tsc/cms/neighbors-club-faq",
+     "site": "tractorsupply.com",
+     "what": "Each answer names Neighbor's Club and makes sense without the question above it.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 1,500 visits in the window."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "outdoors",
+   "label": "Hunting and outdoors",
+   "job": "Win",
+   "potential": {
+    "prompts": 2107449,
+    "promptsBefore": null,
+    "changeLikeForLike": null,
+    "visits": 21500,
+    "aiVisits": 0,
+    "bySite": {
+     "tractorsupply.com": 21500
+    }
+   },
+   "standing": {
+    "share": 12.3,
+    "rank": 3,
+    "mentions": 440,
+    "leaders": [
+     [
+      "Kuiu",
+      1802
+     ],
+     [
+      "Cabela's",
+      1333
+     ],
+     [
+      "Tractor Supply",
+      440
+     ]
+    ],
+    "peer": {
+     "name": "Cabela's",
+     "mentions": 1333,
+     "ratio": 0.3
+    },
+    "tracked": "Provisional: share among the three brands read, not of all brand mentions.",
+    "queries": []
+   },
+   "strategy": {
+    "named": false,
+    "text": "Not named as a growth area in public statements.",
+    "source": null
+   },
+   "focus": "watch",
+   "suggestions": [
+    {
+     "id": "outdoors-1",
+     "goal": "seen",
+     "title": "Field dressing as numbered steps",
+     "page": "https://www.tractorsupply.com/tsc/cms/life-out-here/outdoor-life/hunting/how-to-field-dress-a-deer--step-by-step-visual-guide-for-new-and",
+     "site": "tractorsupply.com",
+     "what": "The steps as a numbered list with a named author and date, and the tools linked from each step.",
+     "evidence": [
+      {
+       "kind": "Brand data",
+       "text": "About 5,400 visits in the window."
+      },
+      {
+       "kind": "Brand Visibility",
+       "text": "Tractor Supply named about 440 times in the theme query, Kuiu 1,802."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
