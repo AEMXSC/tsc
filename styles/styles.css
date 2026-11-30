@@ -390,6 +390,39 @@ main .section.info .accordion .accordion-item-body p {
   }
 }
 
+/* cards in an info section ("Also happening"): equal columns that fill the row, gutters, actions on one line */
+main .section.info .cards-wrapper {
+  margin: 12px 0 0;
+}
+
+main .section.info .cards > ul {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px 32px;
+}
+
+main .section.info .cards > ul > li {
+  border: 0;
+  background: none;
+}
+
+main .section.info .cards .cards-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  margin: 0;
+}
+
+main .section.info .cards .cards-card-body h3 {
+  color: var(--ink);
+  font: 700 18px/24px var(--font-body);
+}
+
+main .section.info .cards .cards-card-body .button-wrapper {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
 main .section.info :is(p, li, .accordion-item-body) a:not(.button) {
   text-decoration: underline;
   text-underline-offset: 2px;
