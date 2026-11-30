@@ -528,6 +528,12 @@ function loadDelayed() {
     loadCSS(`${window.hlx.codeBasePath}/styles/cohort-panel.css`);
     import('./cohort-panel.js').then((m) => m.default(cohortRules));
   }
+  // Brand Visibility Advisor beside a previewed page: ?rail turns it on for the visit (preview only)
+  const { hostname, search } = window.location;
+  if (hostname === 'localhost' || hostname.endsWith('.aem.page')) {
+    if (new URLSearchParams(search).has('rail')) sessionStorage.setItem('bv-rail', '1');
+    if (sessionStorage.getItem('bv-rail')) import('./bv-rail.js').then((m) => m.default(decorateMain));
+  }
 }
 
 /* DA specific sidekick */
