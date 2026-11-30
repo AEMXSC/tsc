@@ -340,10 +340,17 @@ function pageSection(page, items) {
       h('swc-badge', { variant: 'informative', outline: true }, goalLabel(goal, goals)),
       h('ul', null, byGoal(goal).map((part) => h('li', null, h('b', null, part.name), h('span', { class: 'muted detail' }, part.text)))),
     )) : null,
-    h('div', { class: 'cited' }, light('neutral', 'Cited in AI answers: not measured yet')),
+    // tsc: citations by page come from Brand Visibility AI Visibility (cited pages), see meta.citations
+    h('div', { class: 'cited' }, page.citations != null
+      ? light(page.citations ? 'positive' : 'neutral', page.citations
+        ? `Cited in AI answers to ${compact(page.citations)} prompt${page.citations === 1 ? '' : 's'}`
+        : 'Not cited in AI answers to the prompts measured')
+      : light('neutral', 'Cited in AI answers: not measured yet')),
     disclosure(
       ['This page’s own numbers', numbers],
-      ['Why citations are not measured', h('p', null, missing?.citations || 'No source of citations by page is connected.')],
+      page.citations != null && state.pages.meta.citations
+        ? ['Where citations come from', h('p', null, state.pages.meta.citations)]
+        : ['Why citations are not measured', h('p', null, missing?.citations || 'No source of citations by page is connected.')],
     ),
   );
 }
