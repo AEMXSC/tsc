@@ -63,10 +63,10 @@ export default {
     cardholder: { label: 'TSC cardmember: the card first', sub: 'Manage account and payment, cardmember offers' },
     returning: { label: 'Returning visitor', sub: 'Pick up the interest, local store services' },
     mobile: { label: 'Mobile: quick tasks', sub: 'Store, order status, weekly ad, shorter page' },
-    homesteader: { label: 'Persona: Backyard Homesteader', sub: 'Feed, bedding and homestead picks, their Black Friday page' },
-    ranch: { label: 'Persona: Working Small Ranch Operator', sub: 'Forage, fencing and shop gear, their Black Friday page' },
-    'pet-family': { label: 'Persona: Rural Pet-Centered Family', sub: 'Pets, kids and the house in one trip, their Black Friday page' },
-    property: { label: 'Persona: Self-Reliant Property Maintainer', sub: 'Tools, power and storage, their Black Friday page' },
+    homesteader: { label: 'Backyard Homesteader: persona', sub: 'Feed, bedding and homestead picks, their Black Friday page' },
+    ranch: { label: 'Small Ranch Operator: persona', sub: 'Forage, fencing and shop gear, their Black Friday page' },
+    'pet-family': { label: 'Pet-Centered Family: persona', sub: 'Pets, kids and the house in one trip, their Black Friday page' },
+    property: { label: 'Property Maintainer: persona', sub: 'Tools, power and storage, their Black Friday page' },
   },
 
   sources: [
