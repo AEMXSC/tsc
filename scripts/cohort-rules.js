@@ -15,6 +15,9 @@ export default {
     ['prepare', 'storm|generator|heater|propane|winter|cold-weather|drought'],
     ['gifts', 'gift|holiday|christmas|black-friday'],
     ['credit', 'credit|tsc-card|klarna'],
+    // personas (Brand Visibility personas of the brand): what the visitor browsed on earlier visits
+    ['livestock', 'livestock|horse|equine|cattle|goat|sheep|forage|hay|fencing|stall'],
+    ['tools', 'tool|mower|chainsaw|trailer|hardware|workwear|welding'],
   ],
 
   // notes by id (/cohorts/insights.json) and cohorts.json are previewed, never published:
@@ -60,6 +63,10 @@ export default {
     cardholder: { label: 'TSC cardmember: the card first', sub: 'Manage account and payment, cardmember offers' },
     returning: { label: 'Returning visitor', sub: 'Pick up the interest, local store services' },
     mobile: { label: 'Mobile: quick tasks', sub: 'Store, order status, weekly ad, shorter page' },
+    homesteader: { label: 'Persona: Backyard Homesteader', sub: 'Feed, bedding and homestead picks, their Black Friday page' },
+    ranch: { label: 'Persona: Working Small Ranch Operator', sub: 'Forage, fencing and shop gear, their Black Friday page' },
+    'pet-family': { label: 'Persona: Rural Pet-Centered Family', sub: 'Pets, kids and the house in one trip, their Black Friday page' },
+    property: { label: 'Persona: Self-Reliant Property Maintainer', sub: 'Tools, power and storage, their Black Friday page' },
   },
 
   sources: [
@@ -106,6 +113,25 @@ export default {
       goal: { click: 'manage account|make payment|citibankonline|offer' },
       goalLabel: 'manage the card or open a cardmember offer',
     },
+    // Personas: a returning visitor whose main interest (pages browsed before, on-device) matches
+    // one of the brand's personas. DEMO: not sized on Optel; the hero is the persona's variation
+    // of /content/dam/tsc/homepage-hero and links to the persona's Black Friday page.
+    {
+      id: 'homesteader', label: 'Backyard Homesteader (browsed poultry)', experience: 'homesteader', group: 'loyalty', intent: 'memory',
+      when: { visits: { min: 2 }, interest: ['poultry'] }, goal: { click: 'black friday|shop|add to cart' },
+    },
+    {
+      id: 'ranch', label: 'Working Small Ranch Operator (browsed livestock)', experience: 'ranch', group: 'loyalty', intent: 'memory',
+      when: { visits: { min: 2 }, interest: ['livestock'] }, goal: { click: 'black friday|shop|add to cart' },
+    },
+    {
+      id: 'pet-family', label: 'Rural Pet-Centered Family (browsed pet)', experience: 'pet-family', group: 'loyalty', intent: 'memory',
+      when: { visits: { min: 2 }, interest: ['pet'] }, goal: { click: 'black friday|shop|add to cart' },
+    },
+    {
+      id: 'property', label: 'Self-Reliant Property Maintainer (browsed tools or storm prep)', experience: 'property', group: 'loyalty', intent: 'memory',
+      when: { visits: { min: 2 }, interest: ['tools', 'prepare'] }, goal: { click: 'black friday|shop|add to cart' },
+    },
     {
       id: 'returning', label: 'Back with an interest', experience: 'returning', group: 'loyalty', intent: 'memory',
       when: { visits: { min: 2 }, interest: true, source: ['direct', 'search', 'other'] },
@@ -127,7 +153,11 @@ export default {
     ['Neighbor\'s Club member', {}, { visits: 3, signedIn: true }],
     ['TSC cardmember', {}, { visits: 3, interests: { credit: 2 } }],
     ['Came back, rejected cookies', { consent: 'rejected' }],
-    ['Back, read about chicks', {}, { visits: 2, interests: { poultry: 3 } }],
+    ['Persona: Backyard Homesteader', {}, { visits: 2, interests: { poultry: 3 } }],
+    ['Persona: Small Ranch Operator', {}, { visits: 2, interests: { livestock: 3 } }],
+    ['Persona: Pet-Centered Family', {}, { visits: 2, interests: { pet: 3 } }],
+    ['Persona: Property Maintainer', {}, { visits: 2, interests: { tools: 3 } }],
+    ['Back, browsed holiday gifts', {}, { visits: 2, interests: { gifts: 3 } }],
     ['First visit on a phone', { cohort: 'mobile' }],
   ],
 };
