@@ -316,6 +316,15 @@ function draftCard(items) {
   );
 }
 
+// citations: { counts: [prompts citing the page] } as railState reads it, or null (not measured)
+function citedLight(citations) {
+  if (!citations) return light('neutral', 'Cited in AI answers: not measured yet');
+  const n = (citations.counts || []).reduce((a, b) => a + b, 0);
+  return n
+    ? light('positive', `Cited in AI answers to ${compact(n)} prompt${n === 1 ? '' : 's'}`)
+    : light('neutral', 'Not cited in AI answers to the prompts measured');
+}
+
 function pageSection(page, items) {
   const facts = sourceFacts(page);
   const { missing } = state.pages.meta;
@@ -341,11 +350,7 @@ function pageSection(page, items) {
       h('ul', null, byGoal(goal).map((part) => h('li', null, h('b', null, part.name), h('span', { class: 'muted detail' }, part.text)))),
     )) : null,
     // tsc: citations by page come from Brand Visibility AI Visibility (cited pages), see meta.citations
-    h('div', { class: 'cited' }, page.citations != null
-      ? light(page.citations ? 'positive' : 'neutral', page.citations
-        ? `Cited in AI answers to ${compact(page.citations)} prompt${page.citations === 1 ? '' : 's'}`
-        : 'Not cited in AI answers to the prompts measured')
-      : light('neutral', 'Cited in AI answers: not measured yet')),
+    h('div', { class: 'cited' }, citedLight(page.citations)),
     disclosure(
       ['This page’s own numbers', numbers],
       page.citations != null && state.pages.meta.citations
