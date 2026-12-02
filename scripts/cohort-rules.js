@@ -1,7 +1,7 @@
 /*
  * Tractor Supply homepage cohort rules (homepage-cohorts engine; first match wins).
  * MODELLED: tractorsupply.com's homepage is a Next.js app that sends no Optel data, so shares are
- * sized on Optel bundles of the site's AEM content pages (30 days to 2026-11-20). Treat them as
+ * sized on Optel bundles of the site's AEM content pages (30 days to 2026-12-02). Treat them as
  * estimates of how visitors arrive at tractorsupply.com; review.js measures the real shares once
  * the experiment runs on this EDS homepage. Rule ids are measurement keys: never rename them.
  */

@@ -1,481 +1,1601 @@
 {
  "meta": {
   "domain": "www.tractorsupply.com",
-  "path": " (AEM content pages: 460 under /tsc/cms and /tsc/services, 5 others; not the homepage)",
-  "start": "2026-10-21T23:00:01.012Z",
-  "end": "2026-11-20T21:00:22.541Z",
-  "views": 2447200,
-  "bundles": 24472,
-  "weeks": 5,
-  "fullWeeks": 4,
-  "note": "Sampled page views, bots and prerenders excluded (personal AI agents count only where a rule asks for them). `weeks[]` are 7-day windows from `start`; the last one is partial when `weeks > fullWeeks`. `growth` is the last full week over the first, null without two full weeks of 10+ bundles each. `today.vsAll` compares a rule with all views (1 = the same; `didNothing` below 1 is better). `standsOut` marks a small rule (under 5% of views) that is clearly more engaged or growing 2x or more: call it out by name. `today.supportRate` is the rule's secondary action (`support`) on the homepage. `secondOrder` (with --site) is site-wide: `first[]` = pages people open right after the homepage (share of those arrivals), each with `next[]` = what they click on there; `assists.pages[]` = pages viewed right before the conversion, `lift` against the site rate. Rules with `modelled: true` depend on on-device memory, which Optel cannot see: they are estimated at steady state from what views do today. Rules with `firstVisitAssumed: true` ask for a first visit, which Optel cannot see either: every view counts as one, so their share is an upper bound. `topClicks[].link: false` is a click that opened something on the page (menu, search, carousel) rather than a link: its `click` is the element selector.",
+  "path": "www.tractorsupply.com (AEM content pages: 1,569 under /tsc/cms and /tsc/services, 17 others; not the homepage)",
   "paths": [
-   "/tsc/cms/credit",
-   "/tsc/services/petvet",
-   "/tsc/cms/holiday",
-   "/tsc/cms/direct-sales",
    "/tsc/cms/gift-card",
-   "/tsc/cms/garden-center",
    "/tsc/cms/chick-days",
-   "/tsc/services/pet-wash",
-   "/tsc/cms/hometownheroes",
-   "/tsc/cms/americana",
-   "/tsc/cms/neighbors-club",
-   "/tsc/cms/black-friday-now",
-   "/tsc/services/propane-refill",
-   "/tsc/services/trailer-rental",
-   "/tsc/cms/self-reliance",
-   "/tsc/cms/app",
-   "/tsc/cms/policies-information/customer-solutions/tsc-return-policy",
-   "/tsc/cms/cold-weather",
-   "/tsc/cms/storm-preparedness",
-   "/tsc/cms/smartsupply",
+   "/tsc/cms/holiday",
    "/tsc/cms/local-events",
-   "/tsc/cms/neighbors-club-terms-and-conditions",
+   "/tsc/cms/direct-sales",
+   "/tsc/cms/credit",
+   "/tsc/cms/hometownheroes",
+   "/tsc/cms/app",
+   "/tsc/cms/americana",
+   "/tsc/cms/garden-center",
+   "/tsc/services/trailer-rental",
+   "/tsc/services/pet-wash",
+   "/tsc/cms/storm-preparedness",
    "/tsc/services",
-   "/tsc/cms/drought",
-   "/tsc/cms/customer-service",
-   "/tsc/cms/price-match",
-   "/tsc/cms/policies-information/customer-solutions/privacy-policy",
-   "/tsc/cms/petvet.",
-   "/tsc/cms/neighbors-club-faq",
-   "/tsc/cms/life-out-here/outdoor-life/hunting/how-to-field-dress-a-deer--step-by-step-visual-guide-for-new-and",
-   "/tsc/cms/policies-information/customer-solutions/privacy-policy.html",
-   "/tsc/cms/petvet.html",
-   "/tsc/product/life-out-here-gift-card",
-   "/tsc/cms/4health",
-   "/tsc/cms/life-out-here",
-   "/tsc/cms/buy-online-pick-up-in-store",
-   "/tsc/cms/breed-directory",
-   "/tsc/cms/accreditation",
-   "/tsc/cms/harvest-welcome",
    "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/canning-water-for-emergencies",
-   "/tsc/cms/new-stores",
-   "/tsc/cms/life-out-here/pet/dogs/how-to-potty-train-your-dog-or-puppy-tips-for-new-pet-owners",
-   "/tsc/cms/life-out-here/tool-shop/the-garage/welding-gas-cylinder-exchange-and-burn-times",
-   "/tsc/cms/policies-information/customer-solutions/terms-and-conditions-of-use.html",
-   "/tsc/cms/life-out-here/pet/dogs/pet-deworming-and-vaccine-schedule-for-dog",
-   "/tsc/cms/life-out-here/the-coop/chick-care/prepare-your-chickens-for-winter",
-   "/tsc/services/same-day-delivery",
-   "/tsc/cms/whole-pet-health-veterinary-care",
-   "/tsc/cms/policies-information/affiliate-program",
-   "/tsc/cms/animal-feed-and-pet-food",
-   "/tsc/cms/life-out-here/pet/pet-all/how-to-safely-remove-a-tick-from-a-pet",
-   "/tsc/cms/policies-information/vendor-information/potential-vendor-partners",
-   "/tsc/services/grooming-at-petsense",
-   "/tsc/cms/whole-pet-health-grooming-hygiene",
-   "/tsc/cms/life-out-here/pet/dogs/puppy-vaccinations",
-   "/tsc/cms/whole-pet-health-flea-tick-pest-prevention",
-   "/tsc/cms/life-out-here/garden-home-land/fencing/installing-t-posts",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/reasons-chickens-stop-laying-eggs",
-   "/tsc/cms/policies-information/customer-solutions/tax-exemption",
-   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-chickens",
-   "/tsc/cms/welcome",
-   "/tsc/cms/life-out-here/outdoor-life/hunting/feeding-big-game-for-hunters-and-nature-lovers",
-   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/guide-to-water-bath-canning",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/best-insulation-for-chicken-coop",
-   "/tsc/cms/policies-information/about-tsc/sponsorships",
-   "/tsc/cms/life-out-here/pet/dogs/dog-vaccination-types",
-   "/tsc/cms/policies-information/vendor-information/vendor-center",
-   "/tsc/cms/extreme-heat",
-   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/how-to-can-food-guide",
-   "/tsc/auth",
-   "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-install-an-electric-fence",
-   "/tsc/cms/ridgecut",
-   "/tsc/cms/life-out-here/insights-surveys",
-   "/tsc/cms/yard",
-   "/tsc/cms/life-out-here/outdoor-life/hunting/best-time-to-hunt-deer",
-   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-feed-chickens",
-   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/garlic-growing-guide",
-   "/tsc/cms/life-out-here/pet/dogs/puppy-vaccinations.html",
-   "/tsc/cms/new-puppy",
-   "/tsc/cms/life-out-here/the-coop/start-your-flock/how-to-care-for-new-baby-chicks",
-   "/tsc/cms/klarna",
-   "/tsc/cms/life-out-here/the-coop/chick-care/chickens-molting-what-to-know",
-   "/tsc/cms/policies-information/delivery-options",
-   "/tsc/cms/bulk-discounts",
-   "/tsc/cms/policies-information/about-tsc/california-transparency-act-of-2010.html",
-   "/tsc/cms/tsc-rx-welcome",
-   "/tsc/cms/life-out-here/the-coop/chick-care/recognizing-and-treating-mites-and-poultry-lice",
-   "/tsc/cms/life-out-here/pet/dogs/new-puppy-checklist",
-   "/tsc/cms/new-kitten",
-   "/tsc/cms/life-out-here/pet/cats/cat-feeding-guide-how-much-food-to-feed-a-cat",
-   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/propane-at-tractor-supply-co",
-   "/tsc/cms/life-out-here/outdoor-life/hunting/your-trail-camera-buying-guid",
-   "/tsc/cms/exclusive-brands",
-   "/tsc/cms/life-out-here/pet/dogs/how-to-safely-trim-your-dogs-nails",
-   "/tsc/cms/life-out-here/pet/cats/feeding-kittens-guide",
-   "/tsc/cms/life-out-here/the-barn/horse/what-do-donkeys-eat",
-   "/tsc/cms/life-out-here/pet/dogs/5-tips-to-help-your-puppy-sleep-through-the-night",
-   "/tsc/cms/life-out-here/pet/dogs/dog-grooming-guide",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/how-to-keep-chickens-laying-eggs-winter",
-   "/tsc/cms/life-out-here/pet/dogs/winterizing-your-dog-s-kennel",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-set-a-mousetrap",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/why-do-chickens-eat-their-eggs",
-   "/tsc/cms/hawaii",
-   "/tsc/cms/policies-information/customer-solutions/legal-notices.html",
-   "/tsc/cms/life-out-here/pet/cats",
-   "/tsc/cms/life-out-here/garden/growing-guides/flowers/how-to-grow-amaryllis",
-   "/tsc/cms/mutt-nation",
-   "/tsc/cms/life-out-here/pet/dogs/ear-mites-in-dogs-treatment-prevention",
-   "/tsc/cms/life-out-here/garden-home-land/bees/how-to-start-beekeeping",
-   "/tsc/cms/life-out-here/pet/pet-all/are-dogs-allowed-in-tractor-supply-",
-   "/tsc/cms/life-out-here/the-coop/chick-care/egg-binding-in-chickens",
-   "/tsc/cms/policies-information/customer-solutions/responsible-disclosure-statement.html",
-   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-read-fertilizer-bags",
-   "/tsc/cms/fluid-recycling",
-   "/tsc/cms/policies-information/customer-solutions/recall-notices.html",
-   "/tsc/cms/fencing",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-fell-a-tree-using-a-chainsaw",
-   "/tsc/cms/app.html",
-   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-introduce-new-chickens",
-   "/tsc/cms/policies-information/vendor-information/edi-guidelines",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds",
-   "/tsc/cms/life-out-here/the-coop/chick-care/treating-and-preventing-coccidiosis-in-chickens",
-   "/tsc/cms/life-out-here/pet/dogs/how-much-food-should-i-feed-my-dog",
-   "/tsc/cms/life-out-here/pet/dogs/dog-ear-infection-prevention",
-   "/tsc/cms/life-out-here/the-barn/goats-and-sheep/goat-care-for-beginners",
-   "/tsc/cms/red-shed",
-   "/tsc/cms/life-out-here/pet/dogs/how-to-keep-an-outside-dog-warm-in-the-winter",
-   "/tsc/cms/life-out-here/the-coop/start-your-flock/how-to-sex-chickens",
-   "/tsc/cms/life-out-here/tool-shop/the-garage/how-choose-hydraulic-fluid",
-   "/tsc/cms/life-out-here/pet/dogs/how-to-effectively-leash-train-your-dog",
-   "/tsc/cms/whole-pet-health-veterinary-care.html",
-   "/tsc/cms/life-out-here/outdoor-life/birding/five-tips-for-feeding-birds-this-winter",
-   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/canning-step-by-step",
-   "/tsc/cms/canning-supplies",
-   "/AccountDashboardView",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/how-often-to-clean-a-chicken-coop",
-   "/tsc/cms/life-out-here/garden-home-land/gardening/how-prune-rose-bush",
-   "/tsc/cms/whole-pet-health-flea-tick-pest-prevention.html",
-   "/tsc/cms/surprise-billing",
-   "/tsc/cms/vendor-code-of-conduct",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-use-leaves-as-mulch",
-   "/tsc/cms/life-out-here/the-coop/chick-care/feeding-ducks",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/winterizing-your-lawn-mower",
-   "/tsc/cms/life-out-here/pet/dogs/getting-rid-of-a-dogs-fleas-and-parasites",
-   "/tsc/cms/life-out-here/pet/cats/animal-medication-for-cats-and-kittens",
-   "/tsc/cms/sweepstakes",
-   "/tsc/services/feed-center",
-   "/tsc/cms/life-out-here/the-barn/livestock/cattle-feeding-and-nutrition",
-   "/tsc/cms/grass-seed-finder",
-   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-ducks",
-   "/tsc/services/feed-center-RockyMount-NC-27804-377",
-   "/tsc/cms/life-out-here/pet/cats/how-to-trim-your-cats-nails",
-   "/tsc/cms/life-out-here/pet/pet-all/ordering-online-",
-   "/tsc/cms/petsense",
-   "/tsc/cms/countyline",
-   "/tsc/cms/life-out-here/outdoor-life/hunting/25-deer-hunting-scent-control-techniques--tips-to-reduce-scent-w",
-   "/tsc/cms/policies-information/customer-solutions/terms-and-conditions-of-use",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/grass-seed-buying-guide",
-   "/tsc/cms/farmers-market",
-   "/tsc/services/garden-center-Burlington-NC-27215-445",
-   "/tsc/cms/life-out-here/pet/dogs/7-fun-new-tricks-to-teach-your-dog",
-   "/tsc/cms/life-out-here/the-barn/horse/how-to-care-for-horses",
-   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/pressure-canning-for-beginners",
-   "/tsc/services/propane-refill-Franklin-TN-37069-2314",
-   "/tsc/cms/life-out-here/pet/cats/how-to-litter-train-a-cat",
-   "/content/tma/en/splash-screen-download-tscme-app",
-   "/tsc/cms/human-rights-policy",
-   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes",
-   "/tsc/services/garden-center-ElPaso-TX-79927-1566",
-   "/tsc/cms/life-out-here/the-barn/all-the-barn",
-   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/3-point-equipment",
-   "/tsc/cms/life-out-here/outdoor-life/hunting/deer-food-plots",
-   "/tsc/cms/life-out-here/tool-shop/tool-tips/how-to-sharpen-a-chainsaw",
-   "/tsc/cms/life-out-here/garden/growing-guides/indoor-plants/how-to-grow-crotons",
-   "/tsc/cms/life-out-here/tool-shop/the-garage/how-to-change-car-battery",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/black-sex-link",
-   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-wash-chickens",
-   "/tsc/cms/curbside-pickup.html",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/best-egg-laying-chickens",
-   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/gun-safe-buying-guide",
-   "/tsc/cms/tool-shop",
-   "/tsc/cms/life-out-here/the-coop/start-your-flock",
-   "/tsc/services/garden-center",
-   "/tsc/cms/life-out-here/the-barn/livestock/weaning-beef-calves",
-   "/tsc/cms/life-out-here/pet/cats/potty-training-kittens",
-   "/tsc/cms/life-out-here/the-barn/goats-and-sheep/nutritional-requirements-for-goats",
-   "/tsc/cms/policies-information/vendor-information/supplier-opportunity-development",
-   "/tsc/cms/cookies",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/buying-guide-for-zero-turn-lawn-mowers-at-tractor-supply",
-   "/tsc/services/garden-center-FuquayVarina-NC-27526-1152",
-   "/tsc/cms/new-chick-care",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/raising-guinea-fowl",
-   "/tsc/services/feed-center-La-Crosse-VA-23950-1501-RockHill-SC-29732-3005",
-   "/tsc/cms/life-out-here/the-barn/livestock",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-overseed-a-lawn",
-   "/tsc/cms/life-out-here/outdoor-life/birding/8-facts-about-woodpeckers",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-aerate-your-lawn-for-healthy-grass",
-   "/tsc/cms/life-out-here/outdoor-life/birding/where-to-hang-your-hummingbird-feeder",
-   "/tsc/cms/parts",
-   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-blueberries",
-   "/tsc/cms/december-deal-ights",
-   "/tsc/cms/accessibility.html",
+   "/tsc/cms/black-friday-now",
+   "/tsc/services/propane-refill-Winchester-TN-37398-795",
    "/tsc/services/propane-refill-GlenBurnie-MD-21061-1839",
-   "/tsc/cms/ways-to-save",
-   "/tsc/services/garden-center-Tolleson-AZ-85353-1906",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/buff-orpington-chicken-breed-guide",
-   "/tsc/cms/huskee",
-   "/tsc/cms/life-out-here/the-barn/horse/horse-vaccination-and-antibiotics",
-   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/how-to-move-gun-safe",
-   "/tsc/cms/life-out-here/the-barn/livestock/how-to-start-a-cow-farm",
-   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/wood-stoves-vs-pellet-stoves",
-   "/tsc/cms/life-out-here/pet/dogs/regular-grain-versus-grain-free-dog-food",
-   "/tsc/cms/life-out-here/outdoor-life/birding",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-charge-the-battery-on-a-riding-lawn-mower",
-   "/tsc/services/propane-refill-Fresno-CA-93711-2194",
-   "/tsc/cms/life-out-here/tool-shop",
-   "/tsc/services/garden-center-Newberry-FL-32669-537",
-   "/tsc/services/garden-center-Clarence-NY-14031-2672",
-   "/tsc/cms/life-out-here/the-coop/start-your-flock/radiant-heat-vs-heat-lamps-brooding",
-   "/tsc/cms/life-out-here/garden-home-land/gardening/greenhouse-heat-and-ventilation",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/chicken-nesting-boxes-101",
-   "/tsc/services/propane-refill-Petaluma-CA-94954-1588",
-   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/how-to-prepare-your-firewood",
-   "/tsc/cms/essentials",
-   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-strawberries",
-   "/tsc/services/garden-center-Franklin-TN-37069-2314",
-   "/tsc/services/propane-refill-Frederick-MD-21703-1845",
-   "/tsc/cms/life-out-here/the-barn/horse/tips-for-muddy-horse-paddocks",
-   "/tsc/services/garden-center-MarbleFalls-TX-78654-561",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/bantams",
-   "/tsc/cms/delivery-options",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/barred-rock",
-   "/tsc/cms/life-out-here/garden-home-land",
-   "/tsc/cms/life-out-here/outdoor-life/birding/what-type-of-birdseed-to-buy",
-   "/tsc/cms/life-out-here/the-coop/chick-care/raising-chickens-for-eggs",
-   "/tsc/cms/life-out-here/garden-home-land/fencing/guide-farm-fencing",
-   "/tsc/cms/neighborsclub.html",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-build-a-root-cellar-on-your-land",
-   "/tsc/cms/pest-control",
-   "/tsc/services/garden-center-BaldwinPlace-NY-10505-2684",
-   "/tsc/cms/life-out-here/garden-home-land/fencing",
-   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-pumpkins",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-sharpen-lawn-mower-blades",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/silkie",
-   "/tsc/cms/life-out-here/outdoor-life/hunting/ammo-storage-options-and-best-practices",
-   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-potatoes",
-   "/tsc/services/garden-center-Merced-CA-95341-2600",
-   "/tsc/cms/life-out-here/the-coop/chick-care/what-is-difference-starter-grower-layer-chicken-feed",
    "/tsc/cms/life-out-here/the-coop/chick-care",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/what-is-a-male-chicken-called",
-   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-sweet-potatoes",
-   "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-install-split-rail-fence",
-   "/tsc/cms/life-out-here/outdoor-life/birding/birding-tips-spotting-owls-and-attracting-them-to-your-property",
-   "/tsc/cms/policies-information/vendor-information/logistics-information",
-   "/tsc/cms/neighbors-club-how-it-works",
-   "/tsc/cms/life-out-here/outdoor-life/recreation",
-   "/tsc/services/garden-center-Vass-NC-28394-1737",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/developing-a-tornado-preparedness-plan",
-   "/tsc/services/garden-center-Gulfport-MS-39503-1538",
-   "/tsc/cms/digital-flyer",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/wyandotte-chicken-breed-guide",
-   "/tsc/services/garden-center-Washington-PA-15301-1150",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/egg-faq",
-   "/tsc/cms/life-out-here/the-barn/livestock/how-to-choose-the-right-grass-seed-for-your-livestock-pasture",
-   "/tsc/services/garden-center-Greeneville-TN-37745-359",
-   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-ducks.html",
-   "/tsc/cms/life-out-here/the-coop/coop-tips",
-   "/tsc/services/garden-center-Everett-PA-15537-746",
-   "/tsc/cms/life-out-here/garden-home-land/gardening/fall-planting-trees-shrubs",
-   "/tsc/services/garden-center-Rockaway-NJ-07866-2594",
-   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-brussels-sprouts",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/easter-egger",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/rhode-island-red-chicken-breed-guide",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/rustic-rock-breed-guide",
-   "/tsc/cms/4health-grain-free",
-   "/tsc/cms/heating",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/how-to-chicken-fencing",
-   "/tsc/services/propane-refill-Amarillo-TX-79124-2359",
-   "/tsc/cms/life-out-here/garden/fall-planting-guide",
-   "/tsc/cms/life-out-here/outdoor-life",
-   "/tsc/services/garden-center-Massillon-OH-44646-171",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/sapphire-chicken-breed-guide",
-   "/tsc/cms/jobsmart",
-   "/tsc/cms/life-out-here/garden-home-land/fencing/A-buyers-guide-to-picking-the-best-fencing-for-your-home",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/compost-101-how-to-get-started",
-   "/tsc/cms/life-out-here/outdoor-life/birding/backyard-bird-feeding-guide",
-   "/tsc/cms/life-out-here/tool-shop/the-garage/How-to-Choose-the-Right-Log-Splitter",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/new-hampshire-breed-guide",
-   "/tsc/cms/life-out-here/outdoor-life/recreation/clothing-shoe-gift-ideas",
-   "/tsc/services/garden-center-Franklin-PA-16323-1108",
-   "/tsc/cms/life-out-here/tool-shop/tool-tips/learning-about-air-compressors",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/developing-a-drought-preparedness-plan-",
-   "/tsc/cms/life-out-here/outdoor-life/birding/how-to-clean-a-hummingbird-feeder",
-   "/tsc/cms/life-out-here/garden-home-land/fencing/rabbit-proof-fencing-garden",
-   "/tsc/services/propane-refill-Follansbee-WV-26037-698",
-   "/tsc/services/propane-refill-Livingston-TX-77352-1107",
-   "/tsc/services/propane-refill-EggHarborTownship-NJ-08234-2240",
-   "/tsc/services/garden-center-AshlandCity-TN-37015-117",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/creating-a-hurricane-preparedness-plan",
-   "/tsc/cms/life-out-here/the-coop/coop-tips/shade-plants-for-chicken-pen",
-   "/tsc/services/garden-center-Youngsville-NC-27596-1248",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-choose-a-stock-tank",
-   "/tsc/cms/life-out-here/pet/pet-all/top-5-medications-",
-   "/tsc/cms/life-out-here/garden-home-land/gardening/fall-wildflower-seed-sowing",
-   "/tsc/cms/beekeeping",
-   "/tsc/cms/life-out-here/pet/dogs",
-   "/tsc/cms/life-out-here/pet/dogs/how-to-brush-your-dogs-teeth",
-   "/tsc/cms/life-out-here/the-barn/goats-and-sheep/goats-for-hire",
-   "/tsc/services/garden-center-Fairburn-GA-30213-2627",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/australorp-breed-guide",
-   "/tsc/cms/life-out-here/garden/growing-guides/herbs/basil-growing-guide",
-   "/tsc/services/garden-center-Rocklin-CA-95765-2611",
-   "/tsc/cms/life-out-here/pet/pet-all/vaccinating-cats-and-dogs",
-   "/tsc/services/garden-center-Saline-MI-48176-531",
-   "/tsc/cms/life-out-here/pet/cats/fun-for-cats",
-   "/tsc/cms/life-out-here/pet/dogs/how-to-choose-dog-fence",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/legbar-breed-guide",
-   "/tsc/services/garden-center-Parkesburg-PA-19365-762",
-   "/tsc/services/garden-center-NewFreedom-PA-17349-1404",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/production-red-breed-guide-",
-   "/tsc/cms/life-out-here/garden-home-land/lawn",
-   "/tsc/cms/life-out-here/the-coop/chick-care/do-hens-need-roosters",
-   "/tsc/cms/life-out-here/the-barn/livestock/calf-housing-and-management",
-   "/tsc/services/feed-center-Elgin-TX-78621-2257",
-   "/tsc/services/feed-center-Newberry-FL-32669-537",
-   "/tsc/cms/life-out-here/garden/growing-guides/flowers/how-to-grow-hibiscus",
-   "/tsc/cms/life-out-here/the-barn/horse/horse-grooming-kit",
-   "/tsc/cms/life-out-here/the-barn/horse/finding-the-right-fit-for-western-and-english-saddles--fitting-g",
-   "/tsc/services/garden-center-Conway-SC-29526-213",
-   "/tsc/services/propane-refill-Dalton-GA-30720-3064",
-   "/tsc/cms/pet-appreciation-week",
-   "/tsc/services/garden-center-Deridder-LA-70634-1165",
-   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-build-a-fire-pit-ideas-inspiration",
-   "/tsc/cms/life-out-here/the-barn/livestock/feeding-calves",
-   "/tsc/services/propane-refill-Surprise-AZ-85388-2479",
-   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/how-to-can-tomatoes",
-   "/tsc/cms/life-out-here/the-barn/horse/about-mini-horses",
+   "/tsc/services/petvet",
+   "/tsc/product/life-out-here-gift-card",
    "/tsc/cms/life-out-here/the-coop/coop-tips/chicken-coop-build-vs-buy",
-   "/tsc/cms/life-out-here/the-barn/horse/does-your-horse-need-a-winter-blanket",
-   "/tsc/services/propane-refill-PalmCity-FL-34990-2474",
-   "/tsc/services/garden-center-Denver-NC-28037-1237",
+   "/tsc/cms/drought",
+   "/tsc/cms/life-out-here/pet/dogs/new-puppy-checklist",
+   "/tsc/cms/policies-information/about-tsc/sponsorships",
+   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/propane-at-tractor-supply-co",
+   "/tsc/cms/neighbors-club",
+   "/tsc/cms/life-out-here/pet/pet-all/ordering-online-",
+   "/tsc/cms/policies-information/customer-solutions/tsc-return-policy",
+   "/tsc/cms/harvest-welcome",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/guide-to-water-bath-canning",
+   "/tsc/cms/life-out-here/pet/dogs/7-fun-new-tricks-to-teach-your-dog",
+   "/tsc/cms/policies-information/vendor-information/vendor-center",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/barred-rock",
+   "/tsc/cms/customer-service",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/english-orpington-breed-guide",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/garlic-growing-guide",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-potty-train-your-dog-or-puppy-tips-for-new-pet-owners",
+   "/tsc/cms/4health",
+   "/tsc/cms/life-out-here/pet/pet-all/how-to-safely-remove-a-tick-from-a-pet",
+   "/tsc/services/propane-refill-Morgantown-WV-26508-1608",
+   "/tsc/cms/smartsupply",
+   "/tsc/cms/petvet.",
+   "/tsc/cms/ways-to-save",
+   "/tsc/cms/price-match",
+   "/tsc/services/feed-center-Enumclaw-WA-98022-1945",
+   "/tsc/services/propane-refill-Jackson-TN-38305-476",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-aerate-your-lawn-for-healthy-grass",
+   "/tsc/cms/life-out-here/pet/cats/animal-medication-for-cats-and-kittens",
+   "/tsc/cms/whole-pet-health-flea-tick-pest-prevention",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/welding-gas-cylinder-exchange-and-burn-times",
+   "/tsc/services/feed-center-Belgrade-MT-59714-2775",
+   "/tsc/cms/life-out-here/garden-home-land/bees/how-to-start-beekeeping",
+   "/tsc/cms/cyber-week",
+   "/tsc/cms/neighbors-club-faq",
+   "/tsc/cms/life-out-here/the-barn/livestock/how-to-start-a-cow-farm",
+   "/tsc/cms/accreditation",
+   "/tsc/services/propane-refill-BullheadCity-AZ-86442-1809",
+   "/tsc/cms/life-out-here/the-barn/horse/what-do-donkeys-eat",
+   "/tsc/cms/life-out-here/pet/dogs/dog-food-buyer-s-guide",
+   "/tsc/services/propane-refill-Buellton-CA-93427-1730",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/how-to-can-food-guide",
    "/tsc/services/propane-refill-Henderson-NV-89002-2712",
+   "/tsc/services/propane-refill-Tucson-AZ-85710-2902",
+   "/tsc/cms/policies-information/affiliate-program",
+   "/tsc/cms/whole-pet-health-grooming-hygiene",
+   "/tsc/services/propane-refill",
+   "/tsc/cms/grass-seed-finder",
+   "/tsc/services/propane-refill-OakRidge-NC-27310-161",
+   "/tsc/services/same-day-delivery",
+   "/tsc/services/propane-refill-WhiteLake-MI-48386-1772",
+   "/tsc/services/garden-center-Portage-WI-53901-779",
+   "/tsc/cms/tsc-rx-welcome",
+   "/tsc/cms/policies-information/about-tsc/california-transparency-act-of-2010.html",
+   "/tsc/services/propane-refill-QueenCreek-AZ-85142-2136",
+   "/tsc/cms/life-out-here/pet/dogs/winterizing-your-dog-s-kennel",
+   "/tsc/cms/life-out-here/pet/dogs/dog-food-how-the-experts-evaluate-grain-free-gluten-free",
+   "/tsc/cms/neighbors-club-terms-and-conditions",
+   "/tsc/cms/policies-information/vendor-information/potential-vendor-partners",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-pumpkins",
+   "/tsc/services/feed-center-Claxton-GA-30417-2551",
+   "/tsc/services/garden-center-Lancaster-CA-93536-2671",
+   "/tsc/cms/buy-online-pick-up-in-store",
+   "/tsc/cms/life-out-here/pet/dogs/puppy-vaccinations.html",
+   "/tsc/services/garden-center-Seneca-SC-29678-1210",
+   "/tsc/services/feed-center-WestBabylon-NY-11704-2919",
+   "/tsc/services/propane-refill-Washington-PA-15301-1150",
+   "/tsc/services/propane-refill-Clovis-CA-93619-3044",
+   "/tsc/services/propane-refill-HoneoyeFalls-NY-14472-1528",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/delaware-chicken-breed-guide",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/grass-seed-buying-guide",
+   "/tsc/services/propane-refill-Dothan-AL-36305-1314",
+   "/tsc/services/garden-center-Williams-CA-95987-2790",
+   "/tsc/services/propane-refill-Middletown-CT-06457-2106",
+   "/tsc/cms/black-friday-now-fb",
+   "/tsc/cms/petvet.html",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/installing-home-security-lights-a-how-to-guide",
+   "/tsc/cms/hawaii",
+   "/tsc/services/garden-center-Tolleson-AZ-85353-1906",
+   "/tsc/cms/new-stores",
+   "/tsc/cms/life-out-here",
+   "/tsc/services/propane-refill-GlennHeights-TX-75154-3001",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/raising-guinea-fowl",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/reasons-chickens-stop-laying-eggs",
+   "/tsc/services/propane-refill-Cookeville-TN-38501-356",
+   "/tsc/cms/mutt-nation",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/how-to-field-dress-a-deer--step-by-step-visual-guide-for-new-and",
+   "/tsc/cms/life-out-here/the-coop/chick-care/prepare-your-chickens-for-winter",
+   "/tsc/cms/self-reliance",
+   "/tsc/services/propane-refill-Lexington-NC-27292-1184",
+   "/tsc/services/garden-center-LakeCharles-LA-70611-1188",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/best-insulation-for-chicken-coop",
+   "/tsc/cms/breed-directory",
+   "/tsc/services/propane-refill-Springfield-IL-62711-1142",
+   "/tsc/services/garden-center-CastleHayne-NC-28429-2892",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-install-an-electric-fence",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/your-trail-camera-buying-guid",
+   "/tsc/cms/policies-information/customer-solutions/privacy-policy.html",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/neem-oil-for-plants-how-to-use-neem-oil-as-an-insecticide",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/pressure-canning-for-beginners",
+   "/tsc/services/propane-refill-Clinton-TN-37716-2467",
+   "/tsc/cms/life-out-here/the-coop/start-your-flock/how-to-care-for-new-baby-chicks",
+   "/tsc/services/feed-center-WestUnion-SC-29696-3102",
+   "/tsc/cms/life-out-here/garden/growing-guides",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-effectively-leash-train-your-dog",
+   "/tsc/cms/accessibility.html",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-set-a-mousetrap",
+   "/tsc/cms/life-out-here/pet/dogs/dog-digestion-101.html",
    "/tsc/services/propane-refill-LasVegas-NV-89139-2465",
-   "/tsc/cms/life-out-here/tool-shop/the-garage/trailer-guide-tips-for-buying-a-trailer",
+   "/tsc/cms/life-out-here/the-barn/horse/does-your-horse-need-a-winter-blanket",
+   "/tsc/cms/life-out-here/the-barn/horse/horse-fencing",
+   "/tsc/cms/bulk-discounts",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/how-choose-hydraulic-fluid",
+   "/tsc/cms/countyline",
+   "/tsc/cms/policies-information/delivery-options",
+   "/tsc/cms/neighborsclub.html",
+   "/tsc/cms/whole-pet-health-veterinary-care",
+   "/tsc/cms/new-puppy",
+   "/tsc/cms/policies-information/customer-solutions/responsible-disclosure-statement.html",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-zucchini",
+   "/tsc/services/propane-refill-Beebe-AR-72012-2580",
+   "/tsc/cms/life-out-here/pet/dogs/pet-deworming-and-vaccine-schedule-for-dog",
+   "/tsc/services/garden-center-Beaumont-TX-77708-733",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/best-egg-laying-chickens",
+   "/tsc/cms/ridgecut",
+   "/tsc/services/garden-center-Middleburg-FL-32068-542",
+   "/tsc/services/propane-refill-Kelso-WA-98626-2078",
+   "/tsc/cms/4health-special-care",
+   "/content/tma/en/splash-screen-download-tscme-app",
+   "/tsc/cms/policies-information/customer-solutions/privacy-policy",
+   "/tsc/services/garden-center-Lakeland-FL-33809-567",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/winterizing-your-lawn-mower",
+   "/tsc/cms/policies-information/vendor-information/edi-guidelines",
+   "/tsc/cms/life-out-here/garden/growing-guides/indoor-plants/how-to-grow-crotons",
+   "/tsc/services/garden-center-Harrisonburg-VA-22801-696",
+   "/tsc/services/garden-center-Monroe-GA-30655-1131",
+   "/tsc/cms/life-out-here/the-barn/horse/tips-for-muddy-horse-paddocks",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds",
+   "/tsc/services/grooming-at-petsense",
+   "/tsc/cms/whole-pet-health-veterinary-care.html",
+   "/tsc/cms/life-out-here/the-barn/all-the-barn",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/best-time-to-hunt-deer",
+   "/tsc/cms/policies-information/customer-solutions/terms-and-conditions-of-use",
+   "/tsc/services/garden-center-Edinburg-TX-78542-1331",
+   "/tsc/cms/life-out-here/outdoor-life/birding/five-tips-for-feeding-birds-this-winter",
+   "/tsc/services/propane-refill-Owensboro-KY-42301-1957",
+   "/tsc/services/propane-refill-Harrison-OH-45030-450",
+   "/tsc/cms/life-out-here/the-barn/livestock/fda-changes-to-livestock-medications",
+   "/tsc/cms/life-out-here/tool-shop",
+   "/tsc/services/propane-refill-Hemet-CA-92545-1836",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-feed-chickens",
+   "/tsc/cms/surprise-billing",
+   "/tsc/services/propane-refill-CarsonCity-NV-89701-1753",
+   "/tsc/services/garden-center-Parkesburg-PA-19365-762",
+   "/tsc/services/feed-center-Covington-GA-30014-568",
+   "/tsc/cms/app.html",
+   "/tsc/services/propane-refill-WhiteHall-AR-71602-1722",
+   "/tsc/services/propane-refill-Highland-CA-92346-2677",
+   "/tsc/services/propane-refill-Hohenwald-TN-38462-1346",
+   "/tsc/services/feed-center-Helena-MT-59602-3036",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/buff-orpington-chicken-breed-guide",
+   "/tsc/cms/yard",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/canning-step-by-step",
+   "/tsc/cms/welcome",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/deer-hunting-by-state",
+   "/tsc/cms/klarna",
+   "/tsc/cms/red-shed",
+   "/tsc/services/garden-center-OdenvilleSpringville-AL-35146-3087",
+   "/tsc/services/feed-center-Rogersville-AL-35652-2778",
+   "/tsc/services/propane-refill-Greenville-NY-12083-2315",
+   "/tsc/cms/life-out-here/pet/cats/feeding-kittens-guide",
+   "/tsc/services/propane-refill-Many-LA-71449-1780",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/feeding-big-game-for-hunters-and-nature-lovers",
+   "/tsc/services/garden-center-Visalia-CA-93291-2719",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/gun-safe-buying-guide",
+   "/tsc/services/propane-refill-LakeElsinore-CA-92530-1991",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/types-of-greenhouses",
+   "/tsc/cms/life-out-here/garden/growing-guides/flowers/how-to-grow-amaryllis",
+   "/tsc/services/propane-refill-Oakdale-PA-15071-1919",
+   "/tsc/services/propane-refill-Moulton-AL-35650-1226",
+   "/tsc/services/propane-refill-CenterPoint-AL-35235-2548",
+   "/tsc/cms/social-contest",
+   "/tsc/cms/life-out-here/pet/dogs/5-tips-to-help-your-puppy-sleep-through-the-night",
+   "/tsc/services/feed-center-Walker-LA-70785-3017",
+   "/tsc/cms/careers",
+   "/tsc/services/propane-refill-Midland-GA-31820-1359",
+   "/tsc/services/feed-center-BeachPark-IL-60087-2763",
+   "/tsc/cms/policies-information/customer-solutions/tax-exemption",
+   "/tsc/cms/life-out-here/the-barn/pigs",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/chicken-coop-basics",
+   "/tsc/cms/extreme-heat",
+   "/tsc/cms/whole-pet-health-flea-tick-pest-prevention.html",
+   "/tsc/services/propane-refill-Odessa-TX-79765-1166",
+   "/tsc/services/garden-center-CenterPoint-AL-35235-2548",
+   "/tsc/services/propane-refill-Pottstown-PA-19464-262",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/sicilian-buttercup-breed-guide-",
    "/tsc/services/propane-refill-PineRiver-MN-56474-2687",
+   "/tsc/services/propane-refill-Olathe-KS-66062-348",
+   "/tsc/cms/sweepstakes",
+   "/tsc/services/propane-refill-LUFKIN-TX-75904-109",
+   "/tsc/services/garden-center-MarbleFalls-TX-78654-561",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/white-crested-polish",
+   "/tsc/services/feed-center-MountPleasant-TN-38474-3129",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/rhode-island-red-chicken-",
+   "/tsc/services/propane-refill-Bridgeport-MI-48722-3072",
+   "/tsc/cms/policies-information/vendor-information/supplier-opportunity-development",
+   "/tsc/services/garden-center-ElkRiver-MN-55330-610",
+   "/tsc/services/propane-refill-Huntsville-AL-35758-2412",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-chickens",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/legbar-breed-guide",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/different-types-of-hitches--what-do-they-do-",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/rustic-rock-breed-guide",
+   "/tsc/services/propane-refill-Petaluma-CA-94954-1588",
+   "/tsc/cms/life-out-here/insights-surveys",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/what-is-a-male-chicken-called",
+   "/tsc/services/propane-refill-Evansville-IN-47715-160",
+   "/tsc/cms/life-out-here/outdoor-life/birding/common-backyard-birds",
+   "/tsc/cms/life-out-here/the-coop/chick-care/egg-binding-in-chickens",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/trailer-guide-tips-for-buying-a-trailer",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/fencing-101--your-guide-to-farm-and-home-fencing",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/buying-guide--finding-a-chainsaw-to-get-the-job-done",
+   "/tsc/cms/new-kitten",
+   "/tsc/services/garden-center-Vass-NC-28394-1737",
+   "/tsc/cms/credit/lease-it",
+   "/tsc/services/garden-center-Litchfield-CT-06759-2586",
+   "/tsc/cms/exclusive-brands",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-ducks.html",
+   "/tsc/services/propane-refill-Hampstead-NC-28443-2561",
+   "/tsc/services/feed-center-Albuquerque-NM-87121-3178",
+   "/tsc/cms/life-out-here/pet/dogs/dog-vaccination-types",
+   "/tsc/cms/life-out-here/the-barn/horse/finding-the-right-fit-for-western-and-english-saddles--fitting-g",
+   "/tsc/cms/life-out-here/the-barn/horse/horse-grooming-kit",
+   "/tsc/services/propane-refill-SanAngelo-TX-76904-373",
+   "/tsc/cms/life-out-here/pet/dogs/ear-mites-in-dogs-treatment-prevention",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/black-sex-link",
+   "/tsc/cms/life-out-here/pet/dogs/dog-grooming-guide",
+   "/tsc/services/garden-center-BatonRouge-LA-70818-2688",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/wooden-fence-post-buying-guide",
+   "/tsc/cms/cold-weather",
+   "/tsc/services/garden-center-AshlandCity-TN-37015-117",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/diy-fence-tools-supplies",
+   "/tsc/services/propane-refill-SturgeonBay-WI-54235-2087",
+   "/tsc/services/propane-refill-Springdale-AR-72764-1217",
+   "/tsc/services/garden-center-Deridder-LA-70634-1165",
+   "/tsc/cms/chick-list",
+   "/tsc/services/propane-refill-Conroe-TX-77304-480",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/melanistic-mutant",
+   "/tsc/services/feed-center-Phoenix-AZ-85041-2901",
+   "/tsc/services/garden-center-Shelbyville-KY-40065-489",
+   "/tsc/cms/life-out-here/the-barn/horse/horse-vaccination-and-antibiotics",
+   "/tsc/services/propane-refill-Fremont-OH-43420-669",
    "/tsc/cms/vendor-resource-center",
-   "/tsc/cms/life-out-here/garden/growing-guides/flowers/growing-guide--make-your-non-edible-plants-and-flowers-thrive",
+   "/tsc/cms/life-out-here/outdoor-life/fishing/checklist--everything-you-need-for-your-next-fishing-trip",
+   "/tsc/services/propane-refill-OceanSprings-MS-39564-2229",
+   "/tsc/services/propane-refill-NAZARETH-PA-18064-1302",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/how-often-to-clean-a-chicken-coop",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/chantecler-breed-guide",
+   "/tsc/cms/daily-deals",
+   "/tsc/services/propane-refill-Topeka-KS-66609-292",
+   "/tsc/cms/life-out-here/the-barn/livestock/cattle-feeding-and-nutrition",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/buying-guide--types-of-screws-and-their-purposes",
+   "/tsc/cms/life-out-here/the-coop/start-your-flock",
+   "/tsc/cms/policies-information/customer-solutions/terms-and-conditions-of-use.html",
+   "/tsc/cms/policies-information/vendor-information/null",
    "/tsc/cms/carharttshopinshop",
+   "/tsc/cms/life-out-here/pet/pet-all/top-5-medications-",
+   "/tsc/services/feed-center-Athens-TN-37303-523",
+   "/tsc/cms/life-out-here/the-barn/livestock/first-aid-for-cattle",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes",
+   "/tsc/services/garden-center-Denver-NC-28037-1237",
+   "/tsc/cms/life-out-here/the-coop/chick-care/recognizing-and-treating-mites-and-poultry-lice",
+   "/tsc/cms/life-out-here/garden/growing-guides/flowers/growing-guide--make-your-non-edible-plants-and-flowers-thrive",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-sharpen-lawn-mower-blades",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/chicken-nesting-boxes-101",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-overseed-a-lawn",
+   "/tsc/cms/life-out-here/pet/cats",
+   "/tsc/cms/animal-feed-and-pet-food",
+   "/tsc/cms/policies-information/customer-solutions/recall-notices.html",
+   "/tsc/cms/life-out-here/garden-home-land",
+   "/tsc/services/feed-center",
+   "/tsc/services/garden-center-Adkins-TX-78101-1934",
+   "/tsc/services/propane-refill-Moore-OK-73160-517",
+   "/tsc/cms/policies-information/vendor-information/vendor-compliance-policies",
+   "/tsc/services/propane-refill-Cambridge-MD-21613-2484",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-prune-rose-bush",
+   "/tsc/services/propane-refill-RapidCity-SD-57701-1358",
+   "/tsc/services/propane-refill-SaintCloud-FL-34769-506",
+   "/tsc/services/garden-center-Petal-MS-39465-2605",
+   "/tsc/services/propane-refill-Asheboro-NC-27203-387",
+   "/tsc/services/garden-center-Bessemer-AL-35022-1757",
+   "/tsc/services/feed-center-Saluda-SC-29138-2973",
+   "/tsc/services/propane-refill-Lebanon-OH-45036-2975",
+   "/tsc/cms/huskee",
+   "/tsc/services/propane-refill-WappingersFalls-NY-12590-2472",
+   "/tsc/services/garden-center-Staunton-VA-24401-391",
+   "/tsc/cms/life-out-here/the-barn/livestock/calf-housing-and-management",
+   "/tsc/cms/life-out-here/the-barn/horse/horse-feed-and-nutrition",
+   "/tsc/catalog/dog-food",
+   "/tsc/services/propane-refill-ElPaso-TX-79932-1811",
+   "/tsc/services/propane-refill-Seymour-IN-47274-625",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-avocados",
+   "/tsc/services/propane-refill-Hamburg-NY-14075-1151",
+   "/tsc/cms/fuel",
+   "/tsc/cms/life-out-here/the-barn/horse/mammoth-jack-donkey",
+   "/tsc/services/garden-center-Piedmont-MO-63957-2761",
+   "/tsc/cms/life-out-here/garden/growing-guides/flowers/how-to-grow-hibiscus",
+   "/tsc/services/garden-center-Athens-OH-45701-1125",
+   "/tsc/cms/policies-information/vendor-information/logistics-information",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/sapphire-olive-egger-breed-guide-",
+   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/creating-a-heat-emergency-plan",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/How-to-Choose-the-Right-Log-Splitter",
+   "/AccountDashboardView",
+   "/tsc/auth",
    "/tsc/cms/life-out-here/the-coop/poultry-breeds/buckeye-breed-guide",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/bantams",
+   "/tsc/services/propane-refill-Jackson-MI-49202-584",
+   "/tsc/services/garden-center-Everett-PA-15537-746",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/installing-t-posts",
+   "/tsc/services/propane-refill-Williamston-NC-27892-1658",
+   "/tsc/services/propane-refill-Homosassa-FL-34448-1692",
+   "/tsc/services/propane-refill-Middleburg-FL-32068-542",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/types-of-zero-turn-riding-lawn-mowers-and-their-features-",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-read-fertilizer-bags",
+   "/tsc/cms/life-out-here/outdoor-life/birding/cardinal-facts-you-didnt-know",
+   "/tsc/services/feed-center-La-Crosse-VA-23950-1501-RockHill-SC-29732-3005",
    "/tsc/services/garden-center-Hamilton-OH-45011-672",
+   "/tsc/services/propane-refill-Leesburg-FL-34748-509",
+   "/content/dam/tsc-aem-cms/category/articles/animal-pet-pharmacy-l1/pharmacy-articles---top-5-pet-medications",
+   "/tsc/cms/life-out-here/the-barn/goats-and-sheep/goat-care-for-beginners",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-sweet-potatoes",
+   "/tsc/cms/beekeeping",
+   "/tsc/cms/undefined",
+   "/tsc/services/propane-refill-MemphisBartlett-TN-38133-3101",
+   "/tsc/cms/life-out-here/outdoor-life",
+   "/tsc/services/propane-refill-Lexington-SC-29072-485",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/how-to-keep-chickens-laying-eggs-winter",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-safely-trim-your-dogs-nails",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-cut-grass-and-use-a-lawn-mower",
+   "/tsc/services/propane-refill-VillaRica-GA-30180-3098",
+   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling",
+   "/tsc/services/garden-center-Andrews-SC-29510-3051",
+   "/tsc/services/feed-center-LakePark-GA-31636-2928",
+   "/tsc/cms/parts",
+   "/tsc/services/garden-center-Gatesville-TX-76528-157",
+   "/tsc/services/propane-refill-Millbrook-AL-36054-1319",
+   "/tsc/services/garden-center-WhitePlains-MD-20695-777",
+   "/tsc/cms/fluid-recycling",
+   "/tsc/services/garden-center-Mineola-TX-75773-1110",
+   "/tsc/services/garden-center-Dallas-PA-18612-2656",
+   "/tsc/cms/life-out-here/pet/pet-all/are-dogs-allowed-in-tractor-supply-",
+   "/tsc/cms/life-out-here/pet/dogs/how-much-food-should-i-feed-my-dog",
+   "/tsc/services/propane-refill-Miami-AZ-85539-1726",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-put-on-a-dog-harness",
+   "/tsc/services/propane-refill-BrokenArrow-OK-74014-1982",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/buying-guide--anchors--hangers-and-hooks",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/guide-snow-safety-fencing",
+   "/tsc/cms/life-out-here/the-barn/horse/how-to-care-for-horses",
+   "/tsc/services/garden-center-Farmington-CT-06032-1493",
+   "/tsc/services/propane-refill-MasonCity-IA-50401-127",
+   "/tsc/services/propane-refill-Tipton-IN-46072-1671",
+   "/tsc/cms/life-out-here/the-coop/chick-care/feeding-ducks",
+   "/tsc/cms/life-out-here/the-coop/chick-care/raising-chickens-for-eggs",
+   "/tsc/services/propane-refill-MyrtleCreek-OR-97457-2436",
+   "/tsc/services/propane-refill-WoodsCross-UT-84087-2036",
+   "/tsc/services/propane-refill-Tupelo-MS-38804-243",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-apples",
+   "/tsc/cms/life-out-here/the-coop/chick-care/treating-and-preventing-coccidiosis-in-chickens",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/why-do-chickens-eat-their-eggs",
+   "/tsc/services/propane-refill-TraverseCity-MI-49685-645",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-grow-new-plants-through-propagation",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/build-a-chicken-coop",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-fell-a-tree-using-a-chainsaw",
+   "/tsc/cms/farmers-market",
+   "/tsc/cms/canning-supplies",
+   "/tsc/services/feed-center-Mcminnville-OR-97128-3058",
+   "/tsc/services/propane-refill-Carlyle-IL-62231-2220",
+   "/tsc/cms/life-out-here/pet/dogs/puppy-vaccinations",
+   "/tsc/cms/life-out-here/pet/dogs/teaching-your-dog-how-to-swim",
+   "/tsc/services/propane-refill-Sarasota-FL-34240-2208",
    "/tsc/cms/life-out-here/pet/dogs/how-to-train-a-dog-to-stop-barking",
+   "/tsc/cms/life-out-here/outdoor-life/fishing/fishing-safety-tips-for-new-anglers",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-choose-privacy-fence",
+   "/tsc/services/propane-refill-Fairburn-GA-30213-2627",
+   "/tsc/cms/policies-information/customer-solutions/legal-notices.html",
+   "/tsc/cms/life-out-here/pet/cats/cat-feeding-guide-how-much-food-to-feed-a-cat",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/7-steps-to-follow-for-container-gardening",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-keep-an-outside-dog-warm-in-the-winter",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/greenhouse-heat-and-ventilation",
+   "/content/experience-fragments/tsc/en/site/misc/header-curbside-promo-modal/master.html",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/3-point-equipment",
+   "/tsc/cms/life-out-here/the-coop/start-your-flock/how-to-produce-a-hatching-egg",
+   "/tsc/services/propane-refill-Foley-AL-36535-2941",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/buying-guide-for-zero-turn-lawn-mowers-at-tractor-supply",
+   "/tsc/services/propane-refill-Aiken-SC-29801-3040",
+   "/tsc/services/propane-refill-Cleveland-OK-74020-2300",
+   "/tsc/services/feed-center-SaintGeorge-SC-29477-2604",
+   "/tsc/services/propane-refill-GrassValley-CA-95945-2276",
+   "/tsc/services/propane-refill-Harrisburg-NC-28075-2547",
+   "/tsc/services/propane-refill-Newton-NJ-07860-2435",
+   "/tsc/services/propane-refill-Wetmore-MI-49895-2562",
+   "/tsc/services/propane-refill-Shallotte-NC-28470-1973",
+   "/tsc/services/propane-refill-PortOrchard-WA-98366-1923",
+   "/tsc/services/propane-refill-Warren-OH-44483-427",
+   "/tsc/services/garden-center-Lubbock-TX-79415-2723",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-corn",
+   "/tsc/cms/life-out-here/pet/cats/how-to-trim-your-cats-nails",
+   "/tsc/services/propane-refill-Fresno-CA-93711-2194",
+   "/tsc/services/garden-center-MyrtleBeach-SC-29588-2560",
+   "/tsc/cms/life-out-here/outdoor-life/birding/backyard-bird-feeding-guide",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-spinach",
+   "/tsc/services/propane-refill-Fairmont-WV-26554-2582",
+   "/tsc/services/propane-refill-Bandera-TX-78003-2354",
+   "/tsc/services/garden-center-FRANKLIN-TN-37069-2314",
+   "/tsc/cms/life-out-here/the-coop/start-your-flock/how-to-sex-chickens",
+   "/tsc/services/propane-refill-Lubbock-TX-79404-1525",
+   "/tsc/cms/event-survey-rules",
+   "/tsc/services/propane-refill-Cincinnati-OH-45248-2640",
+   "/tsc/services/propane-refill-BossierCity-LA-71111-1570",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/fall-wildflower-seed-sowing",
+   "/tsc/services/garden-center-Warren-OH-44483-427",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-install-split-rail-fence",
+   "/tsc/services/propane-refill-SanAngelo-TX-76903-2556",
+   "/tsc/services/propane-refill-Vidor-TX-77662-2981",
+   "/tsc/services/propane-refill-HotSprings-AR-71913-1374",
+   "/tsc/services/propane-refill-OliveBranch-MS-38654-2690",
+   "/tsc/services/propane-refill-Spartanburg-SC-29307-503",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/buying-guide--choosing-the-right-nails-for-your-project",
    "/tsc/cms/life-out-here/pet/dogs/how-to-choose-a-wireless-pet-fence",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/production-red-breed-guide-",
+   "/tsc/cms/fencing",
+   "/tsc/cms/neighbors-club-terms-and-conditionsNeighbor",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/developing-a-drought-preparedness-plan-",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/how-to-chicken-fencing",
+   "/tsc/cms/life-out-here/the-barn/horse/maple-leaf-poisoning-in-horses",
+   "/tsc/services/garden-center-Wylie-TX-75098-539",
+   "/tsc/services/propane-refill-Georgetown-OH-45121-2989",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/what-size-gun-safe-should-i-buy-",
+   "/tsc/services/propane-refill-Troy-MO-63379-1323",
+   "/tsc/cms/life-out-here/outdoor-life/birding/how-to-clean-a-hummingbird-feeder",
+   "/tsc/services/garden-center-Athens-GA-30605-1361",
+   "/tsc/services/garden-center-BaldwinPlace-NY-10505-2684",
+   "/tsc/cms/petsense",
+   "/tsc/services/garden-center-NewFreedom-PA-17349-1404",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/best-meat-chicken-breeds",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-blueberries",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-introduce-new-chickens",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-charge-the-battery-on-a-riding-lawn-mower",
+   "/tsc/services/garden-center-Burlington-NC-27215-445",
+   "/tsc/cms/life-out-here/pet/cats/how-to-litter-train-a-cat",
+   "/tsc/services/propane-refill-CedarPark-TX-78613-488",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/olive-egger-chicken-breed-guide",
+   "/tsc/cms/human-rights-policy",
+   "/tsc/cms/life-out-here/the-coop/chick-care/raising-meat-chickens",
+   "/tsc/services/propane-refill-Amarillo-TX-79110-1159",
+   "/tsc/services/propane-refill-Akron-OH-44310-2658",
+   "/tsc/services/garden-center-MtOlive-NC-28365-2567",
+   "/tsc/services/propane-refill-Naugatuck-CT-06770-2198",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/canning-supplies-must-haves",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/chainsaw-safety-tips-for-life-out-here",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-strawberries",
+   "/tsc/services/garden-center-Taylor-TX-76574-760",
+   "/tsc/services/garden-center-Brookhaven-MS-39601-2710",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/why-tractor-supply-is-an-apparel-destination-for-the-entire-fami",
+   "/tsc/services/garden-center-Dallas-GA-30157-1113",
+   "/tsc/services/propane-refill-Killeen-TX-76541-521",
+   "/tsc/cms/life-out-here/outdoor-life/fishing/choosing-a-kayak--your-guide-to-getting-on-the-water",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/amberlink-breed-guide-",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/chainsaw-safety-equipment",
+   "/tsc/services/propane-refill-Smithfield-VA-23430-1571",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-potatoes",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/electric-welding-basics-for-beginners",
+   "/tsc/services/garden-center-Newberry-FL-32669-537",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/a-breakdown-of-gas-vs--electric-chainsaws",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-citrus",
+   "/tsc/services/garden-center-CedarCreek-TX-78612-2574",
+   "/tsc/services/propane-refill-Giddings-TX-78942-1486",
+   "/tsc/cms/life-out-here/outdoor-life/birding/8-facts-about-woodpeckers",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-build-a-root-cellar-on-your-land",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/dominique-breed-guide",
    "/tsc/services/propane-refill-PalmCoast-FL-32164-2101",
+   "/tsc/cms/garden",
+   "/tsc/cms/life-out-here/garden-home-land/bees/benefits-of-local-honey",
+   "/tsc/services/garden-center-Dunnellon-FL-34432-565",
+   "/tsc/cms/life-out-here/outdoor-life/birding/where-to-hang-your-hummingbird-feeder",
+   "/tsc/services/propane-refill-Franklin-TN-37069-2314",
+   "/tsc/services/propane-refill-Franklin-PA-16323-1108",
+   "/tsc/services/garden-center-Rocklin-CA-95765-2611",
+   "/tsc/cms/life-out-here/garden/growing-guides/indoor-plants/how-to-grow-norfolk-pine",
+   "/tsc/services/propane-refill-CARENCRO-LA-70520-2886",
+   "/tsc/cms/life-out-here/the-coop/chick-care/roundworms-in-chickens",
+   "/tsc/services/propane-refill-CALVERTON-NY-11933-2388",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/calico-princess",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/25-deer-hunting-scent-control-techniques--tips-to-reduce-scent-w",
+   "/tsc/cms/life-out-here/garden-home-land/lawn",
+   "/tsc/cms/delivery-options",
+   "/tsc/services/propane-refill-Chambersburg-PA-17201-684",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-choose-dog-fence",
+   "/tsc/cms/life-out-here/the-barn/goats-and-sheep/nutritional-requirements-for-goats",
+   "/tsc/services/propane-refill-Buda-TX-78610-1600",
+   "/tsc/services/feed-center-RockyMount-NC-27804-377",
+   "/tsc/services/propane-refill-NEW-TAZEWELL-TN-37825-2620",
+   "/tsc/services/propane-refill-Douglasville-GA-30135-1953",
+   "/tsc/services/propane-refill-Pearsall-TX-78061-1424",
+   "/tsc/services/garden-center-Wooster-OH-44691-352",
+   "/tsc/cms/registered-neighbors-club",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/curing-meats-at-home",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-use-leaves-as-mulch",
+   "/tsc/services/propane-refill-Sheridan-AR-72150-2628",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/deer-food-plots",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/how-to-safely-drill-metal",
+   "/tsc/services/garden-center-Baytown-TX-77521-1172",
+   "/tsc/services/propane-refill-BroadviewHeights-OH-44147-2593",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/how-to-sharpen-a-chainsaw",
+   "/tsc/services/garden-center-FuquayVarina-NC-27526-1152",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/how-to-move-gun-safe",
+   "/tsc/services/propane-refill-BuenaVista-VA-24416-3218",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/building-a-storm-emergency-kit",
+   "/tsc/services/propane-refill-AmericanCanyon-CA-94503-2079",
+   "/tsc/cms/policies-information",
+   "/tsc/services/propane-refill-Yuma-AZ-85365-1782",
+   "/tsc/cms/life-out-here/pet/dogs/reversing-6-misconceptions-about-dry-dog-food",
+   "/tsc/services/garden-center-Ozark-AR-72949-2726",
+   "/tsc/services/propane-refill-Summerville-SC-29485-2715",
+   "/tsc/services/garden-center-Camden-SC-29020-104",
+   "/tsc/services/garden-center-ElPaso-TX-79927-1566",
+   "/tsc/services/propane-refill-Leesburg-VA-20176-433-Gainesville-GA-30504-1455",
+   "/tsc/services/propane-refill-Jacksonville-FL-32246-2590",
+   "/tsc/cms/life-out-here/the-barn/livestock/understanding-pastoral-farming",
+   "/tsc/cms/vendor-code-of-conduct",
+   "/tsc/services/feed-center-Weslaco-TX-78596-422",
+   "/tsc/services/propane-refill-Sedalia-MO-65301-1469",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-build-a-storm-shelter",
+   "/tsc/services/propane-refill-Follansbee-WV-26037-698",
+   "/tsc/services/garden-center-Dublin-GA-31021-1189",
+   "/tsc/services/feed-center-Barkhamsted-CT-06063-754",
+   "/tsc/services/propane-refill-Frederick-MD-21703-1845",
+   "/tsc/services/garden-center-Greeneville-TN-37745-359",
+   "/tsc/services/feed-center-Springdale-AR-72764-1217",
+   "/tsc/services/propane-refill-Ceres-CA-95307-2767",
+   "/tsc/services/propane-refill-Middletown-OH-45044-1748",
+   "/tsc/services/garden-center-Jacksonville-FL-32219-1602",
+   "/tsc/cms/life-out-here/outdoor-life/recreation/answering-faqs-about-our-propane-grills-and-refills",
+   "/tsc/services/propane-refill-Southport-FL-32409-1702",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/rhode-island-red-chicken-breed-guide",
+   "/tsc/services/propane-refill-Valparaiso-IN-46383-203",
+   "/tsc/cms/life-out-here/the-barn/livestock/weaning-beef-calves",
+   "/content/tsc-aem-pdp/us/en/product-detail-page/category-list/farm-ranch/tractor-parts-accessories/tractor-repair-parts/tractor-hydraulics/hydraulic-hoses",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/egg-faq",
+   "/tsc/services/propane-refill-Clinton-UT-84015-2959",
+   "/tsc/services/propane-refill-GRAND-JUNCTION-CO-81505-1668",
+   "/tsc/cms/new-chick-care",
+   "/tsc/services/garden-center-CedarPoint-NC-28584-2729",
    "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-select-an-electric-fence",
    "/tsc/services/garden-center-Bonham-TX-75418-205",
-   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-poultry",
-   "/tsc/cms/power-of-spring",
-   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-asparagus",
-   "/tsc/services/propane-refill-Akron-OH-44310-2658",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/cinnamon-queen-chicken-breed-guide",
-   "/tsc/services/propane-refill-Tucson-AZ-85710-2902",
-   "/tsc/services/garden-center-Knoxville-TN-37938-529",
-   "/tsc/services/garden-center-Loris-SC-29569-2670",
-   "/tsc/services/propane-refill-MoncksCorner-SC-29461-2174",
-   "/tsc/services/feed-center-WestUnion-SC-29696-3102",
-   "/tsc/services/garden-center-Edgewood-NM-87015-1619",
-   "/tsc/services/feed-center-Eastland-TX-76448-484",
-   "/tsc/services/feed-center-Walton-KY-41094-2675",
-   "/tsc/cms/life-out-here/the-coop/all-coop/duck-feeding-guide-best-food-for-ducks",
-   "/tsc/cms/life-out-here/outdoor-life/birding/blue-jay-facts",
-   "/tsc/services/propane-refill-Conway-AR-72032-595",
-   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-citrus",
-   "/tsc/services/garden-center-Hamilton-NY-13346-1284",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-fix-a-lawn-mower-5-common-issues-and-fixes",
-   "/tsc/cms/4health-treats",
-   "/tsc/services/garden-center-Lakeland-FL-33809-567",
-   "/tsc/services/propane-refill-Chesapeake-VA-23322-1683",
-   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-apples",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/polish-chicken",
-   "/tsc/services/propane-refill-MorenoValley-CA-92555-2458",
-   "/tsc/services/garden-center-Hagerstown-MD-21740-629",
-   "/tsc/services/garden-center-Waynesboro-VA-22980-2543",
-   "/content/storeevents/tsc-demo-days-ride-the-trails-sweepstakes-entry",
-   "/tsc/services/feed-center-Arlington-TN-38002-153",
-   "/tsc/services/garden-center-Edmond-OK-73013-527",
-   "/tsc/cms/life-out-here/tool-shop/tool-tips/log-splitter-power-types",
-   "/tsc/services/garden-center-Newton-NC-28658-458",
-   "/tsc/services/propane-refill-Austintown-OH-44515-1715",
-   "/tsc/cms/life-out-here/pet/dogs/how-to-put-on-a-dog-harness",
-   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/buying-guide--finding-a-chainsaw-to-get-the-job-done",
-   "/tsc/cms/life-out-here/outdoor-life/hunting/getting-ready-for-duck-hunting-with-your-dog",
-   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/chainsaw-safety-tips-for-life-out-here",
-   "/tsc/cms/poultry-feed-finder-quiz",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/isa-brown-chicken-breed-guide",
-   "/tsc/cms/life-out-here/tool-shop/tool-tips/how-to-replace-a-sump-pump-float-switch",
-   "/tsc/services/garden-center-Erie-PA-16510-2673",
-   "/tsc/services/propane-refill-Puyallup-WA-98371-1886",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/null",
-   "/tsc/services/garden-center-Melbourne-FL-32940-2638",
-   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/How-to-Grow-Crape-Myrtle-Trees",
-   "/tsc/services/garden-center-Warren-OH-44483-427",
-   "/tsc/services/propane-refill-Goldsboro-NC-27534-3041",
-   "/tsc/services/garden-center-BroadviewHeights-OH-44147-2593",
-   "/tsc/services/propane-refill-FortMyers-FL-33905-571",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/olive-egger-chicken-breed-guide",
-   "/tsc/cms/life-out-here/garden/growing-guides/herbs/how-to-grow-rosemary",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/welbar-breed-guide",
-   "/tsc/services/propane-refill-Cleveland-OK-74020-2300",
-   "/tsc/cms/life-out-here/garden-home-land/lawn/your-essential-guide-on-how-to-clean-your-lawn-mower",
-   "/tsc/services/garden-center-Simsbury-CT-06070-2603",
-   "/tsc/cms/life-out-here/the-coop/chick-care/raising-baby-ducks",
-   "/tsc/services/garden-center-CliftonPark-NY-12065-175",
-   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/creating-a-heat-emergency-plan",
-   "/tsc/services/garden-center-Mcdonough-GA-30252-1581",
-   "/tsc/services/propane-refill-BroadviewHeights-OH-44147-2593",
-   "/tsc/services/garden-center-Elkins-WV-26241-1146",
-   "/tsc/services/feed-center-Franklin-TN-37069-2314",
-   "/tsc/cms/fathers-day",
-   "/tsc/services/propane-refill-Williamston-NC-27892-1658",
-   "/tsc/cms/yestsc",
-   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-kale",
-   "/tsc/services/garden-center-Mineola-TX-75773-1110",
-   "/tsc/services/propane-refill-Garner-NC-27529-2523",
+   "/tsc/services/propane-refill-Piedmont-OK-73078-2011",
+   "/tsc/cms/life-out-here/the-coop/chick-care/what-is-difference-starter-grower-layer-chicken-feed",
+   "/tsc/services/propane-refill-Appleton-WI-54915-174",
+   "/tsc/cms/life-out-here/the-coop/chick-care/support-your-chickens-from-winter-to-fall-at-tractor-supply",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/how-to-change-car-battery",
+   "/tsc/services/garden-center-Erie-PA-16509-554",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/guide-farm-fencing",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-choose-a-stock-tank",
+   "/tsc/services/propane-refill-Anderson-SC-29621-440",
+   "/tsc/services/garden-center-Hillsboro-TX-76645-558",
+   "/tsc/cms/life-out-here/pet/dogs/5-tips-to-help-your-puppy-sleep-through-the-night.html",
    "/tsc/services/propane-refill-NewLenox-IL-60451-2360",
-   "/tsc/services/propane-refill-Lowville-NY-13367-1401",
-   "/tsc/cms/life-out-here/pet/dogs/top-9-puppy-must-haves",
-   "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-set-fence-posts-in-concrete-and-gravel",
-   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/how-to-grow-butterfly-bush",
-   "/tsc/services/garden-center-Sanford-NC-27332-1673",
-   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-avocados",
-   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/canning-supplies-must-haves",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/assorted-guineas-breed-guide",
-   "/tsc/services/propane-refill-Ceres-CA-95307-2767",
-   "/tsc/services/propane-refill-Chico-CA-95928-793",
-   "/tsc/cms/life-out-here/pet/dogs/dog-food-how-the-experts-evaluate-grain-free-gluten-free",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/sebright-bantam",
-   "/tsc/services/feed-center-MountAiry-MD-21771-385",
-   "/tsc/cms/sprayer-finder-quiz",
-   "/tsc/cms/life-out-here/garden-home-land/gardening/best-soil-for-garden",
-   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-game-birds",
-   "/tsc/services/feed-center-Pittston-PA-18640-2988",
-   "/tsc/cms/life-out-here/tool-shop/the-garage/build-emergency-roadside-kit",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/dominique-breed-guide",
-   "/tsc/services/propane-refill-Scarborough-ME-04074-1197",
-   "/tsc/services/garden-center-Lillington-NC-27546-2935",
-   "/tsc/services/propane-refill-Harleysville-PA-19438-2090",
-   "/tsc/services/feed-center-WestBabylon-NY-11704-2919",
-   "/tsc/services/propane-refill-Clovis-CA-93611-1325",
-   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-onions",
-   "/tsc/cms/life-out-here/tool-shop/tool-tips/generator-faq",
-   "/tsc/cms/life-out-here/the-barn/horse/how-long-do-horses-live",
-   "/tsc/services/propane-refill-Nazareth-PA-18064-1302",
-   "/tsc/cms/life-out-here/pet/pet-all/give-pets-much-needed-seasonal-allergy-relief-with-these-solutio",
-   "/tsc/cms/life-out-here/the-coop/poultry-breeds/chantecler-breed-guide",
-   "/tsc/cms/life-out-here/the-barn/goats-and-sheep",
-   "/tsc/services/garden-center-NewBern-NC-28562-1636",
-   "/tsc/cms/dad-squad",
-   "/tsc/cms/life-out-here/outdoor-life/fishing/checklist--everything-you-need-for-your-next-fishing-trip",
-   "/tsc/services/propane-refill-Hamburg-NY-14075-1151",
+   "/tsc/services/propane-refill-COOKEVILLE-TN-38501-356",
+   "/tsc/services/garden-center-Simsbury-CT-06070-2603",
+   "/tsc/services/garden-center-Kinston-NC-28501-1677",
+   "/tsc/services/propane-refill-Mankato-MN-56001-125",
+   "/tsc/services/propane-refill-FortOglethorpe-GA-30742-553",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/cinnamon-queen-chicken-breed-guide",
+   "/tsc/services/garden-center-Shoemakersville-PA-19555-2691",
+   "/tsc/services/propane-refill-EggHarborTownship-NJ-08234-2240",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/it-s-spring--outfit-yourself-and-your-home-for-life-out-here",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-maintain-your-yard-in-the-summer",
+   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/how-to-prepare-your-firewood",
+   "/tsc/cms/curbside-pickup.html",
+   "/tsc/services/propane-refill-WYLIE-TX-75098-539",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/best-chicken-breed-by-climate",
+   "/tsc/cms/life-out-here/pet/dogs/keeping-your-pets-safe-in-the-winter-temps-",
+   "/tsc/services/feed-center-Jacksonville-FL-32221-2646",
+   "/tsc/services/propane-refill-Loveland-OH-45140-2343",
+   "/tsc/cms/life-out-here/the-barn/livestock/cattle-medication",
+   "/policies-information_customer-solutions_financing_tsc-personal-credit-card",
+   "/tsc/cms/memorial-day-sale",
+   "/tsc/cms/life-out-here/pet/dogs/null",
+   "/tsc/services/garden-center-Shawnee-OK-74804-219",
+   "/tsc/services/garden-center-Katy-TX-77494-756",
+   "/tsc/cms/life-out-here/the-barn/goats-and-sheep/choose-the-right-fence-for-your-goat",
+   "/tsc/cms/life-out-here/the-barn/goats-and-sheep/goats-for-hire",
+   "/tsc/cms/demo-days",
    "/tsc/cms/life-out-here/garden-home-land/lawn/season-lawn-care-guide",
-   "/tsc/services/propane-refill-Tahlequah-OK-74464-1173",
-   "/tsc/services/propane-refill-Evansville-IN-47715-160",
-   "/tsc/services/propane-refill-Lubbock-TX-79404-1525",
+   "/tsc/services/garden-center-Neosho-MO-64850-2840",
+   "/tsc/cms/life-out-here/garden-home-land/fencing",
+   "/tsc/cms/fathers-day",
+   "/tsc/services/garden-center-Elkins-WV-26241-1146",
+   "/tsc/cms/pet-appreciation-week",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/tomato-growing-guide",
+   "/tsc/services/propane-refill-Wooster-OH-44691-352",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/leghorn-breed-guide",
+   "/tsc/services/propane-refill-Pearland-TX-77581-2532",
+   "/tsc/services/propane-refill-Bardstown-KY-40004-626",
+   "/tsc/services/propane-refill-Mukwonago-WI-53149-339",
+   "/tsc/services/garden-center-FortOglethorpe-GA-30742-553",
+   "/tsc/cms/life-out-here/the-coop/start-your-flock/radiant-heat-vs-heat-lamps-brooding",
+   "/tsc/services/garden-center-Ladysmith-WI-54848-2976",
+   "/tsc/services/garden-center-Finleyville-PA-15332-2663",
+   "/tsc/services/propane-refill-Knoxville-TN-37938-529",
+   "/tsc/services/garden-center-Mishawaka-IN-46544-1488",
+   "/tsc/services/propane-refill-Fulton-MO-65251-1221",
+   "/tsc/cms/life-out-here/the-barn/horse/about-mini-horses",
+   "/tsc/services/garden-center-TravelersRest-SC-29690-1541",
+   "/tsc/services/propane-refill-Ontario-NY-14519-1119",
+   "/tsc/cms/life-out-here/the-barn/horse/shipping-fever-in-horses--prevention--early-signs-and-urgent-tre",
+   "/tsc/services/feed-center-Alma-MI-48801-2375",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-garden-guide",
+   "/tsc/services/propane-refill-FORT-WAYNE-IN-46808-179",
+   "/tsc/services/garden-center-Madison-GA-30650-1264",
+   "/tsc/home/2021/safe-event",
+   "/tsc/services/propane-refill-Chandler-AZ-85248-1990",
+   "/tsc/services/propane-refill-Clovis-CA-93611-1325",
+   "/tsc/services/propane-refill-Sparks-NV-89431-2274",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/fall-planting-trees-shrubs",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/buying-guide-for-riding-lawn-mowers-at-tractor-supply",
+   "/tsc/services/propane-refill-Midland-TX-79701-1183",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-ducks",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/snow-blower-maintenance-guide",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/australorp-breed-guide",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/getting-started-with-pressure-washing",
+   "/tsc/services/propane-refill-Douglasville-GA-30135-1953-Billings-MT-59105-303",
+   "/tsc/cms/subscription",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/learning-about-air-compressors",
+   "/tsc/services/garden-center-Byron-GA-31008-787",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/cochin-chicken-breed-guide",
+   "/tsc/cms/life-out-here/outdoor-life/null",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-care-for-poultry",
+   "/tsc/services/propane-refill-Seffner-FL-33584-2492",
+   "/tsc/services/propane-refill-Weatherford-TX-76086-362",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-avocados.html",
+   "/tsc/services/propane-refill-Sevierville-TN-37862-425",
+   "/tsc/services/propane-refill-Warrenton-OR-97146-2445",
+   "/tsc/cms/emerging-artists",
+   "/tsc/cms/life-out-here/the-barn/horse/snake-bites-in-horses",
+   "/tsc/cms/life-out-here/garden/growing-guides/indoor-plants/how-to-grow-ficus",
+   "/tsc/services/garden-center-Rockaway-NJ-07866-2594",
+   "/tsc/services/propane-refill-PhenixCity-AL-36867-1719",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/buff-brahma-breed-guide",
+   "/tsc/cms/life-out-here/garden/gardening-tips",
+   "/tsc/services/garden-center-BosqueFarms-NM-87068-1582",
+   "/tsc/cms/life-out-here/garden-home-land/bees/beekeeping-supplies-guide",
+   "/tsc/services/garden-center-Seagoville-TX-75159-2048",
+   "/tsc/services/propane-refill-Ridgefield-WA-98642-2711",
+   "/tsc/services/propane-refill-Fayetteville-NC-28304-223",
+   "/tsc/cms/life-out-here/the-barn/horse/how-long-do-horses-live",
+   "/tsc/services/garden-center-Abilene-TX-79606-575",
+   "/tsc/services/propane-refill-PoconoSummit-PA-18346-1251",
+   "/tsc/services/propane-refill-Chico-CA-95928-793",
+   "/tsc/services/propane-refill-RedLion-PA-17356-2286",
+   "/tsc/services/propane-refill-FortWaltonBeach-FL-32547-2457",
+   "/tsc/cms/life-out-here/the-barn/livestock",
+   "/tsc/cms/life-out-here/outdoor-life/recreation/find-the-best-canopy-tent-for-life-out-here",
+   "/tsc/cms/life-out-here/outdoor-life/recreation/clothing-shoe-gift-ideas",
+   "/tsc/cms/life-out-here/the-coop/chick-care/chickens-molting-what-to-know",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/supplemental-deer-feed-nutritional-guide",
+   "/tsc/cms/life-out-here/outdoor-life/birding/backyard-birding-with-christoper-joe",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-start-your-garden-from-seeds-vs--starter-plants",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/sheds-buying-guide",
+   "/tsc/services/feed-center-GlennHeights-TX-75154-3001",
+   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/How-to-Grow-Arborvitae-Trees",
+   "/tsc/services/propane-refill-Livingston-TN-38570-2223",
+   "/tsc/cms/life-out-here/null",
+   "/tsc/services/garden-center-Franklin-PA-16323-1108",
+   "/tsc/cms/policies-information/customer-solutions/recall-notices",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/how-to-use-a-knife-sharpener",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/6-reasons-why-gun-owners-need-a-gun-safe",
+   "/tsc/services/garden-center-York-SC-29745-1163",
+   "/tsc/services/garden-center-Franklin-TN-37069-2314",
+   "/tsc/services/garden-center-WhiteHouse-TN-37188-2584",
+   "/tsc/services/garden-center-CranberryTownship-PA-16066-1162",
+   "/tsc/cms/life-out-here/outdoor-life/hunting",
+   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/wood-stoves-vs-pellet-stoves",
+   "/tsc/cms/life-out-here/pet/cats/fun-for-cats",
+   "/tsc/services/propane-refill-HeberCity-UT-84032-1936",
+   "/tsc/cms/life-out-here/the-coop/chick-care/do-hens-need-roosters",
+   "/tsc/cms/life-out-here/pet/dogs/dog-ear-infection-prevention",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/ammo-storage-options-and-best-practices",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/automatic-gate-opener-buying-guide",
+   "/tsc/services/garden-center-Calhoun-GA-30701-552",
+   "/tsc/services/feed-center-VeroBeach-FL-32960-2630",
+   "/tsc/services/propane-refill-Negaunee-MI-49866-1412",
+   "/tsc/services/feed-center-Piedmont-MO-63957-2761",
+   "/tsc/cms/pest-control",
+   "/tsc/services/garden-center-Jacksonville-FL-32246-2590",
+   "/tsc/services/garden-center-Fairburn-GA-30213-2627",
+   "/tsc/services/garden-center-Kellogg-ID-83837-2755",
+   "/tsc/services/feed-center-Junction-TX-76849-2898",
+   "/tsc/services/propane-refill-Converse-TX-78109-3181",
+   "/tsc/services/feed-center-Suffolk-VA-23434-1732",
+   "/tsc/services/garden-center-Waterville-ME-04901-1513",
+   "/tsc/services/garden-center",
+   "/tsc/services/garden-center-BadAxe-MI-48413-631",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/whitetail-deer-facts",
+   "/tsc/services/garden-center-Massillon-OH-44646-171",
+   "/tsc/services/propane-refill-ThiefRiverFalls-MN-56701-2217",
+   "/tsc/services/propane-refill-Highland-NY-12528-750",
+   "/tsc/services/propane-refill-Monroe-WA-98272-1959",
+   "/tsc/services/propane-refill-FortWayne-IN-46808-179",
+   "/tsc/services/propane-refill-Simsbury-CT-06070-2603",
+   "/tsc/cms/life-out-here/outdoor-life/birding/what-type-of-birdseed-to-buy",
+   "/tsc/services/garden-center-Saline-MI-48176-531",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/shade-plants-for-chicken-pen",
+   "/tsc/services/garden-center-Jacksonville-NC-28540-1375",
+   "/tsc/services/garden-center-ElPaso-TX-79932-1811",
+   "/tsc/cms/truck-destination",
+   "/tsc/cms/life-out-here/the-barn/livestock/feeding-calves",
+   "/tsc/cms/life-out-here/tool-shop/null",
+   "/tsc/cms/life-out-here/insights-surveys/dog-moms-dads",
+   "/tsc/services/propane-refill-VeroBeach-FL-32960-2630",
+   "/tsc/services/propane-refill-Brunswick-GA-31523-1262",
+   "/tsc/services/garden-center-Pasadena-TX-77503-2570",
+   "/tsc/services/propane-refill-EvansMills-NY-13637-3092",
+   "/tsc/services/propane-refill-Cornelia-GA-30531-1711",
+   "/tsc/services/garden-center-Knoxville-TN-37938-529",
+   "/tsc/services/garden-center-Hudson-NY-12534-755",
+   "/tsc/services/propane-refill-SilverCity-NM-88061-1651",
+   "/tsc/services/propane-refill-Gulfport-MS-39503-1538",
+   "/tsc/services/propane-refill-ThompsonsStation-TN-37179-782",
+   "/content/tsc/en.html",
+   "/tsc/services/propane-refill-Smyrna-TN-37167-495",
+   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/how-to-grow-butterfly-bush.html",
+   "/tsc/cms/life-out-here/pet/cats/how-to-introduce-kitten-to-dogs",
+   "/tsc/cms/petsense-neighbors-club",
+   "/tsc/services/garden-center-Lucas-TX-75002-2661",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-watermelon",
+   "/tsc/services/garden-center-Belchertown-MA-01007-1341",
+   "/tsc/services/feed-center-Arlington-TN-38002-153",
+   "/tsc/services/garden-center-Covington-TN-38019-1620",
+   "/tsc/services/garden-center-MemphisBartlett-TN-38133-3101",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/null",
+   "/tsc/services/garden-center-NewPortRichey-FL-34655-573",
+   "/tsc/services/propane-refill-Leicester-MA-01524-1414",
+   "/tsc/services/propane-refill-Conroe-TX-77385-2294",
+   "/tsc/services/propane-refill-Hazard-KY-41701-1387",
+   "/tsc/services/garden-center-SaintJohn-IN-46373-1105",
+   "/tsc/cms/life-out-here/pet/cats/cat-teeth-care",
+   "/tsc/services/propane-refill-Washington-MI-48095-526",
+   "/tsc/services/propane-refill-Coudersport-PA-16915-2736",
+   "/tsc/services/garden-center-Middletown-NJ-07748-2304",
+   "/tsc/services/propane-refill-MountPleasant-MI-48858-640",
+   "/tsc/cms/life-out-here/outdoor-life/birding",
+   "/tsc/cms/power-of-spring",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-sheet-mulching",
+   "/tsc/services/propane-refill-Blairsville-GA-30512-2513",
+   "/tsc/cms/tractor-supply-weekly-sale-fb",
+   "/tsc/cms/life-out-here/pet/dogs/4-tips-for-training-puppies-to-become-hunting-dogs",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-asparagus",
+   "/tsc/cms/tool-shop",
+   "/tsc/services/garden-center-Clarence-NY-14031-2672",
+   "/tsc/cms/life-out-here/pet/cats/cat-hydration-tips",
+   "/tsc/services/propane-refill-Clarksville-TN-37040-293",
+   "/tsc/cms/life-out-here/the-coop/all-coop/duck-feeding-guide-best-food-for-ducks",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/navigating-riding-lawn-mowers-and-mower-yard-size-ranges",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/build-emergency-roadside-kit",
+   "/tsc/services/garden-center-Conway-SC-29526-213",
+   "/tsc/services/propane-refill-Callahan-FL-32011-2911",
+   "/tsc/services/feed-center-Elgin-TX-78621-2257",
+   "/tsc/cms/life-out-here/pet/pet-all/vaccinating-cats-and-dogs",
+   "/tsc/cms/heating",
+   "/tsc/cms/december-deal-ights",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/10-steps-winterize-vehicle",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/electric-fencing",
+   "/tsc/services/propane-refill-Shelbyville-KY-40065-489",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/old-english-game",
+   "/tsc/cms/life-out-here/garden/growing-guides/indoor-plants/how-to-grow-swiss-cheese-plants",
+   "/tsc/services/propane-refill-Pensacola-FL-32506-2608",
+   "/tsc/services/feed-center-Oroville-CA-95965-734",
+   "/tsc/services/propane-refill-Greenwood-IN-46143-353",
+   "/tsc/services/propane-refill-Adkins-TX-78101-1934",
+   "/tsc/services/feed-center-Sweetwater-TX-79556-151",
+   "/tsc/services/propane-refill-Natchitoches-LA-71457-1366",
+   "/tsc/cms/extreme-heat/_jcr_content/root/container/container_2124475591/image.coreimg.90.600.png/1782913597131/040726-tsc-lp-extremeheat-m-v2.png",
+   "/tsc/cms/cooling",
+   "/tsc/services/propane-refill-Council-Bluffs-IA-51501-327",
+   "/tsc/cms/wi-disclosure",
+   "/tsc/cms/life-out-here/garden/growing-guides/herbs/how-to-grow-cilantro",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/isa-brown-chicken-breed-guide",
+   "/tsc/services/propane-refill-Middletown-DE-19709-1206",
+   "/tsc/cms/life-out-here/the-coop/chick-care/prepare-your-chickens-for-winter.html",
+   "/tsc/services/garden-center-Midland-MI-48642-156",
+   "/tsc/services/propane-refill-FtMyers-FL-33912-2727",
+   "/tsc/services/garden-center-Harrisonburg-VA-22801-2653",
+   "/tsc/services/garden-center-BroadviewHeights-OH-44147-2593",
+   "/tsc/services/propane-refill-Prescott-WI-54021-1246",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/sebright-bantam",
+   "/tsc/cms/life-out-here/pet/dogs/regular-grain-versus-grain-free-dog-food",
+   "/tsc/services/garden-center-Kingman-AZ-86401-1781",
+   "/tsc/cms/life-out-here/pet/pet-all/pet-safe-garden-tips",
+   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/how-to-grow-roses",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-wash-chickens",
+   "/tsc/services/propane-refill-Sheboygan-WI-53081-2248",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/how-to-can-tomatoes",
+   "/tsc/services/propane-refill-Newtown-CT-06470-2212",
+   "/tsc/services/garden-center-Blakely-GA-39823-2995",
+   "/tsc/cms/life-out-here/garden/growing-guides/herbs/how-to-grow-mint",
+   "/tsc/services/propane-refill-SantaFe-NM-87507-1816",
+   "/tsc/services/propane-refill-NEWPORT-TN-37821-1569",
+   "/tsc/services/garden-center-Washington-PA-15301-1150",
+   "/tsc/services/garden-center-Mercersburg-PA-17236-2609",
+   "/tsc/services/propane-refill-Austintown-OH-44515-1715",
+   "/tsc/services/feed-center-Nixon-TX-78140-2887",
+   "/tsc/services/propane-refill-NewRichmond-WI-54017-2662",
+   "/tsc/services/feed-center-Rochester-WA-98579-2705",
+   "/tsc/services/garden-center-Aubrey-TX-76227-2209",
+   "/tsc/services/feed-center-Rosenberg-TX-77471-310",
+   "/tsc/services/garden-center-Castroville-TX-78009-1190",
+   "/tsc/services/propane-refill-GlenRose-TX-76043-2292",
+   "/tsc/services/propane-refill-Malakoff-TX-75148-2757",
+   "/tsc/services/feed-center-DefuniakSprings-FL-32435-1640",
+   "/tsc/services/propane-refill-Chesapeake-VA-23322-1683",
+   "/tsc/services/propane-refill-HornLake-MS-38637-717",
+   "/tsc/services/propane-refill-Dahlonega-GA-30533-2896",
+   "/tsc/services/feed-center-Cheraw-SC-29520-3140",
+   "/tsc/cms/life-out-here/garden-home-land/null",
+   "/tsc/cms/life-out-here/garden/growing-guides/null",
+   "/tsc/services/propane-refill-Geneva-AL-36340-2496",
+   "/tsc/services/garden-center-Athens-GA-30601-3167",
+   "/tsc/services/propane-refill-Americus-GA-31719-1974",
+   "/tsc/services/propane-refill-Thomasville-GA-31757-594",
+   "/tsc/services/propane-refill-Dalton-GA-30720-3064",
+   "/tsc/services/propane-refill-Gonzales-LA-70737-1213",
+   "/tsc/services/propane-refill-WestMonroe-LA-71292-1249",
+   "/tsc/services/propane-refill-LakeCharles-LA-70607-2373",
+   "/tsc/services/propane-refill-LasCruces-NM-88005-1539",
+   "/tsc/services/propane-refill-Bordentown-NJ-08505-2462",
+   "/tsc/services/propane-refill-Wilkesboro-NC-28697-1458",
+   "/tsc/services/propane-refill-WestBranch-MI-48661-646",
+   "/tsc/services/propane-refill-KlamathFalls-OR-97603-3185",
+   "/tsc/services/garden-center-Lillington-NC-27546-2935",
+   "/tsc/services/propane-refill-Patterson-NY-12563-1338",
+   "/tsc/services/feed-center-Weaverville-NC-28787-410",
+   "/tsc/services/garden-center-Sanford-NC-27332-1673",
+   "/tsc/cms/life-out-here/garden-home-land/bees/queen-bee-facts-to-keep-your-hive-healthy",
+   "/tsc/services/propane-refill-Marinette-WI-54143-1136",
+   "/tsc/services/propane-refill-Gibsonia-PA-15044-1316",
+   "/tsc/services/feed-center-LakeCity-FL-32055-2894",
+   "/tsc/services/garden-center-Jacksonville-FL-32221-2646",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/pressure-canning-for-beginners.html",
+   "/tsc/services/propane-refill-Vestal-NY-13850-658",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-fix-a-lawn-mower-5-common-issues-and-fixes",
+   "/tsc/services/feed-center-Rincon-GA-31326-1200",
+   "/tsc/cms/life-out-here/the-barn/horse/best-show-horse-breeds",
+   "/tsc/cms/blue-mountain",
+   "/tsc/services/propane-refill-Jasper-GA-30143-1766",
+   "/tsc/cms/life-out-here/the-barn",
+   "/tsc/cms/life-out-here/garden-home-land/bees",
+   "/tsc/cms/horse-essentials",
+   "/tsc/services/propane-refill-Junction-TX-76849-2898",
+   "/tsc/services/propane-refill-Franklin-TN-37069-2314-Lebanon-OR-97355-3086",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/how-to-adjust-chainsaw-tension",
+   "/tsc/services/garden-center-Hagerstown-MD-21740-629",
+   "/tsc/services/feed-center-Wilmington-NC-28403-3194",
+   "/tsc/cms/essentials",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-teach-your-dog-to-put-toys-away",
+   "/tsc/services/propane-refill-Watertown-SD-57201-324",
+   "/tsc/cms/life-out-here/outdoor-life/birding/birding-tips-spotting-owls-and-attracting-them-to-your-property",
+   "/tsc/services/propane-refill-MyrtleBeach-SC-29588-2560",
+   "/tsc/services/propane-refill-Keyser-WV-26726-699",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/how-to-build-a-fire-pit-ideas-inspiration",
+   "/tsc/cms/life-out-here/garden-home-land/bees/how-to-winterize-your-beehive",
+   "/tsc/services/garden-center-Youngsville-NC-27596-1248",
+   "/tsc/services/propane-refill-Sparta-TN-38583-2654",
+   "/content/storeevents/tsc-demo-days-ride-the-trails-sweepstakes-entry",
+   "/tsc/services/propane-refill-Phoenix-AZ-85041-2901",
+   "/tsc/services/propane-refill-OTTUMWA-IA-52501-134",
+   "/tsc/services/propane-refill-BessemerCity-NC-28016-1804",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/A-buyers-guide-to-picking-the-best-fencing-for-your-home",
+   "/tsc/services/propane-refill-JohnsonCity-TN-37601-520",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/buying-guide--agricultural-vs--lawn-and-garden-sprayers-",
+   "/tsc/cms/life-out-here/the-coop/start-your-flock/penned-vs-free-range-chickens",
+   "/tsc/services/propane-refill-Crestview-FL-32536-1300",
+   "/tsc/services/propane-refill-SAN-BENITO-TX-78586-1121",
+   "/tsc/services/propane-refill-Monroe-NC-28110-417",
+   "/tsc/services/garden-center-Gulfport-MS-39503-1538",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/silkie",
+   "/tsc/services/feed-center-Springtown-TX-76082-2371",
+   "/tsc/services/garden-center-Merced-CA-95341-2600",
+   "/tsc/services/propane-refill-Gloucester-VA-23061-1297",
+   "/tsc/cms/life-out-here/pet/cats/potty-training-kittens",
+   "/tsc/cms/life-out-here/the-barn/horse/tips-for-transporting-horses",
+   "/tsc/cms/producers-pride",
+   "/tsc/cms/policies-information/customer-solutions/cookie-policy",
+   "/tsc/services/garden-center-Conroe-TX-77304-480",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/what-to-store--and-what-not-to-store--in-a-gun-safe",
+   "/tsc/cms/life-out-here/garden/growing-guides/flowers/how-to-grow-zinnias",
+   "/tsc/services/propane-refill-Sylvester-GA-31791-2424",
+   "/tsc/services/garden-center-Clinton-NC-28328-776",
+   "/tsc/services/propane-refill-Madawaska-ME-04756-2158",
+   "/tsc/services/propane-refill-Lexington-SC-29073-2569",
+   "/tsc/services/propane-refill-Cibolo-TX-78108-2231",
+   "/tsc/services/propane-refill-Orange-MA-01364-1895",
+   "/tsc/cms/life-out-here/the-barn/horse/best-work-horses",
+   "/tsc/services/propane-refill-Plaistow-NH-03865-1645",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/your-essential-guide-on-how-to-clean-your-lawn-mower",
+   "/tsc/services/propane-refill-Inwood-WV-25428-2942",
+   "/tsc/services/garden-center-Benton-AR-72019-768",
+   "/tsc/services/propane-refill-SAINT-JOHN-IN-46373-1105",
+   "/tsc/services/propane-refill-Nazareth-PA-18064-1302",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/speckled-sussex-chicken-breed-guide",
+   "/tsc/services/garden-center-Porterville-CA-93257-2185",
+   "/tsc/cms/life-out-here/the-coop/all-coop/poultry-parent-gift-ideas",
+   "/tsc/services/garden-center-Lovington-NM-88260-2992",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/buying-guide--the-work-boots-you-need-for-life-out-here",
+   "/tsc/services/garden-center-SantaFe-TX-77510-2195",
+   "/tsc/services/propane-refill-Alpena-MI-49707-630",
+   "/tsc/services/propane-refill-Surprise-AZ-85388-2479",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-brussels-sprouts",
+   "/tsc/services/propane-refill-Bloomington-IL-61705-102",
+   "/tsc/services/feed-center-Tallahassee-FL-32304-1223",
+   "/tsc/cms/life-out-here/insights-surveys/the-homesteading-report",
+   "/tsc/services/propane-refill-Maryville-TN-37801-388",
+   "/tsc/services/garden-center-LittleRock-AR-72204-1376",
+   "/tsc/services/feed-center-Cloquet-MN-55720-3085",
+   "/tsc/services/propane-refill-Mesquite-NV-89027-2702",
+   "/tsc/services/feed-center-Hendersonville-TN-37075-132",
+   "/tsc/cms/life-out-here/outdoor-life/recreation/beyond-your-backyard--embracing-life-out-here-with-outdoor-recre",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/indoor-improvements-to-get-your-home-spring-ready",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-onions",
+   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/how-to-grow-butterfly-bush",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/ammo%20can",
+   "/tsc/cms/life-out-here/garden/growing-guides/indoor-plants/null",
+   "/tsc/services/propane-refill-CollegeGrove-TN-37046-516",
+   "/tsc/services/garden-center-NorthOlmsted-OH-44070-2565",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/herbs-for-tea",
+   "/tsc/services/feed-center-Brentwood-CA-94513-2145",
+   "/tsc/services/garden-center-Nampa-ID-83651-3172",
+   "/tsc/services/garden-center-Burnet-TX-78611-2929",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/log-splitter-power-types",
+   "/tsc/cms/life-out-here/the-coop/chick-care/organic-poultry-feed-benefits",
+   "/tsc/services/propane-refill-PalmCity-FL-34990-2474",
+   "/tsc/services/propane-refill-Eustis-FL-32726-513",
+   "/tsc/services/propane-refill-Yulee-FL-32097-2421",
+   "/tsc/services/propane-refill-Howell-MI-48843-316",
+   "/tsc/services/propane-refill-Leesburg-VA-20176-433-Stafford-VA-22556-2732",
+   "/tsc/services/propane-refill-Molalla-OR-97038-2383",
+   "/tsc/services/propane-refill-VirginiaBeach-VA-23456-1763",
+   "/tsc/services/garden-center-Buffalo-TX-75831-1870",
+   "/tsc/services/feed-center-LasCruces-NM-88012-3059",
+   "/tsc/cms/life-out-here/pet/pet-all/give-pets-much-needed-seasonal-allergy-relief-with-these-solutio",
+   "/tsc/services/garden-center-Ellsworth-ME-04605-1593",
+   "/tsc/services/propane-refill-Washington-IN-47501-2004",
+   "/tsc/services/feed-center-PrairieGrove-AR-72753-3152",
+   "/tsc/services/propane-refill-Athens-TX-75751-307",
+   "/tsc/services/propane-refill-Kalispell-MT-59901-2760",
+   "/tsc/services/propane-refill-Amarillo-TX-79124-2359",
+   "/tsc/services/propane-refill-Manhattan-KS-66502-1179",
+   "/tsc/services/garden-center-SaintAlbans-VT-05478-1117",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/step-by-step-car-oil-change",
+   "/tsc/cms/neighbors-club.html",
+   "/tsc/services/propane-refill-Livingston-TX-77352-1107",
+   "/tsc/services/propane-refill-Muskogee-OK-74401-790",
+   "/tsc/services/propane-refill-Zephyrhills-FL-33541-545",
+   "/tsc/services/propane-refill-Bedminster-PA-18947-1855",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/new-hampshire-breed-guide",
+   "/tsc/services/propane-refill-Pueblo-CO-81008-2186",
+   "/tsc/cms/life-out-here/the-barn/goats-and-sheep",
+   "/tsc/cms/4h",
+   "/tsc/cms/social-contest-online",
+   "/tsc/services/garden-center-Cartersville-GA-30121-1334",
+   "/tsc/services/garden-center-NewHaven-MI-48048-341",
+   "/tsc/cms/life-out-here/the-coop/coop-tips",
+   "/tsc/services/propane-refill-Ramona-CA-92065-1862",
+   "/tsc/services/propane-refill-Magnolia-TX-77354-1787",
+   "/tsc/services/garden-center-Louisville-KY-40229-627",
+   "/tsc/cms/weekly-ad",
+   "/tsc/services/propane-refill-Seabrook-NH-03874-2641",
+   "/tsc/services/propane-refill-WhitmoreLake-MI-48189-1209",
+   "/tsc/services/propane-refill-Pensacola-FL-32534-1456",
+   "/tsc/services/propane-refill-Covington-TN-38019-1620",
+   "/tsc/services/propane-refill-Roanoke-TX-76262-1529",
+   "/tsc/services/propane-refill-Tallahassee-FL-32304-1223",
+   "/tsc/services/propane-refill-Mebane-NC-27302-2728",
+   "/tsc/services/propane-refill-OldHickory-TN-37138-500",
+   "/tsc/services/propane-refill-NewCumberland-PA-17070-2713",
+   "/tsc/services/propane-refill-Phoenixville-PA-19460-3117",
+   "/tsc/cms/life-out-here/pet/dogs/getting-rid-of-a-dogs-fleas-and-parasites",
+   "/tsc/services/propane-refill-IdahoFalls-ID-83404-3184",
+   "/tsc/services/propane-refill-Christiansburg-VA-24073-475",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-remove-a-lawn-mower-blade",
+   "/tsc/services/propane-refill-Greenwood-SC-29649-471",
+   "/tsc/cms/life-out-here/the-barn/livestock/how-to-choose-the-right-grass-seed-for-your-livestock-pasture",
+   "/tsc/services/propane-refill-Murfreesboro-TN-37130-191",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/rabbit-proof-fencing-garden",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/sapphire-chicken-breed-guide",
+   "/tsc/services/garden-center-Springtown-TX-76082-2371",
+   "/tsc/services/garden-center-Nixa-MO-65714-1413",
+   "/tsc/services/propane-refill-MountSterling-KY-40353-1516",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/assorted-guineas-breed-guide",
+   "/tsc/services/propane-refill-Walton-KY-41094-2675",
+   "/tsc/services/propane-refill-Belgrade-MT-59714-2775",
+   "/tsc/cms/life-out-here/pet/dogs",
+   "/tsc/cms/4health-treats",
+   "/tsc/services/propane-refill-Mooresville-NC-28115-2077",
+   "/tsc/cms/promotion",
+   "/tsc/services/propane-refill-Goodyear-AZ-85338-3160",
+   "/tsc/cms/power-of-fall",
+   "/tsc/services/propane-refill-Trenton-MI-48183-1789",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/jersey-giant-breed-guide",
+   "/tsc/services/garden-center-WhiteBluff-TN-37187-3127",
+   "/tsc/services/propane-refill----",
+   "/tsc/services/feed-center-Newberry-FL-32669-537",
+   "/tsc/services/propane-refill-BEDFORD-VA-24523-547",
+   "/tsc/services/garden-center-Parkersburg-WV-26101-784",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-carrots",
+   "/tsc/services/propane-refill-Jamestown-ND-58401-605",
+   "/tsc/services/garden-center-NorthClarendon-VT-05759-741",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/5-key-considerations-for-choosing-the-right-gun-safe",
+   "/tsc/services/propane-refill-Oakland-MD-21550-1721",
+   "/tsc/cms/life-out-here/tractor-supply-s-christmas-countdown-deals",
+   "/tsc/services/garden-center-Ripon-CA-95366-1303",
+   "/tsc/services/propane-refill-Orem-UT-84058-2955",
+   "/tsc/services/garden-center-Longview-TX-75605-486",
+   "/tsc/services/feed-center-Lancaster-SC-29720-1306",
+   "/tsc/services/garden-center-Tallahassee-FL-32304-1223",
+   "/tsc/cms/jobsmart",
+   "/tsc/cms/deals/black-friday",
+   "/tsc/services/propane-refill-NORTH-WINDHAM-CT-06256-1360",
+   "/tsc/services/propane-refill-Pecos-TX-79772-2309",
+   "/tsc/services/propane-refill-FortMyers-FL-33905-571",
+   "/tsc/cms/equine-livestock-poultry",
+   "/tsc/services/propane-refill-Medina-OH-44256-311",
+   "/tsc/services/garden-center-Crosby-TX-77532-2096",
+   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/how-to-make-your-heating-dollar-go-further-with-wood-pellets",
+   "/tsc/services/garden-center-Awendaw-SC-29429-1564",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-make-raised-garden-beds-from-stock-tanks",
+   "/tsc/services/propane-refill-Johnston-RI-02919-1903",
+   "/tsc/services/propane-refill-Tucson-AZ-85739-1966",
    "/tsc/services/propane-refill-Belen-NM-87002-2453",
-   "/tsc/cms/life-out-here/garden-home-land/gardening/garden-tools-guide"
-  ]
+   "/tsc/services/propane-refill-Adrian-MI-49221-305",
+   "/tsc/services/propane-refill-FuquayVarina-NC-27526-1152",
+   "/tsc/cms/4health-strive",
+   "/tsc/services/propane-refill-Murfreesboro-TN-37129-225",
+   "/tsc/services/feed-center-HollySprings-MS-38635-2634",
+   "/tsc/services/propane-refill-Gainesville-FL-32653-1888",
+   "/tsc/cms/whole-pet-health-grooming-hygiene.html",
+   "/tsc/services/propane-refill-CastleRock-CO-80104-1806",
+   "/tsc/services/propane-refill-Rincon-GA-31326-1200",
+   "/tsc/services/propane-refill-Clemmons-NC-27012-468",
+   "/tsc/services/propane-refill-Waxahachie-TX-75165-409",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/answering-12-faqs-about-ball-mounts-and-hitches",
+   "/tsc/cms/life-out-here/garden/growing-guides/herbs/basil-growing-guide",
+   "/tsc/cms/mothers-day",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/how-to-choose-the-right-lubricant",
+   "/tsc/cms/life-out-here/the-barn/horse/how-to-tack-horse-basics",
+   "/tsc/services/propane-refill-WhiteHouse-TN-37188-2584",
+   "/tsc/services/propane-refill-Crawfordville-FL-32327-2099",
+   "/tsc/services/propane-refill-Louisville-KY-40229-627",
+   "/tsc/cms/life-out-here/outdoor-life/recreation/how-to-find-a-quality-christmas-tree",
+   "/tsc/services/propane-refill-Cypress-TX-77433-2724",
+   "/tsc/services/propane-refill-PineGrove-PA-17963-2150",
+   "/content/knowhow/petcare/pet_care_expert_advice",
+   "/tsc/services/propane-refill-LenoirCity-TN-37771-551",
+   "/tsc/services/feed-center-Mebane-NC-27302-2728",
+   "/tsc/services/garden-center-Nashville-IL-62263-2692",
+   "/tsc/services/propane-refill-Escanaba-MI-49829-1238",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/grill-buying-guide",
+   "/tsc/cms/apparel-gift-decor",
+   "/tsc/cms/life-out-here/insights-surveys/outdoor-happiness-report",
+   "/tsc/services/garden-center-Lagrange-KY-40031-1298",
+   "/tsc/cms/policies-information/vendor-information",
+   "/tsc/services/propane-refill-Suffolk-VA-23435-2660",
+   "/tsc/services/propane-refill-NewCastle-PA-16101-1191",
+   "/tsc/services/garden-center-Erie-PA-16510-2673",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/how-to-grow-peaches",
+   "/tsc/services/propane-refill-STMarys-OH-45885-1546",
+   "/tsc/services/propane-refill-Brentwood-CA-94513-2145",
+   "/tsc/services/propane-refill-WARRENTON-MO-63383-2882",
+   "/tsc/services/propane-refill-Columbia-SC-29209-2329",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/fall-garden-cleanup",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/belgian-bearded-duccle",
+   "/tsc/services/feed-center-Lancaster-CA-93536-2671",
+   "/tsc/services/feed-center-Litchfield-CT-06759-2586",
+   "/tsc/services/garden-center-Goliad-TX-77963-2696",
+   "/tsc/services/propane-refill-PortOrange-FL-32127-3189",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/why-you-should-get-a-fireproof-gun-safe",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/hydraulics-101-for-beginners",
+   "/tsc/services/garden-center-Bowie-TX-76230-1203",
+   "/tsc/cms/life-out-here/the-barn/horse/hernias-in-horses--types--risks-and-when-surgery-is-needed",
+   "/tsc/services/feed-center-Livingston-TX-77352-1107",
+   "/tsc/services/propane-refill-Columbia-TN-38401-294",
+   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/how-to-grow-lilacs",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/anacona-breed-guide",
+   "/tsc/services/garden-center-Alto-TX-75925-2529",
+   "/tsc/cms/life-out-here/the-coop/chick-care/raising-baby-ducks",
+   "/tsc/services/propane-refill-IndianLand-SC-29707-2595",
+   "/tsc/cms/apparel-footwear",
+   "/tsc/services/propane-refill-Creedmoor-NC-27522-2581",
+   "/tsc/services/feed-center-Spring-TX-77389-3112",
+   "/tsc/services/garden-center-Melbourne-FL-32940-2638",
+   "/tsc/services/feed-center-RisingSun-MD-21911-3190",
+   "/tsc/services/propane-refill-Olean-NY-14760-1344",
+   "/tsc/services/AccountDashboardView",
+   "/tsc/services/garden-center-Caldwell-TX-77836-1181",
+   "/tsc/services/propane-refill-CLEVELAND-GA-30528-2068",
+   "/tsc/cms/paws-and-claws",
+   "/tsc/services/propane-refill-Carlisle-PA-17013-264",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/mower-cutting-width-vs--cutting-height--understanding-both-featu",
+   "/tsc/services/propane-refill-Winchester-VA-22603-697",
+   "/tsc/services/propane-refill-Eynon-PA-18403-1837",
+   "/tsc/services/garden-center-Ocala-FL-34475-538",
+   "/tsc/cms/life-out-here/pet/pet-all/pet-anxiety-and-calming-buying-guide",
+   "/tsc/services/garden-center-Mansfield-PA-16933-1378",
+   "/tsc/services/garden-center-Summerdale-AL-36580-1426",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/gun-safe-fire-ratings-explained",
+   "/tsc/services/garden-center-Akron-OH-44310-2658",
+   "/tsc/services/garden-center-Lagrange-GA-30241-590",
+   "/tsc/services/propane-refill-Hanover-PA-17331-577",
+   "/tsc/cms/life-out-here/outdoor-life/birding/blue-jay-facts",
+   "/tsc/services/propane-refill-SaintJohns-FL-32259-2369",
+   "/tsc/cms/life-out-here/pet/cats/everything-needed-to-welcome-home-a-kitten",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/upgrade-your-residential-fencing-with-tractor-supply-s-offerings",
+   "/tsc/services/propane-refill-Abilene-TX-79606-575",
+   "/tsc/services/propane-refill-WestEnd-NC-27376-2960",
+   "/tsc/services/propane-refill-Harleysville-PA-19438-2090",
+   "/tsc/services/propane-refill-Oxford-MI-48371-2173",
+   "/tsc/services/garden-center-Walton-KY-41094-2675",
+   "/tsc/services/propane-refill-Grayson-KY-41143-1519",
+   "/tsc/cms/life-out-here/garden-home-land/fresh-recipes/how-to-store-canned-food",
+   "/tsc/cms/life-out-here/the-barn/pigs/maison-de-mings-adds-a-mini-pig",
+   "/tsc/services/propane-refill-Norwalk-OH-44857-212",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-set-fence-posts-in-concrete-and-gravel",
+   "/tsc/services/propane-refill-Pocatello-ID-83201-2003",
+   "/tsc/services/feed-center-Calhoun-GA-30701-552",
+   "/tsc/services/propane-refill-Sellersburg-IN-47172-1437",
+   "/tsc/services/feed-center-Williston-FL-32696-2597",
+   "/tsc/services/feed-center-Alexandria-LA-71303-1274",
+   "/tsc/services/propane-refill-Poolesville-MD-20837-1798",
+   "/tsc/services/propane-refill-InverGroveHeights-MN-55076-199",
+   "/tsc/services/propane-refill-Clinton-MS-39056-1650",
+   "/tsc/services/propane-refill-Butte-MT-59701-3037",
+   "/tsc/services/propane-refill-Kirksville-MO-63501-364",
+   "/tsc/services/feed-center-VanBurenTownship-MI-48111-2963",
+   "/tsc/services/propane-refill-Ionia-MI-48846-207",
+   "/tsc/services/propane-refill-IronRiver-MI-49935-2759",
+   "/tsc/services/garden-center-Grants-NM-87020-2700",
+   "/tsc/services/propane-refill-Asheville-NC-28806-757",
+   "/tsc/services/propane-refill-Sidney-OH-45365-1612",
+   "/tsc/services/propane-refill-WestHaven-UT-84401-1951",
+   "/tsc/services/garden-center-Clarion-PA-16214-785",
+   "/tsc/services/propane-refill-Mercersburg-PA-17236-2609",
+   "/tsc/services/propane-refill-Somerset-PA-15501-693",
+   "/tsc/services/propane-refill-KingWilliam-VA-23086-2404",
+   "/tsc/services/feed-center-NewRichmond-WI-54017-2662",
+   "/tsc/services/feed-center-Crosby-TX-77532-2725",
+   "/tsc/services/feed-center-Temple-TX-76501-2884",
+   "/tsc/services/propane-refill-Alpine-TX-79830-2434",
+   "/tsc/services/garden-center-Graham-TX-76450-603",
+   "/tsc/services/propane-refill-Alvin-TX-77511-446",
+   "/tsc/services/propane-refill-Paris-TX-75462-286",
+   "/tsc/services/feed-center-LeesSummit-MO-64081-794",
+   "/tsc/services/feed-center-Walterboro-SC-29488-1628",
+   "/tsc/services/propane-refill-RioGrande-NJ-08242-2281",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/best-houseplants",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/which-riding-lawn-mower-is-right-for-your-terrain-type-",
+   "/tsc/services/garden-center-Springdale-AR-72764-1217",
+   "/tsc/services/propane-refill-NewSmyrnaBeach-FL-32168-2473",
+   "/tsc/services/propane-refill-Sunbury-OH-43074-2402",
+   "/tsc/services/feed-center-Chesapeake-VA-23322-1683",
+   "/tsc/cms/life-out-here/garden/fall-planting-guide",
+   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/How-to-Grow-Crape-Myrtle-Trees",
+   "/tsc/services/propane-refill-NewBoston-TX-75570-1510",
+   "/tsc/services/propane-refill-Opelika-AL-36801-1483",
+   "/tsc/services/propane-refill-PlantCity-FL-33563-515",
+   "/tsc/services/propane-refill-Middletown-NJ-07748-2304",
+   "/tsc/services/propane-refill-Holdrege-NE-68949-2860",
+   "/tsc/services/feed-center-Mobile-AL-36608-2255",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/compost-101-how-to-get-started",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-brush-your-dogs-teeth",
+   "/tsc/cms/life-out-here/garden/growing-guides/herbs/how-to-grow-parsley",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/marans-breed-guide",
+   "/tsc/services/garden-center-Andrews-TX-79714-1918",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/expert-tips-for-applying-grass-seed-in-the-spring",
+   "/tsc/services/propane-refill-Madison-GA-30650-1264",
+   "/tsc/services/propane-refill-Creston-IA-50801-2132",
+   "/tsc/services/propane-refill-Johnstown-PA-15904-732",
+   "/tsc/services/feed-center-Hanford-CA-93230-1882",
+   "/tsc/services/propane-refill-Roseburg-OR-97470-3191",
+   "/tsc/services/propane-refill-Fredericksburg-VA-22407-695",
+   "/tsc/cms/tailgating",
+   "/tsc/services/propane-refill-Louisa-VA-23093-1980",
+   "/tsc/services/propane-refill-Boyertown-PA-19512-1893",
+   "/tsc/services/garden-center-NewBern-NC-28562-1636",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/blue-plymouth-tint-breed-guide",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/methods-and-solutions-for-drought-resistant-landscaping-",
+   "/tsc/cms/life-out-here/the-coop/chick-care/6-tips-to-help-chickens-beat-the-summer-heat",
+   "/tsc/cms/life-out-here/the-barn/livestock/how-to-choose-the-best-breed-of-cattle",
+   "/tsc/cms/clearance",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/easter-egger",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/5-gun-safe-features-to-consider-for-your-firearm-collection",
+   "/tsc/services/propane-refill-Alamogordo-NM-88310-1518",
+   "/tsc/cms/life-out-here/garden/growing-guides/herbs/how-to-grow-thyme",
+   "/tsc/cms/life-out-here/garden/growing-guides/fruits/null",
+   "/tsc/services/propane-refill-Woodsfield-OH-43793-2497",
+   "/tsc/services/propane-refill-Columbus-OH-43228-435",
+   "/tsc/services/propane-refill-Scottsboro-AL-35768-1523",
+   "/tsc/services/propane-refill-LasVegas-NV-89131-2471",
+   "/tsc/services/garden-center-EllwoodCity-PA-16117-2926",
+   "/tsc/services/garden-center-VeroBeach-FL-32960-2630",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-water-your-lawn-effectively",
+   "/tsc/services/garden-center-Carmi-IL-62821-2625",
+   "/tsc/services/propane-refill-Boonville-IN-47601-313",
+   "/tsc/services/feed-center-Sparta-TN-38583-2654",
+   "/tsc/services/propane-refill-Creswell-OR-97426-2277",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/living-traditions-homestead",
+   "/tsc/cms/poultry-feed-finder-quiz",
+   "/tsc/services/garden-center-Crockett-TX-75835-1106",
+   "/tsc/cms/policies-information/about-tsc/applicant-data-privacy-policy",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-plant-a-tree-or-shrub",
+   "/tsc/services/propane-refill-LakeJackson-TX-77566-465",
+   "/tsc/services/propane-refill-Beckley-WV-25801-170",
+   "/tsc/services/propane-refill-Frederick-MD-21701-1466",
+   "/tsc/services/feed-center-Dallas-GA-30157-1113",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/abrasive-blasting",
+   "/tsc/services/propane-refill-Statesville-NC-28625-386",
+   "/tsc/services/garden-center-Gardendale-AL-35071-1987",
+   "/tsc/cms/life-out-here/garden/growing-guides/indoor-plants/how-to-grow-begonia",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/How-to-Choose-the-Right-Air-Compressor",
+   "/tsc/services/propane-refill-MAGNOLIA-TX-77354-1787",
+   "/tsc/services/propane-refill-Richlands-NC-28574-2558",
+   "/content/knowhow/heating/heating-advice-landing-page-2012",
+   "/tsc/services/propane-refill-CapeCoral-FL-33991-2535",
+   "/tsc/cms/life-out-here/pet/dogs/how-often-should-you-wash-your-dog",
+   "/tsc/services/propane-refill-Knox-IN-46534-2086",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/best-soil-for-garden",
+   "/tsc/services/feed-center-SulphurSprings-TX-75482-383",
+   "/tsc/cms/life-out-here/the-barn/horse/borna-disease-in-horses--what-owners-need-to-know-about-this-fat",
+   "/tsc/cms/neighbors-club-how-it-works",
+   "/tsc/services/garden-center-Mcdonough-GA-30252-1581",
+   "/tsc/services/propane-refill-Jamul-CA-91935-2441",
+   "/tsc/services/propane-refill-Greenville-PA-16125-1270",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/how-to-replace-a-sump-pump-float-switch",
+   "/tsc/services/propane-refill-Laurinburg-NC-28352-1576",
+   "/tsc/services/propane-refill-Edgewater-MD-21037-2982",
+   "/tsc/services/garden-center-Naples-FL-34120-2776",
+   "/tsc/services/garden-center-Bremen-GA-30110-2592",
+   "/tsc/services/propane-refill-Portage-IN-46368-2626",
+   "/tsc/services/propane-refill-LINCOLN-NE-68504-332",
+   "/tsc/services/propane-refill-BatonRouge-LA-70818-2688",
+   "/tsc/services/garden-center-Columbus-TX-78934-1503",
+   "/tsc/services/garden-center-Cadillac-MI-49601-632",
+   "/tsc/services/propane-refill-Evans-GA-30809-3169",
+   "/tsc/cms/life-out-here/the-barn/livestock/how-to-calculate-cattle-weight",
+   "/tsc/services/propane-refill-Splendora-TX-77372-3002",
+   "/tsc/services/feed-center-Shelbyville-KY-40065-489",
+   "/tsc/services/garden-center-Enterprise-AL-36330-1644",
+   "/tsc/services/propane-refill-Erie-PA-16509-554",
+   "/tsc/services/propane-refill-Tifton-GA-31794-1234",
+   "/tsc/cms/life-out-here/garden-home-land/bees/how-to-harvest-honey",
+   "/tsc/services/propane-refill-WhitePlains-MD-20695-777",
+   "/tsc/services/garden-center-Phoenix-AZ-85041-2901",
+   "/tsc/services/propane-refill-Beavercreek-OH-45434-492",
+   "/tsc/services/propane-refill-La-Porte-IN-46350-621",
+   "/tsc/services/propane-refill-Lillington-NC-27546-2935",
+   "/tsc/services/propane-refill-YuccaValley-CA-92284-1768",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/polish-chicken",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-kale",
+   "/tsc/cms/life-out-here/pet/dogs/how-to-buy-durable-dog-toys-for-aggressive-chewers",
+   "/tsc/services/feed-center-Evart-MI-49631-3149",
+   "/tsc/services/propane-refill-WHITE-HOUSE-TN-37188-2584",
+   "/tsc/services/feed-center-Houma-LA-70363-3074",
+   "/tsc/services/propane-refill-Danville-KY-40422-536",
+   "/tsc/services/propane-refill-DeerPark-WA-99006-2629",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/backyard-chickens-and-gardening",
+   "/tsc/services/feed-center-Crosby-TX-77532-2096",
+   "/tsc/services/propane-refill-Palatka-FL-32177-541",
+   "/tsc/services/garden-center-Newton-NC-28658-458",
+   "/tsc/services/garden-center-Natchitoches-LA-71457-1366",
+   "/tsc/services/garden-center-Madison-IN-47250-622",
+   "/tsc/services/garden-center-Clarksburg-WV-26301-579",
+   "/tsc/services/propane-refill-Geneseo-NY-14454-655",
+   "/tsc/services/propane-refill-Burnet-TX-78611-2929",
+   "/tsc/services/garden-center-Franklin-NC-28734-1398",
+   "/tsc/services/propane-refill-Cuero-TX-77954-1509",
+   "/tsc/services/propane-refill-Harrisonburg-VA-22801-2653",
+   "/tsc/cms/grilling",
+   "/tsc/services/garden-center-Stephenville-TX-76401-2624",
+   "/tsc/services/propane-refill-Pataskala-OH-43062-2616",
+   "/tsc/services/feed-center-Bridgton-ME-04009-2904",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/rainbow-breed-guide-",
+   "/tsc/services/propane-refill-Hernando-MS-38632-3200",
+   "/tsc/services/garden-center-OliveBranch-MS-38654-2690",
+   "/tsc/services/propane-refill-Kissimmee-FL-34758-3038",
+   "/tsc/services/propane-refill-Bacliff-TX-77518-2490",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/deer-feeding-buying-guide",
+   "/tsc/cms/life-out-here/the-barn/livestock/choosing-calving-season",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/14-common-riding-lawn-mower-questions-",
+   "/tsc/cms/life-out-here/garden",
+   "/tsc/services/propane-refill-Gallatin-TN-37066-438",
+   "/tsc/services/garden-center-Russellville-AR-72802-596",
+   "/tsc/services/propane-refill-StateCollege-PA-16801-708",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/spring-cleanup-projects-to-complete-with-the-help-of-tractor-sup",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-add-humidity-houseplants",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/greenhouse-planning-guide",
+   "/tsc/services/propane-refill-Taylor-TX-76574-760",
+   "/tsc/services/propane-refill-McDonough-GA-30252-1581",
+   "/tsc/services/feed-center-Jacksonville-NC-28540-1375",
+   "/tsc/cms/life-out-here/outdoor-life/recreation/grilling-accessories",
+   "/tsc/services/propane-refill-Rosedale-MD-21237-2502",
+   "/tsc/services/propane-refill-Nixa-MO-65714-1413",
+   "/tsc/cms/life-out-here/outdoor-life/fishing/how-to-store-fishing-gear",
+   "/tsc/services/garden-center-Hartsville-SC-29550-2722",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/generator-faq",
+   "/tsc/services/propane-refill-Bristol-TN-37620-3180",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/how-to-organically-kill-weeds-in-your-lawn",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/starting-seedlings",
+   "/tsc/services/propane-refill-Deland-FL-32724-549",
+   "/tsc/services/garden-center-Waller-TX-77484-2000",
+   "/tsc/services/garden-center-Dawsonville-GA-30534-195",
+   "/tsc/cms/life-out-here/pet/pet-all/senior-pet-101",
+   "/tsc/services/propane-refill-Arlington-TN-38002-153",
+   "/tsc/services/propane-refill-Visalia-CA-93291-2719",
+   "/tsc/services/propane-refill-PellCity-AL-35128-2170",
+   "/tsc/services/propane-refill-Beeville-TX-78102-473",
+   "/tsc/services/propane-refill-Goldsboro-NC-27530-481",
+   "/tsc/services/propane-refill-Elkton-MD-21921-723",
+   "/tsc/services/garden-center-MountPleasant-TX-75455-443",
+   "/tsc/services/propane-refill-Waterloo-IA-50701-146",
+   "/tsc/services/propane-refill-Waynesboro-MS-39367-2539",
+   "/tsc/services/propane-refill-Albuquerque-NM-87114-2326",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/turkens-breed-guide",
+   "/tsc/services/propane-refill-Winnsboro-TX-75494-2178",
+   "/tsc/services/feed-center-Franklin-TN-37069-2314",
+   "/tsc/services/garden-center-Lafayette-IN-47905-121",
+   "/tsc/services/garden-center-Murfreesboro-TN-37129-225",
+   "/tsc/services/feed-center-Rockmart-GA-30153-2888",
+   "/tsc/cms/life-out-here/pet/dogs/dog-tail-language",
+   "/tsc/services/propane-refill-Lincoln-NE-68526-766",
+   "/tsc/services/feed-center-Athol-ID-83801-2756",
+   "/tsc/services/propane-refill-Muncy-PA-17756-589",
+   "/tsc/cms/offers",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/agricultural-drought-preparedness--conserving-water-on-your-farm",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/tips-for-growing-a-successful-vegetable-garden",
+   "/tsc/services/propane-refill-Memphis(bartlett)-TN-38133-3101",
+   "/tsc/services/propane-refill-Katy-TX-77494-756",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-a-chicken-lays-eggs",
+   "/tsc/services/propane-refill-Spencer-WV-25276-1617",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/phoenix-chicken",
+   "/tsc/services/garden-center-Liberty-TX-77575-462",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/fermenting-at-home-tips-from-an-expert",
+   "/tsc/services/propane-refill-BattleGround-WA-98604-3014",
+   "/tsc/services/propane-refill-Yorktown-VA-23692-2377",
+   "/tsc/cms/breed-directory-b",
+   "/tsc/cms/life-out-here/garden/growing-guides/indoor-plants/how-to-grow-palms",
+   "/tsc/services/propane-refill-Morristown-TN-37814-360",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/wyandotte-chicken-breed-guide",
+   "/tsc/services/propane-refill-Roseau-MN-56751-2437",
+   "/tsc/services/propane-refill-Plainwell-MI-49080-349",
+   "/tsc/services/propane-refill-Newport-PA-17074-1939",
+   "/tsc/services/garden-center-Spindale-NC-28160-727",
+   "/tsc/services/propane-refill-Troutman-NC-28166-2799",
+   "/tsc/services/propane-refill-Jennings-LA-70546-2297",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips/tool-last-minute-gifts",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/cleaning-oil-stains-off-concrete",
+   "/tsc/services/feed-center-Denton-NC-27239-2718",
+   "/tsc/services/garden-center-RockHill-SC-29730-470",
+   "/tsc/services/garden-center-DrippingSprings-TX-78620-735",
+   "/tsc/cms/life-out-here/outdoor-life/recreation/mini-bike-buyers-guide",
+   "/tsc/cms/life-out-here/the-coop/chick-care/how-to-introduce-new-chickens.html",
+   "/tsc/services/propane-refill-Williamsburg-KY-40769-1561",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/gun-safe-lock-types-which-should-you-invest-in",
+   "/tsc/services/garden-center-Salmon-ID-83467-2765",
+   "/tsc/services/propane-refill-NEW-HUDSON-MI-48165-1500",
+   "/tsc/services/propane-refill-Smithville-TN-37166-1492",
+   "/tsc/services/propane-refill-Shelbyville-TN-37160-706",
+   "/tsc/services/garden-center-Brownwood-TX-76801-357",
+   "/tsc/services/feed-center-Hammond-LA-70401-1351",
+   "/tsc/services/garden-center-Navarre-FL-32566-2655",
+   "/tsc/cms/smart-supply",
+   "/tsc/services/garden-center-Cincinnati-OH-45248-2640",
+   "/tsc/services/propane-refill-NorthConway-NH-03860-2678",
+   "/tsc/services/propane-refill-Athens-GA-30605-1361",
+   "/tsc/services/propane-refill-FountainHills-AZ-85268-1954",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/truck-tool-boxes--a-complete-buying-guide",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/groundcovers-for-tough-spots",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/salmon-faverolle",
+   "/tsc/services/feed-center-Lakeland-FL-33813-3187",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/lawn-mower-engine-maintenance-calendar",
+   "/tsc/services/garden-center-Opelika-AL-36801-1483",
+   "/tsc/cms/dad-squad",
+   "/tsc/cms/animal-health",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/springtime-at-our-garden-center--what-to-expect",
+   "/tsc/cms/life-out-here/tool-shop/the-garage/4-key-features-to-look-for-in-a-truck-tool-box",
+   "/tsc/services/feed-center-Aiken-SC-29801-3040",
+   "/tsc/services/propane-refill-Blanco-TX-78606-2322",
+   "/tsc/services/propane-refill-Savannah-GA-31419-2545",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/composting-at-home",
+   "/tsc/services/propane-refill-Leitchfield-KY-42754-593",
+   "/tsc/services/propane-refill-BoilingSprings-SC-29316-2516",
+   "/tsc/services/propane-refill-Bremen-GA-30110-2592",
+   "/tsc/services/propane-refill-Tyler-TX-75707-1861",
+   "/tsc/services/propane-refill-Angola-IN-46703-522",
+   "/tsc/services/propane-refill-Lavalette-WV-25535-1542",
+   "/tsc/services/propane-refill-Anderson-SC-29624-2613",
+   "/tsc/services/propane-refill-Carrollton-KY-41008-2312",
+   "/tsc/services/propane-refill-Anniston-AL-36206-1176",
+   "/tsc/services/garden-center-Springville-NY-14141-152",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/chop-and-drop-mulching",
+   "/tsc/services/propane-refill-Buna-TX-77612-1952",
+   "/tsc/services/propane-refill-York-SC-29745-1163",
+   "/tsc/services/propane-refill-Yuma-AZ-85364-1904",
+   "/tsc/cms/redstone",
+   "/tsc/services/garden-center-Rosenberg-TX-77471-310",
+   "/tsc/services/garden-center-Hattiesburg-MS-39402-2895",
+   "/tsc/cms/life-out-here/garden/growing-guides/herbs/how-to-grow-rosemary",
+   "/tsc/services/propane-refill-Lafayette-CO-80026-2105",
+   "/tsc/services/garden-center-Indianapolis-IN-46239-119",
+   "/tsc/services/propane-refill-Brandenburg-KY-40108-3228",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/california-grey-breed-guide-",
+   "/tsc/services/propane-refill-StaffordSprings-CT-06076-2419",
+   "/tsc/services/feed-center-Ocala-FL-34473-569",
+   "/tsc/services/garden-center-WestMonroe-LA-71292-1249",
+   "/tsc/services/garden-center-Channahon-IL-60410-2750",
+   "/tsc/services/propane-refill-COLLEGE-STATION-TX-77840-393",
+   "/tsc/services/propane-refill-LakePlacid-FL-33852-2518",
+   "/tsc/services/propane-refill-Salem-VA-24153-2433",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/build-your-own-rain-barrel",
+   "/tsc/services/propane-refill-Claremore-OK-74019-2425",
+   "/tsc/services/garden-center-Monee-IL-60449-2947",
+   "/tsc/cms/life-out-here/tool-shop/stock-your-shop/gun-safe-capacity-vs--gun-safe-compatibility",
+   "/tsc/services/propane-refill-Newark-OH-43055-290",
+   "/tsc/services/propane-refill-Kingwood-WV-26537-206",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/vegetable-garden-ideas",
+   "/tsc/services/garden-center-Richlands-NC-28574-2558",
+   "/tsc/cms/life-out-here/the-coop/start-your-flock/chicken-pecking-order-101",
+   "/tsc/services/feed-center-Clemmons-NC-27012-468",
+   "/tsc/cms/life-out-here/tool-shop/tool-tips",
+   "/tsc/services/propane-refill-Huntsville-AL-35810-773",
+   "/tsc/services/propane-refill-Lafayette-LA-70506-3113",
+   "/tsc/services/garden-center-Maricopa-AZ-85138-2709",
+   "/tsc/services/propane-refill-Placerville-CA-95667-1642",
+   "/tsc/services/propane-refill-LakeWorth-TX-76135-461",
+   "/tsc/services/garden-center-Newnan-GA-30263-3077",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/golden-comet",
+   "/tsc/services/garden-center-Tuscaloosa-AL-35405-1665",
+   "/tsc/services/propane-refill-Flushing-MI-48433-1814",
+   "/tsc/services/feed-center-Rangely-CO-81648-2925",
+   "/tsc/services/propane-refill-MILLBROOK-AL-36054-1319",
+   "/tsc/services/propane-refill-Waterville-ME-04901-1513",
+   "/tsc/services/propane-refill-DrippingSprings-TX-78620-735",
+   "/tsc/services/propane-refill-Enfield-CT-06082-718",
+   "/tsc/services/propane-refill-Hendersonville-TN-37075-132",
+   "/tsc/services/propane-refill-Paintsville-KY-41240-1301",
+   "/content/home/tsccard",
+   "/tsc/services/propane-refill-MEMPHIS-(BARTLETT)-TN-38133-3101",
+   "/tsc/services/propane-refill-Rochester-NH-03867-1638",
+   "/tsc/services/garden-center-Fresno-CA-93727-2782",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/cold-season-crops-for-poultry",
+   "/tsc/services/garden-center-Valdosta-GA-31601-124",
+   "/tsc/services/garden-center-Plattsburgh-NY-12901-193",
+   "/tsc/cms/life-out-here/garden-home-land/garden-all/building-a-hurricane-emergency-kit",
+   "/tsc/services/garden-center-Midland-GA-31820-1359",
+   "/tsc/cms/life-out-here/the-barn/animal-medication-for-goats/goat-health-conditions-and-caseous-lymphadenitis",
+   "/tsc/services/garden-center-Ionia-MI-48846-207",
+   "/tsc/services/propane-refill-MountPleasant-TX-75455-443",
+   "/tsc/services/garden-center-Cullman-AL-35055-434",
+   "/tsc/cms/cookies",
+   "/tsc/services/garden-center-Opelousas-LA-70570-1421",
+   "/tsc/cms/life-out-here/the-coop/coop-tips/do-chickens-need-toys",
+   "/tsc/services/propane-refill-Lawrenceburg-IN-47025-2119",
+   "/tsc/services/propane-refill-Jacksonville-FL-32221-2646",
+   "//tsc//services/propane-refill-Columbus-NC-28722-2279",
+   "/tsc/cms/life-out-here/the-barn/livestock/mineral-intake-cattle-why-important",
+   "/tsc/cms/life-out-here/outdoor-life/hunting/getting-ready-for-duck-hunting-with-your-dog",
+   "/tsc/services/propane-refill-Nicholasville-KY-40356-403",
+   "/tsc/services/propane-refill-Shelby-NC-28152-439",
+   "/tsc/services/propane-refill-Douglas-AZ-85607-1871",
+   "/tsc/services/propane-refill-Moody-AL-35004-1271",
+   "/tsc/services/propane-refill-Batesville-AR-72501-767",
+   "/tsc/services/propane-refill-Bozrah-CT-06334-3019",
+   "/tsc/services/feed-center-Sanger-CA-93657-3174",
+   "/tsc/services/feed-center-Madison-GA-30650-1264",
+   "/tsc/services/feed-center-Fresno-CA-93727-2782",
+   "/tsc/services/feed-center-Chatsworth-GA-30705-1158",
+   "/tsc/services/propane-refill-ColumbiaCity-IN-46725-616",
+   "/tsc/services/feed-center-Hawthorne-FL-32640-2632",
+   "/tsc/services/garden-center-Slidell-LA-70460-2332",
+   "/tsc/services/propane-refill-Eunice-LA-70535-1926",
+   "/tsc/services/propane-refill-Rumford-ME-04276-1718",
+   "/tsc/services/propane-refill-Lutz-FL-33548-2427",
+   "/tsc/services/propane-refill-Melbourne-FL-32940-2638",
+   "/tsc/services/feed-center-Carencro-LA-70520-2886",
+   "/tsc/services/feed-center-Mantua-NJ-08051-2967",
+   "/tsc/services/propane-refill-Ashland-OH-44805-126",
+   "/tsc/services/propane-refill-Troy-OH-45373-350",
+   "/tsc/services/feed-center-Amelia-OH-45102-2990",
+   "/tsc/services/feed-center-Cincinnati-OH-45248-2640",
+   "/tsc/services/propane-refill-Aberdeen-WA-98520-2074",
+   "/tsc/services/garden-center-WestUnion-SC-29696-3102",
+   "/tsc/services/propane-refill-RockyMount-VA-24151-1532",
+   "/tsc/services/propane-refill-Ballinger-TX-76821-1423",
+   "/tsc/services/propane-refill-Brenham-TX-77833-404",
+   "/tsc/services/garden-center-Gainesville-TX-76240-413",
+   "/tsc/services/garden-center-Mathis-TX-78368-3039",
+   "/tsc/services/propane-refill-Trinity-TX-75862-2464",
+   "/tsc/services/propane-refill-Calhoun-GA-30701-552",
+   "/tsc/services/propane-refill-Edinburg-TX-78542-1331",
+   "/tsc/services/feed-center-Palatka-FL-32177-541",
+   "/tsc/cms/life-out-here/pet/cats/wet-cat-food-vs-dry-cat-food",
+   "/tsc/services/feed-center-Harrisonburg-VA-22801-2653",
+   "/tsc/cms/life-out-here/insights-surveys/winter-hvac-guide",
+   "/tsc/cms/life-out-here/insights-surveys/puppy-perspectives",
+   "/tsc/services/garden-center-Paris-TN-38242-173",
+   "/tsc/cms/life-out-here/garden/growing-guides/shrubs/how-to-grow-hydrangeas",
+   "/tsc/services/propane-refill-Greensboro-NC-27406-2120",
+   "/tsc/cms/life-out-here/garden-home-land/lawn/electric-vs-gas-lawn-mowers-the-key-differences",
+   "/tsc/services/garden-center-Canton-GA-30115-1567",
+   "/tsc/services/propane-refill-LeesSummit-MO-64081-794",
+   "/tsc/cms/life-out-here/the-barn/horse/understanding-lyme-disease-in-horses",
+   "/tsc/services/garden-center-Delano-CA-93215-2685",
+   "/tsc/services/propane-refill-Quinton-VA-23141-2426",
+   "/tsc/services/garden-center-Mobile-AL-36608-2255",
+   "/tsc/cms/life-out-here/the-coop/chick-care/new-chicks-buyer-s-guide",
+   "/tsc/services/propane-refill-Hanford-CA-93230-1882",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/fencing-101--your-guide-to-farm-and-home-fencing.html",
+   "/tsc/services/feed-center-WestMelbourne-FL-32904-562",
+   "/tsc/services/propane-refill-CasaGrande-AZ-85122-2013",
+   "/tsc/cms/life-out-here/pet/cats/plants-safe-for-cats",
+   "/tsc/services/garden-center-Buna-TX-77612-1952",
+   "/tsc/services/garden-center-Farmington-AR-72730-371",
+   "/tsc/services/feed-center-SanBenito-TX-78586-1121",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/appenzeller",
+   "/tsc/cms/life-out-here/the-barn/horse/strangles-in-horses--your-guide-to-this-highly-infectious-bacter",
+   "/tsc/services/garden-center-Temple-TX-76502-279",
+   "/tsc/cms/life-out-here/garden/growing-guides/vegetables/how-to-grow-romaine-lettuce",
+   "/tsc/cms/life-out-here/pet/cats/why-do-cats-sleep-so-much",
+   "/tsc/services/garden-center-CoalTownship-PA-17866-2583",
+   "/tsc/cms/chickdays-contact-form",
+   "/tsc/cms/credit-card",
+   "/tsc/services/propane-refill-KNOXVILLE-TN-37938-529",
+   "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-build-a-welded-wire-fence",
+   "/tsc/services/garden-center-Alpena-MI-49707-630",
+   "/tsc/cms/life-out-here/the-coop/chick-care/raising-ducks-for-eggs",
+   "/tsc/services/feed-center-OdenvilleSpringville-AL-35146-3087",
+   "/tsc/services/propane-refill-Rockwood-TN-37854-1514",
+   "/tsc/services/garden-center-Weaverville-NC-28787-410",
+   "/tsc/cms/life-out-here/pet/dogs/how-much-sleep-do-dogs-need.html",
+   "/tsc/cms/holiday-savings",
+   "/tsc/services/propane-refill-Morganfield-KY-42437-2197",
+   "/tsc/cms/life-out-here/pet/cats/kitten-guide-caring-for-new-kitten",
+   "/tsc/services/propane-refill-GLEN-BURNIE-MD-21061-1839",
+   "/tsc/services/propane-refill-Cleveland-TN-37312-368",
+   "/tsc/services/propane-refill-JeffersonCity-MO-65109-1336",
+   "/tsc/cms/life-out-here/the-coop/poultry-breeds/yokohama",
+   "/tsc/services/garden-center-Dundee-MI-48131-737",
+   "/tsc/services/feed-center-Byron-GA-31008-787",
+   "/tsc/services/propane-refill-Ronks-PA-17572-178",
+   "/tsc/cms/life-out-here/the-barn/livestock/best-cattle-breeds",
+   "/tsc/cms/life-out-here/garden-home-land/heating-and-cooling/home-preparedness-for-extreme-heat",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-clean-garden-tools",
+   "/tsc/services/garden-center-Lima-OH-45804-123",
+   "/tsc/services/propane-refill-Scranton-PA-18504-1902",
+   "/tsc/cms/life-out-here/the-barn/livestock/null",
+   "/tsc/services/propane-refill-Westminster-MD-21157-282",
+   "/tsc/cms/life-out-here/garden-home-land/gardening/how-to-grow-plants-the-ultimate-guide-to-growing"
+  ],
+  "start": "2026-11-02T21:00:01.171Z",
+  "end": "2026-12-02T20:00:17.404Z",
+  "views": 2734510,
+  "bundles": 27346,
+  "weeks": 5,
+  "fullWeeks": 4,
+  "note": "Sampled page views, bots and prerenders excluded (personal AI agents count only where a rule asks for them). `weeks[]` are 7-day windows from `start`; the last one is partial when `weeks > fullWeeks`. `growth` is the last full week over the first, null without two full weeks of 10+ bundles each. `today.vsAll` compares a rule with all views (1 = the same; `didNothing` below 1 is better). `standsOut` marks a small rule (under 5% of views) that is clearly more engaged or growing 2x or more: call it out by name. `today.supportRate` is the rule's secondary action (`support`) on the homepage. `secondOrder` (with --site) is site-wide: `first[]` = pages people open right after the homepage (share of those arrivals), each with `next[]` = what they click on there; `assists.pages[]` = pages viewed right before the conversion, `lift` against the site rate. Rules with `modelled: true` depend on on-device memory, which Optel cannot see: they are estimated at steady state from what views do today. Rules with `firstVisitAssumed: true` ask for a first visit, which Optel cannot see either: every view counts as one, so their share is an upper bound. `topClicks[].link: false` is a click that opened something on the page (menu, search, carousel) rather than a link: its `click` is the element selector."
  },
  "columns": [
   {
@@ -484,52 +1604,52 @@
     {
      "id": "e:internal",
      "label": "Internal navigation",
-     "views": 1058200
+     "views": 1184410
     },
     {
      "id": "e:direct",
      "label": "Direct",
-     "views": 596400
+     "views": 610800
     },
     {
      "id": "e:paid",
      "label": "Paid",
-     "views": 386300
+     "views": 442600
     },
     {
      "id": "e:search",
      "label": "Search",
-     "views": 273900
-    },
-    {
-     "id": "e:owned",
-     "label": "Email & owned campaigns",
-     "views": 57200
+     "views": 330000
     },
     {
      "id": "e:email",
      "label": "From an email client",
-     "views": 47900
+     "views": 84000
     },
     {
-     "id": "e:weather",
-     "label": "From a weather site",
-     "views": 11400
+     "id": "e:owned",
+     "label": "Email & owned campaigns",
+     "views": 52300
     },
     {
      "id": "e:referral",
      "label": "Other referrers",
-     "views": 9800
+     "views": 13800
     },
     {
-     "id": "e:social",
-     "label": "Social",
-     "views": 3900
+     "id": "e:weather",
+     "label": "From a weather site",
+     "views": 10400
     },
     {
      "id": "e:ai",
      "label": "AI assistants",
-     "views": 2100
+     "views": 3300
+    },
+    {
+     "id": "e:social",
+     "label": "Social",
+     "views": 2800
     },
     {
      "id": "e:agent",
@@ -544,12 +1664,12 @@
     {
      "id": "d:desktop",
      "label": "Desktop",
-     "views": 1015800
+     "views": 1035110
     },
     {
      "id": "d:mobile",
      "label": "Mobile",
-     "views": 1431400
+     "views": 1699400
     }
    ]
   },
@@ -561,70 +1681,98 @@
      "label": "1 · A personal AI agent",
      "sub": "",
      "signal": "agent",
-     "views": 100
+     "views": 200
     },
     {
      "id": "r:paid-search",
      "label": "2 · Paid search click",
      "sub": "",
      "signal": "link",
-     "views": 379800
+     "views": 512100
     },
     {
      "id": "r:email",
      "label": "3 · From an email",
      "sub": "",
      "signal": "link",
-     "views": 79300
+     "views": 74000
     },
     {
      "id": "r:paid-social",
      "label": "4 · Social, paid or organic",
      "sub": "",
      "signal": "link",
-     "views": 91600
+     "views": 66800
     },
     {
      "id": "r:weather",
      "label": "5 · From a weather site",
      "sub": "",
      "signal": "link",
-     "views": 11400
+     "views": 10400
     },
     {
      "id": "r:member",
      "label": "6 · Signed-in Neighbor's Club member",
      "sub": "",
      "signal": "memory",
-     "views": 34000
+     "views": 30500
     },
     {
      "id": "r:cardholder",
      "label": "7 · TSC credit cardmember",
      "sub": "",
      "signal": "memory",
-     "views": 85500
+     "views": 79900
+    },
+    {
+     "id": "r:homesteader",
+     "label": "8 · Backyard Homesteader (browsed poultry)",
+     "sub": "",
+     "signal": "memory",
+     "views": 500
+    },
+    {
+     "id": "r:ranch",
+     "label": "9 · Working Small Ranch Operator (browsed livestock)",
+     "sub": "",
+     "signal": "memory",
+     "views": 600
+    },
+    {
+     "id": "r:pet-family",
+     "label": "10 · Rural Pet-Centered Family (browsed pet)",
+     "sub": "",
+     "signal": "memory",
+     "views": 30200
+    },
+    {
+     "id": "r:property",
+     "label": "11 · Self-Reliant Property Maintainer (browsed tools or storm prep)",
+     "sub": "",
+     "signal": "memory",
+     "views": 2200
     },
     {
      "id": "r:returning",
-     "label": "8 · Back with an interest",
+     "label": "12 · Back with an interest",
      "sub": "",
      "signal": "memory",
-     "views": 9400
+     "views": 2900
     },
     {
      "id": "r:mobile",
-     "label": "9 · First visit on a phone",
+     "label": "13 · First visit on a phone",
      "sub": "",
      "signal": "device",
-     "views": 922700
+     "views": 1098400
     },
     {
      "id": "r:none",
      "label": "No rule matched",
      "sub": "Original page",
      "signal": "none",
-     "views": 833400
+     "views": 825810
     }
    ]
   },
@@ -635,98 +1783,95 @@
      "id": "x:agent",
      "label": "Personal agent: plain facts",
      "sub": "Store, hours, services and prices as text, nothing behind carousels",
-     "views": 100
+     "views": 200
     },
     {
      "id": "x:paid-search",
      "label": "Paid search: answer the ad",
      "sub": "The searched category and deals first, pickup today",
-     "views": 379800
+     "views": 512100
     },
     {
      "id": "x:email",
      "label": "Email: continue the offer",
      "sub": "The emailed deal first, Neighbor's Club points",
-     "views": 79300
+     "views": 74000
     },
     {
      "id": "x:social",
      "label": "Social: inspiration",
      "sub": "Life Out Here stories and seasonal projects",
-     "views": 91600
+     "views": 66800
     },
     {
      "id": "x:weather",
      "label": "Weather-driven: get ready",
      "sub": "Heat, generators and propane refill at your store",
-     "views": 11400
+     "views": 10400
     },
     {
      "id": "x:member",
      "label": "Neighbor's Club member",
      "sub": "Rewards and reorder first",
-     "views": 34000
+     "views": 30500
     },
     {
      "id": "x:cardholder",
      "label": "TSC cardmember: the card first",
      "sub": "Manage account and payment, cardmember offers",
-     "views": 85500
+     "views": 79900
+    },
+    {
+     "id": "x:homesteader",
+     "label": "Backyard Homesteader: persona",
+     "sub": "Feed, bedding and homestead picks, their Black Friday page",
+     "views": 500
+    },
+    {
+     "id": "x:ranch",
+     "label": "Small Ranch Operator: persona",
+     "sub": "Forage, fencing and shop gear, their Black Friday page",
+     "views": 600
+    },
+    {
+     "id": "x:pet-family",
+     "label": "Pet-Centered Family: persona",
+     "sub": "Pets, kids and the house in one trip, their Black Friday page",
+     "views": 30200
+    },
+    {
+     "id": "x:property",
+     "label": "Property Maintainer: persona",
+     "sub": "Tools, power and storage, their Black Friday page",
+     "views": 2200
     },
     {
      "id": "x:returning",
      "label": "Returning visitor",
      "sub": "Pick up the interest, local store services",
-     "views": 9400
+     "views": 2900
     },
     {
      "id": "x:mobile",
      "label": "Mobile: quick tasks",
      "sub": "Store, order status, weekly ad, shorter page",
-     "views": 922700
+     "views": 1098400
     },
     {
      "id": "x:default",
      "label": "Original homepage",
      "sub": "Unchanged: the same page as the holdout",
-     "views": 833400
+     "views": 825810
     }
    ]
   }
  ],
  "links": [
   {
-   "s": "e:weather",
-   "t": "d:mobile",
-   "signal": "link",
-   "views": 11000,
-   "rules": [
-    "weather"
-   ]
-  },
-  {
-   "s": "d:mobile",
-   "t": "r:weather",
-   "signal": "link",
-   "views": 11000,
-   "rules": [
-    "weather"
-   ]
-  },
-  {
-   "s": "r:weather",
-   "t": "x:weather",
-   "signal": "link",
-   "views": 11400,
-   "rules": [
-    "weather"
-   ]
-  },
-  {
-   "s": "e:internal",
+   "s": "e:direct",
    "t": "d:desktop",
    "signal": "none",
-   "views": 331600,
+   "views": 444800,
    "rules": [
     "none"
    ]
@@ -735,7 +1880,7 @@
    "s": "d:desktop",
    "t": "r:none",
    "signal": "none",
-   "views": 833400,
+   "views": 825810,
    "rules": [
     "none"
    ]
@@ -744,16 +1889,61 @@
    "s": "r:none",
    "t": "x:default",
    "signal": "none",
-   "views": 833400,
+   "views": 825810,
    "rules": [
     "none"
+   ]
+  },
+  {
+   "s": "e:internal",
+   "t": "d:desktop",
+   "signal": "none",
+   "views": 322010,
+   "rules": [
+    "none"
+   ]
+  },
+  {
+   "s": "e:internal",
+   "t": "d:mobile",
+   "signal": "device",
+   "views": 655400,
+   "rules": [
+    "mobile"
+   ]
+  },
+  {
+   "s": "d:mobile",
+   "t": "r:mobile",
+   "signal": "device",
+   "views": 1098400,
+   "rules": [
+    "mobile"
+   ]
+  },
+  {
+   "s": "r:mobile",
+   "t": "x:mobile",
+   "signal": "device",
+   "views": 1098400,
+   "rules": [
+    "mobile"
+   ]
+  },
+  {
+   "s": "e:search",
+   "t": "d:mobile",
+   "signal": "device",
+   "views": 251300,
+   "rules": [
+    "mobile"
    ]
   },
   {
    "s": "e:paid",
    "t": "d:mobile",
    "signal": "link",
-   "views": 329900,
+   "views": 381300,
    "rules": [
     "paid-social",
     "paid-search"
@@ -763,7 +1953,7 @@
    "s": "d:mobile",
    "t": "r:paid-social",
    "signal": "link",
-   "views": 91000,
+   "views": 66200,
    "rules": [
     "paid-social"
    ]
@@ -772,79 +1962,16 @@
    "s": "r:paid-social",
    "t": "x:social",
    "signal": "link",
-   "views": 91600,
+   "views": 66800,
    "rules": [
     "paid-social"
    ]
   },
   {
    "s": "e:direct",
-   "t": "d:desktop",
-   "signal": "none",
-   "views": 456400,
-   "rules": [
-    "none"
-   ]
-  },
-  {
-   "s": "e:search",
-   "t": "d:desktop",
-   "signal": "none",
-   "views": 36200,
-   "rules": [
-    "none"
-   ]
-  },
-  {
-   "s": "d:mobile",
-   "t": "r:paid-search",
-   "signal": "link",
-   "views": 344900,
-   "rules": [
-    "paid-search"
-   ]
-  },
-  {
-   "s": "r:paid-search",
-   "t": "x:paid-search",
-   "signal": "link",
-   "views": 379800,
-   "rules": [
-    "paid-search"
-   ]
-  },
-  {
-   "s": "e:internal",
    "t": "d:mobile",
    "signal": "device",
-   "views": 554200,
-   "rules": [
-    "mobile"
-   ]
-  },
-  {
-   "s": "d:mobile",
-   "t": "r:mobile",
-   "signal": "device",
-   "views": 922700,
-   "rules": [
-    "mobile"
-   ]
-  },
-  {
-   "s": "r:mobile",
-   "t": "x:mobile",
-   "signal": "device",
-   "views": 922700,
-   "rules": [
-    "mobile"
-   ]
-  },
-  {
-   "s": "e:direct",
-   "t": "d:mobile",
-   "signal": "device",
-   "views": 127300,
+   "views": 154000,
    "rules": [
     "mobile"
    ]
@@ -853,17 +1980,20 @@
    "s": "e:internal",
    "t": "d:desktop",
    "signal": "memory",
-   "views": 84000,
+   "views": 105500,
    "rules": [
     "cardholder",
-    "member"
+    "pet-family",
+    "member",
+    "property",
+    "homesteader"
    ]
   },
   {
    "s": "d:desktop",
    "t": "r:cardholder",
    "signal": "memory",
-   "views": 85500,
+   "views": 79900,
    "rules": [
     "cardholder"
    ]
@@ -872,26 +2002,72 @@
    "s": "r:cardholder",
    "t": "x:cardholder",
    "signal": "memory",
-   "views": 85500,
+   "views": 79900,
    "rules": [
     "cardholder"
    ]
   },
   {
-   "s": "e:email",
+   "s": "e:internal",
    "t": "d:mobile",
    "signal": "link",
-   "views": 46800,
+   "views": 92300,
    "rules": [
+    "paid-search",
     "email",
+    "paid-social"
+   ]
+  },
+  {
+   "s": "d:mobile",
+   "t": "r:paid-search",
+   "signal": "link",
+   "views": 467000,
+   "rules": [
     "paid-search"
+   ]
+  },
+  {
+   "s": "r:paid-search",
+   "t": "x:paid-search",
+   "signal": "link",
+   "views": 512100,
+   "rules": [
+    "paid-search"
+   ]
+  },
+  {
+   "s": "e:paid",
+   "t": "d:mobile",
+   "signal": "device",
+   "views": 18900,
+   "rules": [
+    "mobile"
+   ]
+  },
+  {
+   "s": "e:search",
+   "t": "d:desktop",
+   "signal": "none",
+   "views": 50900,
+   "rules": [
+    "none"
+   ]
+  },
+  {
+   "s": "e:owned",
+   "t": "d:mobile",
+   "signal": "link",
+   "views": 32200,
+   "rules": [
+    "email"
    ]
   },
   {
    "s": "d:mobile",
    "t": "r:email",
    "signal": "link",
-   "views": 61800,
+   "views": 57800,
    "rules": [
     "email"
    ]
@@ -900,140 +2076,65 @@
    "s": "r:email",
    "t": "x:email",
    "signal": "link",
-   "views": 79300,
+   "views": 74000,
    "rules": [
     "email"
-   ]
-  },
-  {
-   "s": "e:paid",
-   "t": "d:mobile",
-   "signal": "device",
-   "views": 22300,
-   "rules": [
-    "mobile"
-   ]
-  },
-  {
-   "s": "e:search",
-   "t": "d:mobile",
-   "signal": "device",
-   "views": 206500,
-   "rules": [
-    "mobile"
-   ]
-  },
-  {
-   "s": "e:internal",
-   "t": "d:mobile",
-   "signal": "link",
-   "views": 79500,
-   "rules": [
-    "email",
-    "paid-search",
-    "paid-social"
-   ]
-  },
-  {
-   "s": "e:social",
-   "t": "d:mobile",
-   "signal": "link",
-   "views": 3800,
-   "rules": [
-    "paid-social"
    ]
   },
   {
    "s": "e:search",
    "t": "d:desktop",
    "signal": "memory",
-   "views": 31200,
+   "views": 27800,
    "rules": [
-    "member",
     "cardholder",
-    "returning"
+    "pet-family",
+    "member",
+    "returning",
+    "property",
+    "ranch",
+    "homesteader"
+   ]
+  },
+  {
+   "s": "e:email",
+   "t": "d:mobile",
+   "signal": "link",
+   "views": 82400,
+   "rules": [
+    "email",
+    "paid-search"
    ]
   },
   {
    "s": "d:desktop",
-   "t": "r:member",
+   "t": "r:pet-family",
    "signal": "memory",
-   "views": 34000,
+   "views": 30200,
    "rules": [
-    "member"
+    "pet-family"
    ]
   },
   {
-   "s": "r:member",
-   "t": "x:member",
+   "s": "r:pet-family",
+   "t": "x:pet-family",
    "signal": "memory",
-   "views": 34000,
+   "views": 30200,
    "rules": [
-    "member"
-   ]
-  },
-  {
-   "s": "e:referral",
-   "t": "d:mobile",
-   "signal": "device",
-   "views": 7700,
-   "rules": [
-    "mobile"
-   ]
-  },
-  {
-   "s": "e:ai",
-   "t": "d:mobile",
-   "signal": "device",
-   "views": 1900,
-   "rules": [
-    "mobile"
-   ]
-  },
-  {
-   "s": "e:owned",
-   "t": "d:mobile",
-   "signal": "device",
-   "views": 2800,
-   "rules": [
-    "mobile"
+    "pet-family"
    ]
   },
   {
    "s": "e:direct",
    "t": "d:desktop",
    "signal": "memory",
-   "views": 12700,
+   "views": 12000,
    "rules": [
     "cardholder",
-    "returning",
-    "member"
-   ]
-  },
-  {
-   "s": "e:owned",
-   "t": "d:mobile",
-   "signal": "link",
-   "views": 37700,
-   "rules": [
-    "email"
-   ]
-  },
-  {
-   "s": "d:desktop",
-   "t": "r:returning",
-   "signal": "memory",
-   "views": 9400,
-   "rules": [
-    "returning"
-   ]
-  },
-  {
-   "s": "r:returning",
-   "t": "x:returning",
-   "signal": "memory",
-   "views": 9400,
-   "rules": [
+    "member",
+    "homesteader",
+    "pet-family",
+    "ranch",
     "returning"
    ]
   },
@@ -1041,7 +2142,7 @@
    "s": "e:paid",
    "t": "d:desktop",
    "signal": "link",
-   "views": 28900,
+   "views": 37700,
    "rules": [
     "paid-search",
     "paid-social"
@@ -1051,26 +2152,54 @@
    "s": "d:desktop",
    "t": "r:paid-search",
    "signal": "link",
-   "views": 34900,
+   "views": 45100,
    "rules": [
     "paid-search"
    ]
   },
   {
-   "s": "e:internal",
+   "s": "e:paid",
    "t": "d:desktop",
-   "signal": "link",
-   "views": 8900,
+   "signal": "memory",
+   "views": 900,
    "rules": [
-    "paid-search",
-    "email"
+    "returning",
+    "pet-family",
+    "property"
+   ]
+  },
+  {
+   "s": "d:desktop",
+   "t": "r:returning",
+   "signal": "memory",
+   "views": 2900,
+   "rules": [
+    "returning"
+   ]
+  },
+  {
+   "s": "r:returning",
+   "t": "x:returning",
+   "signal": "memory",
+   "views": 2900,
+   "rules": [
+    "returning"
+   ]
+  },
+  {
+   "s": "e:social",
+   "t": "d:mobile",
+   "signal": "link",
+   "views": 2700,
+   "rules": [
+    "paid-social"
    ]
   },
   {
    "s": "e:owned",
    "t": "d:desktop",
    "signal": "link",
-   "views": 14000,
+   "views": 13300,
    "rules": [
     "email"
    ]
@@ -1079,40 +2208,86 @@
    "s": "d:desktop",
    "t": "r:email",
    "signal": "link",
-   "views": 17500,
+   "views": 16200,
    "rules": [
     "email"
    ]
   },
   {
-   "s": "e:paid",
-   "t": "d:desktop",
-   "signal": "none",
-   "views": 4700,
+   "s": "e:referral",
+   "t": "d:mobile",
+   "signal": "device",
+   "views": 11000,
    "rules": [
-    "none"
-   ]
-  },
-  {
-   "s": "e:owned",
-   "t": "d:desktop",
-   "signal": "none",
-   "views": 2500,
-   "rules": [
-    "none"
+    "mobile"
    ]
   },
   {
    "s": "d:desktop",
-   "t": "r:paid-social",
-   "signal": "link",
-   "views": 600,
+   "t": "r:member",
+   "signal": "memory",
+   "views": 30500,
    "rules": [
-    "paid-social"
+    "member"
    ]
   },
   {
-   "s": "e:referral",
+   "s": "r:member",
+   "t": "x:member",
+   "signal": "memory",
+   "views": 30500,
+   "rules": [
+    "member"
+   ]
+  },
+  {
+   "s": "e:owned",
+   "t": "d:mobile",
+   "signal": "device",
+   "views": 4800,
+   "rules": [
+    "mobile"
+   ]
+  },
+  {
+   "s": "e:weather",
+   "t": "d:mobile",
+   "signal": "link",
+   "views": 10000,
+   "rules": [
+    "weather"
+   ]
+  },
+  {
+   "s": "d:mobile",
+   "t": "r:weather",
+   "signal": "link",
+   "views": 10000,
+   "rules": [
+    "weather"
+   ]
+  },
+  {
+   "s": "r:weather",
+   "t": "x:weather",
+   "signal": "link",
+   "views": 10400,
+   "rules": [
+    "weather"
+   ]
+  },
+  {
+   "s": "e:internal",
+   "t": "d:desktop",
+   "signal": "link",
+   "views": 9100,
+   "rules": [
+    "email",
+    "paid-search"
+   ]
+  },
+  {
+   "s": "e:owned",
    "t": "d:desktop",
    "signal": "none",
    "views": 1800,
@@ -1121,59 +2296,70 @@
    ]
   },
   {
+   "s": "e:paid",
+   "t": "d:desktop",
+   "signal": "none",
+   "views": 3800,
+   "rules": [
+    "none"
+   ]
+  },
+  {
+   "s": "e:ai",
+   "t": "d:mobile",
+   "signal": "device",
+   "views": 3000,
+   "rules": [
+    "mobile"
+   ]
+  },
+  {
    "s": "e:referral",
    "t": "d:desktop",
    "signal": "memory",
-   "views": 300,
+   "views": 400,
    "rules": [
     "cardholder",
-    "member"
-   ]
-  },
-  {
-   "s": "e:owned",
-   "t": "d:desktop",
-   "signal": "memory",
-   "views": 200,
-   "rules": [
-    "member"
-   ]
-  },
-  {
-   "s": "e:weather",
-   "t": "d:desktop",
-   "signal": "link",
-   "views": 400,
-   "rules": [
-    "weather"
-   ]
-  },
-  {
-   "s": "d:desktop",
-   "t": "r:weather",
-   "signal": "link",
-   "views": 400,
-   "rules": [
-    "weather"
-   ]
-  },
-  {
-   "s": "e:paid",
-   "t": "d:desktop",
-   "signal": "memory",
-   "views": 500,
-   "rules": [
-    "returning"
+    "property",
+    "ranch",
+    "pet-family"
    ]
   },
   {
    "s": "e:email",
    "t": "d:desktop",
    "signal": "link",
-   "views": 1100,
+   "views": 1600,
    "rules": [
     "email",
     "paid-search"
+   ]
+  },
+  {
+   "s": "e:referral",
+   "t": "d:desktop",
+   "signal": "none",
+   "views": 2200,
+   "rules": [
+    "none"
+   ]
+  },
+  {
+   "s": "d:desktop",
+   "t": "r:homesteader",
+   "signal": "memory",
+   "views": 500,
+   "rules": [
+    "homesteader"
+   ]
+  },
+  {
+   "s": "r:homesteader",
+   "t": "x:homesteader",
+   "signal": "memory",
+   "views": 500,
+   "rules": [
+    "homesteader"
    ]
   },
   {
@@ -1186,10 +2372,55 @@
    ]
   },
   {
+   "s": "d:desktop",
+   "t": "r:paid-social",
+   "signal": "link",
+   "views": 600,
+   "rules": [
+    "paid-social"
+   ]
+  },
+  {
+   "s": "d:desktop",
+   "t": "r:property",
+   "signal": "memory",
+   "views": 2200,
+   "rules": [
+    "property"
+   ]
+  },
+  {
+   "s": "r:property",
+   "t": "x:property",
+   "signal": "memory",
+   "views": 2200,
+   "rules": [
+    "property"
+   ]
+  },
+  {
+   "s": "e:weather",
+   "t": "d:desktop",
+   "signal": "link",
+   "views": 400,
+   "rules": [
+    "weather"
+   ]
+  },
+  {
+   "s": "d:desktop",
+   "t": "r:weather",
+   "signal": "link",
+   "views": 400,
+   "rules": [
+    "weather"
+   ]
+  },
+  {
    "s": "e:ai",
    "t": "d:desktop",
    "signal": "none",
-   "views": 200,
+   "views": 300,
    "rules": [
     "none"
    ]
@@ -1207,7 +2438,7 @@
    "s": "d:desktop",
    "t": "r:agent",
    "signal": "agent",
-   "views": 100,
+   "views": 200,
    "rules": [
     "agent"
    ]
@@ -1216,9 +2447,64 @@
    "s": "r:agent",
    "t": "x:agent",
    "signal": "agent",
+   "views": 200,
+   "rules": [
+    "agent"
+   ]
+  },
+  {
+   "s": "e:owned",
+   "t": "d:desktop",
+   "signal": "memory",
+   "views": 200,
+   "rules": [
+    "member",
+    "cardholder"
+   ]
+  },
+  {
+   "s": "d:desktop",
+   "t": "r:ranch",
+   "signal": "memory",
+   "views": 600,
+   "rules": [
+    "ranch"
+   ]
+  },
+  {
+   "s": "r:ranch",
+   "t": "x:ranch",
+   "signal": "memory",
+   "views": 600,
+   "rules": [
+    "ranch"
+   ]
+  },
+  {
+   "s": "e:internal",
+   "t": "d:desktop",
+   "signal": "agent",
    "views": 100,
    "rules": [
     "agent"
+   ]
+  },
+  {
+   "s": "e:referral",
+   "t": "d:mobile",
+   "signal": "link",
+   "views": 100,
+   "rules": [
+    "paid-social"
+   ]
+  },
+  {
+   "s": "e:referral",
+   "t": "d:desktop",
+   "signal": "link",
+   "views": 100,
+   "rules": [
+    "paid-social"
    ]
   }
  ],
@@ -1230,9 +2516,9 @@
    "signal": "agent",
    "modelled": false,
    "firstVisitAssumed": false,
-   "views": 100,
-   "share": 0.000040863027133050016,
-   "bundles": 1,
+   "views": 200,
+   "share": 0.00007313924615378989,
+   "bundles": 2,
    "lowSample": true,
    "today": {
     "goalRate": 0,
@@ -1241,15 +2527,15 @@
     "navigated": 0,
     "vsAll": {
      "navigated": 0,
-     "didNothing": 2.386580846498927
+     "didNothing": 2.668074934139916
     },
     "topClicks": []
    },
    "weeks": [
     0,
-    0,
     100,
     0,
+    100,
     0
    ],
    "growth": null,
@@ -1262,60 +2548,60 @@
    "signal": "link",
    "modelled": false,
    "firstVisitAssumed": false,
-   "views": 379800,
-   "share": 0.15519777705132395,
-   "bundles": 3798,
+   "views": 512100,
+   "share": 0.18727303977677903,
+   "bundles": 5121,
    "lowSample": false,
    "today": {
-    "goalRate": 0,
+    "goalRate": 0.00019527436047646945,
     "supportRate": null,
-    "didNothing": 0.2669826224328594,
-    "navigated": 0.24328593996840442,
+    "didNothing": 0.2856863893770748,
+    "navigated": 0.22339386838508105,
     "vsAll": {
-     "navigated": 0.9777785388252246,
-     "didNothing": 0.6371756130463171
+     "navigated": 0.925144278415399,
+     "didNothing": 0.7622326945219092
     },
     "topClicks": [
      {
       "click": "dialog button.MuiSvgIcon-root",
       "link": false,
-      "share": 0.08846761453396525,
-      "bundles": 336
-     },
-     {
-      "click": "petvet.vippetcare.com/services-pricing",
-      "link": true,
-      "share": 0.0526592943654555,
-      "bundles": 200
+      "share": 0.089435657098223,
+      "bundles": 458
      },
      {
       "click": "#tsc-react-header-mobile .MuiInputBase-input",
       "link": false,
-      "share": 0.05134281200631911,
-      "bundles": 195
+      "share": 0.0472563952353056,
+      "bundles": 242
      },
      {
       "click": "/tsc/cms/digital-flyer",
       "link": true,
-      "share": 0.03449183780937336,
-      "bundles": 131
+      "share": 0.04003124389767623,
+      "bundles": 205
      },
      {
-      "click": "/tsc/store-locator",
+      "click": "petvet.vippetcare.com/services-pricing",
       "link": true,
-      "share": 0.02764612954186414,
-      "bundles": 105
+      "share": 0.03456356180433509,
+      "bundles": 177
+     },
+     {
+      "click": "dialog button.MuiButtonBase-root",
+      "link": false,
+      "share": 0.02421402069908221,
+      "bundles": 124
      }
     ]
    },
    "weeks": [
-    63500,
-    66300,
-    101200,
-    115200,
-    33600
+    86900,
+    113900,
+    141500,
+    142900,
+    26900
    ],
-   "growth": 1.8141732283464567,
+   "growth": 1.6444188722669735,
    "standsOut": false
   },
   {
@@ -1325,61 +2611,61 @@
    "signal": "link",
    "modelled": false,
    "firstVisitAssumed": false,
-   "views": 79300,
-   "share": 0.032404380516508666,
-   "bundles": 793,
+   "views": 74000,
+   "share": 0.02706152107690226,
+   "bundles": 740,
    "lowSample": false,
    "today": {
-    "goalRate": 0.0012610340479192938,
+    "goalRate": 0.0013513513513513514,
     "supportRate": null,
-    "didNothing": 0.2421185372005044,
-    "navigated": 0.3240857503152585,
+    "didNothing": 0.29324324324324325,
+    "navigated": 0.28783783783783784,
     "vsAll": {
-     "navigated": 1.302517076977337,
-     "didNothing": 0.5778354634650618
+     "navigated": 1.192027027027027,
+     "didNothing": 0.7823949469031916
     },
     "topClicks": [
      {
       "click": "dialog button.MuiSvgIcon-root",
       "link": false,
-      "share": 0.06305170239596469,
-      "bundles": 50
+      "share": 0.05945945945945946,
+      "bundles": 44
      },
      {
       "click": "#tsc-react-header-mobile .MuiInputBase-input",
       "link": false,
-      "share": 0.034047919293820936,
-      "bundles": 27
+      "share": 0.033783783783783786,
+      "bundles": 25
      },
      {
       "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW39-092126-TSC-LP-HolidayGiftGuide-Tile-Decor",
       "link": true,
-      "share": 0.034047919293820936,
-      "bundles": 27
+      "share": 0.024324324324324326,
+      "bundles": 18
+     },
+     {
+      "click": "dialog .MuiBox-root",
+      "link": false,
+      "share": 0.02027027027027027,
+      "bundles": 15
      },
      {
       "click": "/tsc/auth",
       "link": true,
-      "share": 0.0201765447667087,
-      "bundles": 16
-     },
-     {
-      "click": "dialog button.MuiButtonBase-root",
-      "link": false,
-      "share": 0.0201765447667087,
-      "bundles": 16
+      "share": 0.01891891891891892,
+      "bundles": 14
      }
     ]
    },
    "weeks": [
-    6000,
-    26800,
-    32500,
+    47000,
     11500,
-    2500
+    8400,
+    6000,
+    1100
    ],
-   "growth": 1.9166666666666667,
-   "standsOut": true
+   "growth": 0.1276595744680851,
+   "standsOut": false
   },
   {
    "id": "paid-social",
@@ -1388,60 +2674,60 @@
    "signal": "link",
    "modelled": false,
    "firstVisitAssumed": false,
-   "views": 91600,
-   "share": 0.037430532853873814,
-   "bundles": 916,
+   "views": 66800,
+   "share": 0.024428508215365824,
+   "bundles": 668,
    "lowSample": false,
    "today": {
-    "goalRate": 0.002183406113537118,
+    "goalRate": 0.0029940119760479044,
     "supportRate": null,
-    "didNothing": 0.675764192139738,
-    "navigated": 0.06768558951965066,
+    "didNothing": 0.6601796407185628,
+    "navigated": 0.09281437125748503,
     "vsAll": {
-     "navigated": 0.2720318191369504,
-     "didNothing": 1.6127658777105196
+     "navigated": 0.38437350650811053,
+     "didNothing": 1.7614087514306929
     },
     "topClicks": [
      {
       "click": "dialog button.MuiSvgIcon-root",
       "link": false,
-      "share": 0.02292576419213974,
-      "bundles": 21
+      "share": 0.025449101796407185,
+      "bundles": 17
      },
      {
       "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW39-092126-TSC-LP-HolidayGiftGuide-Tile-Decor",
       "link": true,
-      "share": 0.014192139737991267,
+      "share": 0.019461077844311378,
       "bundles": 13
      },
      {
       "click": "#tsc-react-header-mobile .MuiInputBase-input",
       "link": false,
-      "share": 0.009825327510917031,
-      "bundles": 9
+      "share": 0.017964071856287425,
+      "bundles": 12
      },
      {
-      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/20260325-tsc-LP-DirectSales-Hero-M",
-      "link": true,
-      "share": 0.008733624454148471,
-      "bundles": 8
-     },
-     {
-      "click": "#specialist-finder #directSalesStateFilter",
+      "click": ".MuiBox-root",
       "link": false,
-      "share": 0.007641921397379912,
-      "bundles": 7
+      "share": 0.008982035928143712,
+      "bundles": 6
+     },
+     {
+      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW39-092126-TSC-LP-HolidayGiftGuide-GiftsForHer-D1",
+      "link": true,
+      "share": 0.0074850299401197605,
+      "bundles": 5
      }
     ]
    },
    "weeks": [
-    15500,
-    25300,
-    26600,
-    19600,
-    4600
+    26500,
+    21200,
+    15400,
+    3000,
+    700
    ],
-   "growth": 1.264516129032258,
+   "growth": 0.11320754716981132,
    "standsOut": false
   },
   {
@@ -1451,60 +2737,60 @@
    "signal": "link",
    "modelled": false,
    "firstVisitAssumed": false,
-   "views": 11400,
-   "share": 0.004658385093167702,
-   "bundles": 114,
+   "views": 10400,
+   "share": 0.0038032407999970745,
+   "bundles": 104,
    "lowSample": false,
    "today": {
-    "goalRate": 0.02631578947368421,
+    "goalRate": 0.057692307692307696,
     "supportRate": null,
-    "didNothing": 0.3508771929824561,
-    "navigated": 0.24561403508771928,
+    "didNothing": 0.28846153846153844,
+    "navigated": 0.28846153846153844,
     "vsAll": {
-     "navigated": 0.9871352712541741,
-     "didNothing": 0.8373967882452376
+     "navigated": 1.1946099674972914,
+     "didNothing": 0.769637000232668
     },
     "topClicks": [
      {
-      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW38-091525-TSC-LP-Storm-Banner-V1-M",
-      "link": true,
-      "share": 0.07017543859649122,
-      "bundles": 8
-     },
-     {
       "click": "/tsc/catalog/flashlights-lanterns",
       "link": true,
-      "share": 0.03508771929824561,
-      "bundles": 4
+      "share": 0.057692307692307696,
+      "bundles": 6
      },
      {
-      "click": "dialog .MuiBox-root",
-      "link": false,
-      "share": 0.03508771929824561,
-      "bundles": 4
-     },
-     {
-      "click": "dialog .MuiInputBase-input",
-      "link": false,
-      "share": 0.03508771929824561,
+      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW38-091525-TSC-LP-Storm-Banner-V1-M",
+      "link": true,
+      "share": 0.038461538461538464,
       "bundles": 4
      },
      {
       "click": "#cmaembed-d3a8c93c86 .LOBsection",
       "link": false,
-      "share": 0.03508771929824561,
+      "share": 0.038461538461538464,
       "bundles": 4
+     },
+     {
+      "click": "dialog button.MuiSvgIcon-root",
+      "link": false,
+      "share": 0.028846153846153848,
+      "bundles": 3
+     },
+     {
+      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW38-091525-TSC-LP-Storm-Section02-StormShelters-M",
+      "link": true,
+      "share": 0.028846153846153848,
+      "bundles": 3
      }
     ]
    },
    "weeks": [
-    2100,
-    3000,
-    2400,
-    3100,
-    800
+    2300,
+    3200,
+    1900,
+    2600,
+    400
    ],
-   "growth": 1.4761904761904763,
+   "growth": 1.1304347826086956,
    "standsOut": false
   },
   {
@@ -1514,60 +2800,60 @@
    "signal": "memory",
    "modelled": true,
    "firstVisitAssumed": false,
-   "views": 34000,
-   "share": 0.013893429225237005,
-   "bundles": 340,
+   "views": 30500,
+   "share": 0.01115373503845296,
+   "bundles": 305,
    "lowSample": false,
    "today": {
     "goalRate": null,
     "supportRate": null,
     "didNothing": 0,
-    "navigated": 0.6970588235294117,
+    "navigated": 0.7245901639344262,
     "vsAll": {
-     "navigated": 2.801514785582487,
+     "navigated": 3.0007557915800813,
      "didNothing": 0
     },
     "topClicks": [
      {
       "click": "dialog button#profile-primary-text-placeholder",
       "link": false,
-      "share": 0.5617647058823529,
-      "bundles": 191
+      "share": 0.5573770491803278,
+      "bundles": 170
      },
      {
       "click": "/AccountDashboardView",
       "link": true,
-      "share": 0.34411764705882353,
-      "bundles": 117
+      "share": 0.3344262295081967,
+      "bundles": 102
      },
      {
       "click": "/tsc/auth",
       "link": true,
-      "share": 0.24705882352941178,
-      "bundles": 84
+      "share": 0.25245901639344265,
+      "bundles": 77
      },
      {
       "click": "dialog button",
       "link": false,
-      "share": 0.18235294117647058,
-      "bundles": 62
+      "share": 0.17704918032786884,
+      "bundles": 54
      },
      {
       "click": "/tsc/cms/credit",
       "link": true,
-      "share": 0.15,
-      "bundles": 51
+      "share": 0.13442622950819672,
+      "bundles": 41
      }
     ]
    },
    "weeks": [
-    6700,
-    10500,
-    7700,
+    9700,
     6600,
-    2500
+    6500,
+    5600,
+    2100
    ],
-   "growth": 0.9850746268656716,
+   "growth": 0.5773195876288659,
    "standsOut": false
   },
   {
@@ -1577,60 +2863,312 @@
    "signal": "memory",
    "modelled": true,
    "firstVisitAssumed": false,
-   "views": 85500,
-   "share": 0.03493788819875776,
-   "bundles": 855,
+   "views": 79900,
+   "share": 0.02921912883843906,
+   "bundles": 799,
    "lowSample": false,
    "today": {
     "goalRate": null,
     "supportRate": null,
     "didNothing": 0,
-    "navigated": 0.7567251461988304,
+    "navigated": 0.7884856070087609,
     "vsAll": {
-     "navigated": 3.041316764292622,
+     "navigated": 3.2653669199175024,
      "didNothing": 0
     },
     "topClicks": [
      {
       "click": "citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action",
       "link": true,
-      "share": 0.41169590643274856,
-      "bundles": 352
+      "share": 0.4117647058823529,
+      "bundles": 329
      },
      {
       "click": "citiretailservices.citibankonline.com/RSauth/signon",
       "link": true,
-      "share": 0.2830409356725146,
-      "bundles": 242
+      "share": 0.30663329161451813,
+      "bundles": 245
      },
      {
       "click": "/tsc/cms/credit",
       "link": true,
-      "share": 0.25146198830409355,
-      "bundles": 215
+      "share": 0.2202753441802253,
+      "bundles": 176
+     },
+     {
+      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW46-110926-TSC-LP-Credit-MainHero-D-V1",
+      "link": true,
+      "share": 0.03379224030037547,
+      "bundles": 27
      },
      {
       "click": "dialog button.MuiBox-root",
       "link": false,
-      "share": 0.0304093567251462,
-      "bundles": 26
-     },
-     {
-      "click": "dialog button",
-      "link": false,
-      "share": 0.028070175438596492,
-      "bundles": 24
+      "share": 0.028785982478097622,
+      "bundles": 23
      }
     ]
    },
    "weeks": [
-    18200,
-    23100,
-    20600,
-    17800,
-    5800
+    21600,
+    18500,
+    18500,
+    14500,
+    6800
    ],
-   "growth": 0.978021978021978,
+   "growth": 0.6712962962962963,
+   "standsOut": false
+  },
+  {
+   "id": "homesteader",
+   "label": "Backyard Homesteader (browsed poultry)",
+   "experience": "homesteader",
+   "signal": "memory",
+   "modelled": false,
+   "firstVisitAssumed": false,
+   "views": 500,
+   "share": 0.00018284811538447473,
+   "bundles": 5,
+   "lowSample": true,
+   "today": {
+    "goalRate": 0,
+    "supportRate": null,
+    "didNothing": 0,
+    "navigated": 0.6,
+    "vsAll": {
+     "navigated": 2.484788732394366,
+     "didNothing": 0
+    },
+    "topClicks": [
+     {
+      "click": "/tsc/cms/breed-directory/_jcr_content/root/container/container_1189472891/container/teaser_1811426820.coreimg.90.320.png/1738944187704/20240916-tsc-lp-breeddirectory-tile-chicks-hampbar.png",
+      "link": true,
+      "share": 0.2,
+      "bundles": 1
+     },
+     {
+      "click": "/tsc/search/chicken%20decor",
+      "link": true,
+      "share": 0.2,
+      "bundles": 1
+     },
+     {
+      "click": "#container-1d0525a137 .aem-Grid",
+      "link": false,
+      "share": 0.2,
+      "bundles": 1
+     },
+     {
+      "click": "/tsc/cms/breed-directory/_jcr_content/root/container/container_1189472891/container_762186025/teaser_copy_copy_cop.coreimg.90.480.png/1738944187089/20240916-tsc-lp-breeddirectory-tile-chicks-prairiebluebellegger.png",
+      "link": true,
+      "share": 0.2,
+      "bundles": 1
+     },
+     {
+      "click": "#container-932936c22a .teaser",
+      "link": false,
+      "share": 0.2,
+      "bundles": 1
+     }
+    ]
+   },
+   "weeks": [
+    100,
+    0,
+    200,
+    200,
+    0
+   ],
+   "growth": null,
+   "standsOut": false
+  },
+  {
+   "id": "ranch",
+   "label": "Working Small Ranch Operator (browsed livestock)",
+   "experience": "ranch",
+   "signal": "memory",
+   "modelled": false,
+   "firstVisitAssumed": false,
+   "views": 600,
+   "share": 0.00021941773846136968,
+   "bundles": 6,
+   "lowSample": true,
+   "today": {
+    "goalRate": 0,
+    "supportRate": null,
+    "didNothing": 0,
+    "navigated": 0.6666666666666666,
+    "vsAll": {
+     "navigated": 2.7608763693270735,
+     "didNothing": 0
+    },
+    "topClicks": [
+     {
+      "click": "/tsc/cms/life-out-here/garden-home-land/fencing/how-to-set-fence-posts-in-concrete-and-gravel",
+      "link": true,
+      "share": 0.3333333333333333,
+      "bundles": 2
+     },
+     {
+      "click": "/tsc/product/purina-smart-edge-horse-food-50-lb-bag-1585019",
+      "link": true,
+      "share": 0.16666666666666666,
+      "bundles": 1
+     },
+     {
+      "click": "dialog .MuiInputBase-input",
+      "link": false,
+      "share": 0.16666666666666666,
+      "bundles": 1
+     },
+     {
+      "click": "#teaser-1aa206abdf .cmp-teaser__title",
+      "link": false,
+      "share": 0.16666666666666666,
+      "bundles": 1
+     },
+     {
+      "click": "/tsc/cms/hawaii/_jcr_content/root/container/container_1565120574/teaser_1162842178.coreimg.90.480.jpeg/1684873500893/20200317-tsc-fencing-hawaii.jpeg",
+      "link": true,
+      "share": 0.16666666666666666,
+      "bundles": 1
+     }
+    ]
+   },
+   "weeks": [
+    0,
+    200,
+    200,
+    200,
+    0
+   ],
+   "growth": null,
+   "standsOut": false
+  },
+  {
+   "id": "pet-family",
+   "label": "Rural Pet-Centered Family (browsed pet)",
+   "experience": "pet-family",
+   "signal": "memory",
+   "modelled": false,
+   "firstVisitAssumed": false,
+   "views": 30200,
+   "share": 0.011044026169222274,
+   "bundles": 302,
+   "lowSample": false,
+   "today": {
+    "goalRate": 0,
+    "supportRate": null,
+    "didNothing": 0,
+    "navigated": 0.9304635761589404,
+    "vsAll": {
+     "navigated": 3.8533423499051707,
+     "didNothing": 0
+    },
+    "topClicks": [
+     {
+      "click": "petvet.vippetcare.com/services-pricing",
+      "link": true,
+      "share": 0.23178807947019867,
+      "bundles": 70
+     },
+     {
+      "click": "petvet.vippetcare.com/services-pricing/service-packages",
+      "link": true,
+      "share": 0.16225165562913907,
+      "bundles": 49
+     },
+     {
+      "click": "/tsc/store-locator",
+      "link": true,
+      "share": 0.1423841059602649,
+      "bundles": 43
+     },
+     {
+      "click": "dialog button.MuiSvgIcon-root",
+      "link": false,
+      "share": 0.0695364238410596,
+      "bundles": 21
+     },
+     {
+      "click": "/tsc/catalog/christmas",
+      "link": true,
+      "share": 0.033112582781456956,
+      "bundles": 10
+     }
+    ]
+   },
+   "weeks": [
+    6700,
+    8000,
+    7100,
+    6000,
+    2400
+   ],
+   "growth": 0.8955223880597015,
+   "standsOut": true
+  },
+  {
+   "id": "property",
+   "label": "Self-Reliant Property Maintainer (browsed tools or storm prep)",
+   "experience": "property",
+   "signal": "memory",
+   "modelled": false,
+   "firstVisitAssumed": false,
+   "views": 2200,
+   "share": 0.0008045317076916888,
+   "bundles": 22,
+   "lowSample": true,
+   "today": {
+    "goalRate": 0.045454545454545456,
+    "supportRate": null,
+    "didNothing": 0,
+    "navigated": 0.5909090909090909,
+    "vsAll": {
+     "navigated": 2.4471404182671788,
+     "didNothing": 0
+    },
+    "topClicks": [
+     {
+      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW45-110226-TSC-LP-SelfReliance-HeroTile-Generator-D",
+      "link": true,
+      "share": 0.22727272727272727,
+      "bundles": 5
+     },
+     {
+      "click": "/tsc/services/propane-refill",
+      "link": true,
+      "share": 0.13636363636363635,
+      "bundles": 3
+     },
+     {
+      "click": "#container-e391271fff #google-map",
+      "link": false,
+      "share": 0.09090909090909091,
+      "bundles": 2
+     },
+     {
+      "click": "#heading6 button.btn",
+      "link": false,
+      "share": 0.09090909090909091,
+      "bundles": 2
+     },
+     {
+      "click": "dialog .MuiInputBase-input",
+      "link": false,
+      "share": 0.09090909090909091,
+      "bundles": 2
+     }
+    ]
+   },
+   "weeks": [
+    400,
+    300,
+    500,
+    800,
+    200
+   ],
+   "growth": null,
    "standsOut": false
   },
   {
@@ -1640,60 +3178,60 @@
    "signal": "memory",
    "modelled": true,
    "firstVisitAssumed": false,
-   "views": 9400,
-   "share": 0.0038411245505067014,
-   "bundles": 94,
-   "lowSample": false,
+   "views": 2900,
+   "share": 0.0010605190692299534,
+   "bundles": 29,
+   "lowSample": true,
    "today": {
     "goalRate": null,
     "supportRate": null,
     "didNothing": 0,
-    "navigated": 0.8191489361702128,
+    "navigated": 0.3793103448275862,
     "vsAll": {
-     "navigated": 3.2922011440232297,
+     "navigated": 1.5708434515136798,
      "didNothing": 0
     },
     "topClicks": [
      {
-      "click": "petvet.vippetcare.com/services-pricing",
+      "click": "/tsc/cms/gift-card/_jcr_content/root/container/container_1625851011/teaser_369032178_cop.coreimg.90.480.jpeg/1791580618782/090426-tsc-lp-giftcardholiday-tiles-balance.jpeg",
       "link": true,
-      "share": 0.23404255319148937,
-      "bundles": 22
+      "share": 0.20689655172413793,
+      "bundles": 6
+     },
+     {
+      "click": "/tsc/cms/black-friday-now",
+      "link": true,
+      "share": 0.20689655172413793,
+      "bundles": 6
+     },
+     {
+      "click": "void(0)",
+      "link": true,
+      "share": 0.1724137931034483,
+      "bundles": 5
+     },
+     {
+      "click": "media.tractorsupply.com/is/image/TractorSupplyCompany/FW39-092126-TSC-LP-HolidayGiftGuide-GiftsForKids-D1",
+      "link": true,
+      "share": 0.06896551724137931,
+      "bundles": 2
      },
      {
       "click": "dialog button.MuiSvgIcon-root",
       "link": false,
-      "share": 0.14893617021276595,
-      "bundles": 14
-     },
-     {
-      "click": "petvet.vippetcare.com/services-pricing/service-packages",
-      "link": true,
-      "share": 0.11702127659574468,
-      "bundles": 11
-     },
-     {
-      "click": "/tsc/store-locator",
-      "link": true,
-      "share": 0.10638297872340426,
-      "bundles": 10
-     },
-     {
-      "click": "dialog button",
-      "link": false,
-      "share": 0.05319148936170213,
-      "bundles": 5
+      "share": 0.06896551724137931,
+      "bundles": 2
      }
     ]
    },
    "weeks": [
-    2700,
-    2300,
-    1600,
-    1900,
-    900
+    500,
+    600,
+    600,
+    1100,
+    100
    ],
-   "growth": 0.7037037037037037,
+   "growth": null,
    "standsOut": false
   },
   {
@@ -1703,60 +3241,60 @@
    "signal": "device",
    "modelled": false,
    "firstVisitAssumed": true,
-   "views": 922700,
-   "share": 0.3770431513566525,
-   "bundles": 9227,
+   "views": 1098400,
+   "share": 0.40168073987661407,
+   "bundles": 10984,
    "lowSample": false,
    "today": {
-    "goalRate": 0.364690581987645,
+    "goalRate": 0.33211944646758923,
     "supportRate": null,
-    "didNothing": 0.2647664462989054,
-    "navigated": 0.364690581987645,
+    "didNothing": 0.2662964311726147,
+    "navigated": 0.33211944646758923,
     "vsAll": {
-     "navigated": 1.4657099560521674,
-     "didNothing": 0.6318865295325543
+     "navigated": 1.3754110973195326,
+     "didNothing": 0.7104988330625687
     },
     "topClicks": [
      {
+      "click": "#tsc-react-header-mobile .MuiInputBase-input",
+      "link": false,
+      "share": 0.05143845593590678,
+      "bundles": 565
+     },
+     {
       "click": "citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action",
       "link": true,
-      "share": 0.07109569740977566,
-      "bundles": 656
-     },
-     {
-      "click": "petvet.vippetcare.com/services-pricing",
-      "link": true,
-      "share": 0.05418879375745096,
-      "bundles": 500
-     },
-     {
-      "click": "#tsc-react-header-mobile .MuiBox-root",
-      "link": false,
-      "share": 0.05397203858242115,
-      "bundles": 498
+      "share": 0.0506190823015295,
+      "bundles": 556
      },
      {
       "click": "dialog button.MuiSvgIcon-root",
       "link": false,
-      "share": 0.041400238430692536,
-      "bundles": 382
+      "share": 0.04661325564457393,
+      "bundles": 512
      },
      {
-      "click": "#tsc-react-header-mobile .MuiInputBase-input",
+      "click": "#tsc-react-header-mobile .MuiBox-root",
       "link": false,
-      "share": 0.0393410642679094,
-      "bundles": 363
+      "share": 0.04643117261471231,
+      "bundles": 510
+     },
+     {
+      "click": "petvet.vippetcare.com/services-pricing",
+      "link": true,
+      "share": 0.045520757465404224,
+      "bundles": 500
      }
     ]
    },
    "weeks": [
-    194200,
-    211500,
-    241500,
-    217700,
-    57800
+    252500,
+    242800,
+    255600,
+    289900,
+    57600
    ],
-   "growth": 1.1210092687950566,
+   "growth": 1.148118811881188,
    "standsOut": false
   },
   {
@@ -1766,325 +3304,130 @@
    "signal": "none",
    "modelled": false,
    "firstVisitAssumed": false,
-   "views": 833400,
-   "share": 0.3405524681268388,
-   "bundles": 8334,
+   "views": 825810,
+   "share": 0.3019956043313062,
+   "bundles": 8259,
    "lowSample": false,
    "today": {
-    "goalRate": 0.12047036237101032,
+    "goalRate": 0.1198692335633854,
     "supportRate": null,
-    "didNothing": 0.7133429325653947,
-    "navigated": 0.05903527717782577,
+    "didNothing": 0.626173090662501,
+    "navigated": 0.04153497777939236,
     "vsAll": {
-     "navigated": 0.23726577485560063,
-     "didNothing": 1.7024505798459468
+     "navigated": 0.17200940797747416,
+     "didNothing": 1.67067672762954
     },
     "topClicks": [
      {
       "click": "dialog .MuiInputBase-input",
       "link": false,
-      "share": 0.019318454523638107,
-      "bundles": 161
+      "share": 0.024218645935505746,
+      "bundles": 200
      },
      {
       "click": "dialog button.MuiButtonBase-root",
       "link": false,
-      "share": 0.01079913606911447,
-      "bundles": 90
-     },
-     {
-      "click": "petvet.vippetcare.com/services-pricing",
-      "link": true,
-      "share": 0.00755939524838013,
-      "bundles": 63
-     },
-     {
-      "click": "petvet.vippetcare.com/services-pricing/service-packages",
-      "link": true,
-      "share": 0.006839452843772498,
-      "bundles": 57
+      "share": 0.011019483900655115,
+      "bundles": 91
      },
      {
       "click": "dialog button.MuiSvgIcon-root",
       "link": false,
-      "share": 0.006239500839932805,
-      "bundles": 52
+      "share": 0.006902314091619137,
+      "bundles": 57
+     },
+     {
+      "click": "/tsc/cms/digital-flyer",
+      "link": true,
+      "share": 0.006902314091619137,
+      "bundles": 57
+     },
+     {
+      "click": "undefined",
+      "link": false,
+      "share": 0.00666012763226408,
+      "bundles": 55
      }
     ]
    },
    "weeks": [
-    205700,
-    180400,
-    213800,
-    205200,
-    28300
+    204610,
+    177700,
+    196800,
+    185100,
+    61600
    ],
-   "growth": 0.997569275644142,
+   "growth": 0.9046478666731831,
    "standsOut": false
   }
  ],
  "secondOrder": {
   "scope": "site",
-  "start": "2026-10-21T23:00:01.012Z",
-  "end": "2026-11-20T21:00:22.541Z",
+  "start": "2026-11-02T21:00:01.171Z",
+  "end": "2026-12-02T20:00:17.404Z",
   "weeks": 4,
-  "from": "/tsc/cms/credit",
-  "arrivals": 2900,
-  "bundles": 29,
+  "from": "/tsc/cms/gift-card",
+  "arrivals": 300,
+  "bundles": 3,
   "first": [
    {
-    "path": "/tsc/cms/app",
-    "views": 1500,
-    "bundles": 15,
-    "share": 0.5172413793103449,
+    "path": "/tsc/cms/credit",
+    "views": 300,
+    "bundles": 3,
+    "share": 1,
     "lowSample": true,
-    "onward": 0.13333333333333333,
+    "onward": 0.6666666666666666,
     "next": [
      {
       "key": "/AccountDashboardView",
       "views": 100,
       "bundles": 1,
-      "share": 0.06666666666666667,
+      "share": 0.3333333333333333,
       "lowSample": true
      },
      {
-      "key": "/tsc/cms/credit",
+      "key": "/tsc/cms/gift-card",
       "views": 100,
       "bundles": 1,
-      "share": 0.06666666666666667,
+      "share": 0.3333333333333333,
       "lowSample": true
      }
     ],
-    "viewsAll": 24300,
+    "viewsAll": 371200,
     "nextAll": [
-     {
-      "key": "/tsc/cms/credit",
-      "views": 1100,
-      "bundles": 11,
-      "share": 0.04526748971193416,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/cms/buy-online-pick-up-in-store",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.00411522633744856,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/services/propane-refill-SanAngelo-TX-76903-2556",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.00411522633744856,
-      "lowSample": true
-     }
-    ]
-   },
-   {
-    "path": "/tsc/cms/neighbors-club",
-    "views": 500,
-    "bundles": 5,
-    "share": 0.1724137931034483,
-    "lowSample": true,
-    "onward": 0.4,
-    "next": [
-     {
-      "key": "/tsc/cms/neighbors-club-faq",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.2,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/auth",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.2,
-      "lowSample": true
-     }
-    ],
-    "viewsAll": 52900,
-    "nextAll": [
-     {
-      "key": "/tsc/cms/hometownheroes",
-      "views": 800,
-      "bundles": 8,
-      "share": 0.015122873345935728,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/cms/credit",
-      "views": 500,
-      "bundles": 5,
-      "share": 0.00945179584120983,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/cms/neighbors-club-terms-and-conditions",
-      "views": 200,
-      "bundles": 2,
-      "share": 0.003780718336483932,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/cms/policies-information/customer-solutions/tax-exemption",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.001890359168241966,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/services/pet-wash",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.001890359168241966,
-      "lowSample": true
-     }
-    ]
-   },
-   {
-    "path": "/tsc/services",
-    "views": 400,
-    "bundles": 4,
-    "share": 0.13793103448275862,
-    "lowSample": true,
-    "onward": 0.75,
-    "next": [
-     {
-      "key": "/tsc/cms/credit",
-      "views": 200,
-      "bundles": 2,
-      "share": 0.5,
-      "lowSample": true
-     },
-     {
-      "key": "/",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.25,
-      "lowSample": true
-     }
-    ],
-    "viewsAll": 9600,
-    "nextAll": [
-     {
-      "key": "/tsc/cms/credit",
-      "views": 700,
-      "bundles": 7,
-      "share": 0.07291666666666667,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/services/trailer-rental",
-      "views": 700,
-      "bundles": 7,
-      "share": 0.07291666666666667,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/services/petvet",
-      "views": 600,
-      "bundles": 6,
-      "share": 0.0625,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/services/pet-wash",
-      "views": 400,
-      "bundles": 4,
-      "share": 0.041666666666666664,
-      "lowSample": true
-     },
-     {
-      "key": "/tsc/services/same-day-delivery",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.010416666666666666,
-      "lowSample": true
-     }
-    ]
-   },
-   {
-    "path": "/tsc/cms/neighbors-club-terms-and-conditions",
-    "views": 200,
-    "bundles": 2,
-    "share": 0.06896551724137931,
-    "lowSample": true,
-    "onward": 0,
-    "next": [],
-    "viewsAll": 12300,
-    "nextAll": []
-   },
-   {
-    "path": "/tsc/services/pet-wash",
-    "views": 200,
-    "bundles": 2,
-    "share": 0.06896551724137931,
-    "lowSample": true,
-    "onward": 0.5,
-    "next": [
      {
       "key": "/tsc/cms/app",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.5,
-      "lowSample": true
-     }
-    ],
-    "viewsAll": 110200,
-    "nextAll": [
-     {
-      "key": "/tsc/services/petvet",
-      "views": 400,
-      "bundles": 4,
-      "share": 0.003629764065335753,
+      "views": 1300,
+      "bundles": 13,
+      "share": 0.003502155172413793,
       "lowSample": true
      },
      {
-      "key": "/tsc/cms/credit",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.0009074410163339383,
+      "key": "/tsc/cms/neighbors-club",
+      "views": 200,
+      "bundles": 2,
+      "share": 0.0005387931034482759,
       "lowSample": true
      },
      {
       "key": "/tsc/services",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.0009074410163339383,
+      "views": 200,
+      "bundles": 2,
+      "share": 0.0005387931034482759,
       "lowSample": true
      },
      {
-      "key": "/tsc/services/grooming-at-petsense",
+      "key": "/tsc/services/pet-wash",
       "views": 100,
       "bundles": 1,
-      "share": 0.0009074410163339383,
+      "share": 0.00026939655172413793,
       "lowSample": true
      },
      {
-      "key": "/tsc/cms/policies-information/customer-solutions/tax-exemption",
+      "key": "/tsc/cms/neighbors-club-terms-and-conditions",
       "views": 100,
       "bundles": 1,
-      "share": 0.0009074410163339383,
-      "lowSample": true
-     }
-    ]
-   },
-   {
-    "path": "/tsc/cms/gift-card",
-    "views": 100,
-    "bundles": 1,
-    "share": 0.034482758620689655,
-    "lowSample": true,
-    "onward": 0,
-    "next": [],
-    "viewsAll": 162000,
-    "nextAll": [
-     {
-      "key": "/tsc/cms/credit",
-      "views": 100,
-      "bundles": 1,
-      "share": 0.0006172839506172839,
+      "share": 0.00026939655172413793,
       "lowSample": true
      }
     ]
@@ -2093,168 +3436,49 @@
   "byDevice": {
    "mobile": [
     {
-     "path": "/tsc/cms/app",
-     "views": 900,
-     "bundles": 9,
-     "share": 0.42857142857142855,
+     "path": "/tsc/cms/credit",
+     "views": 200,
+     "bundles": 2,
+     "share": 1,
      "lowSample": true,
-     "onward": 0.1111111111111111,
+     "onward": 1,
      "next": [
       {
-       "key": "/tsc/cms/credit",
+       "key": "/AccountDashboardView",
        "views": 100,
        "bundles": 1,
-       "share": 0.1111111111111111,
-       "lowSample": true
-      }
-     ],
-     "viewsAll": 19300,
-     "nextAll": [
-      {
-       "key": "/tsc/cms/credit",
-       "views": 900,
-       "bundles": 9,
-       "share": 0.046632124352331605,
-       "lowSample": true
-      },
-      {
-       "key": "/tsc/services/propane-refill-SanAngelo-TX-76903-2556",
-       "views": 100,
-       "bundles": 1,
-       "share": 0.0051813471502590676,
-       "lowSample": true
-      }
-     ]
-    },
-    {
-     "path": "/tsc/services",
-     "views": 400,
-     "bundles": 4,
-     "share": 0.19047619047619047,
-     "lowSample": true,
-     "onward": 0.75,
-     "next": [
-      {
-       "key": "/tsc/cms/credit",
-       "views": 200,
-       "bundles": 2,
        "share": 0.5,
        "lowSample": true
       },
       {
-       "key": "/",
+       "key": "/tsc/cms/gift-card",
        "views": 100,
        "bundles": 1,
-       "share": 0.25,
+       "share": 0.5,
        "lowSample": true
       }
      ],
-     "viewsAll": 8100,
+     "viewsAll": 226500,
      "nextAll": [
       {
-       "key": "/tsc/cms/credit",
-       "views": 600,
-       "bundles": 6,
-       "share": 0.07407407407407407,
+       "key": "/tsc/cms/app",
+       "views": 700,
+       "bundles": 7,
+       "share": 0.0030905077262693157,
        "lowSample": true
       },
       {
-       "key": "/tsc/services/trailer-rental",
-       "views": 600,
-       "bundles": 6,
-       "share": 0.07407407407407407,
+       "key": "/tsc/services",
+       "views": 100,
+       "bundles": 1,
+       "share": 0.0004415011037527594,
        "lowSample": true
       },
       {
        "key": "/tsc/services/pet-wash",
-       "views": 400,
-       "bundles": 4,
-       "share": 0.04938271604938271,
-       "lowSample": true
-      }
-     ]
-    },
-    {
-     "path": "/tsc/cms/neighbors-club",
-     "views": 300,
-     "bundles": 3,
-     "share": 0.14285714285714285,
-     "lowSample": true,
-     "onward": 0,
-     "next": [],
-     "viewsAll": 38900,
-     "nextAll": [
-      {
-       "key": "/tsc/cms/hometownheroes",
-       "views": 700,
-       "bundles": 7,
-       "share": 0.017994858611825194,
-       "lowSample": true
-      },
-      {
-       "key": "/tsc/cms/credit",
-       "views": 500,
-       "bundles": 5,
-       "share": 0.012853470437017995,
-       "lowSample": true
-      },
-      {
-       "key": "/tsc/cms/policies-information/customer-solutions/tax-exemption",
        "views": 100,
        "bundles": 1,
-       "share": 0.002570694087403599,
-       "lowSample": true
-      }
-     ]
-    },
-    {
-     "path": "/tsc/cms/neighbors-club-terms-and-conditions",
-     "views": 200,
-     "bundles": 2,
-     "share": 0.09523809523809523,
-     "lowSample": true,
-     "onward": 0,
-     "next": [],
-     "viewsAll": 8900,
-     "nextAll": []
-    },
-    {
-     "path": "/tsc/services/pet-wash",
-     "views": 200,
-     "bundles": 2,
-     "share": 0.09523809523809523,
-     "lowSample": true,
-     "onward": 0.5,
-     "next": [
-      {
-       "key": "/tsc/cms/app",
-       "views": 100,
-       "bundles": 1,
-       "share": 0.5,
-       "lowSample": true
-      }
-     ],
-     "viewsAll": 100800,
-     "nextAll": [
-      {
-       "key": "/tsc/services/petvet",
-       "views": 400,
-       "bundles": 4,
-       "share": 0.003968253968253968,
-       "lowSample": true
-      },
-      {
-       "key": "/tsc/cms/credit",
-       "views": 100,
-       "bundles": 1,
-       "share": 0.000992063492063492,
-       "lowSample": true
-      },
-      {
-       "key": "/tsc/services/grooming-at-petsense",
-       "views": 100,
-       "bundles": 1,
-       "share": 0.000992063492063492,
+       "share": 0.0004415011037527594,
        "lowSample": true
       }
      ]
@@ -2262,76 +3486,34 @@
    ],
    "desktop": [
     {
-     "path": "/tsc/cms/app",
-     "views": 600,
-     "bundles": 6,
-     "share": 0.75,
+     "path": "/tsc/cms/credit",
+     "views": 100,
+     "bundles": 1,
+     "share": 1,
      "lowSample": true,
-     "onward": 0.16666666666666666,
-     "next": [
-      {
-       "key": "/AccountDashboardView",
-       "views": 100,
-       "bundles": 1,
-       "share": 0.16666666666666666,
-       "lowSample": true
-      }
-     ],
-     "viewsAll": 5000,
+     "onward": 0,
+     "next": [],
+     "viewsAll": 144700,
      "nextAll": [
       {
-       "key": "/tsc/cms/credit",
-       "views": 200,
-       "bundles": 2,
-       "share": 0.04,
+       "key": "/tsc/cms/app",
+       "views": 600,
+       "bundles": 6,
+       "share": 0.00414651002073255,
        "lowSample": true
       },
       {
-       "key": "/tsc/cms/buy-online-pick-up-in-store",
+       "key": "/tsc/cms/neighbors-club",
        "views": 100,
        "bundles": 1,
-       "share": 0.02,
-       "lowSample": true
-      }
-     ]
-    },
-    {
-     "path": "/tsc/cms/neighbors-club",
-     "views": 200,
-     "bundles": 2,
-     "share": 0.25,
-     "lowSample": true,
-     "onward": 1,
-     "next": [
-      {
-       "key": "/tsc/cms/neighbors-club-faq",
-       "views": 100,
-       "bundles": 1,
-       "share": 0.5,
+       "share": 0.000691085003455425,
        "lowSample": true
       },
       {
-       "key": "/tsc/auth",
+       "key": "/tsc/services",
        "views": 100,
        "bundles": 1,
-       "share": 0.5,
-       "lowSample": true
-      }
-     ],
-     "viewsAll": 14000,
-     "nextAll": [
-      {
-       "key": "/tsc/cms/hometownheroes",
-       "views": 100,
-       "bundles": 1,
-       "share": 0.007142857142857143,
-       "lowSample": true
-      },
-      {
-       "key": "/tsc/cms/neighbors-club-terms-and-conditions",
-       "views": 100,
-       "bundles": 1,
-       "share": 0.007142857142857143,
+       "share": 0.000691085003455425,
        "lowSample": true
       }
      ]
@@ -2345,7 +3527,7 @@
   },
   "assists": {
    "goalViews": 0,
-   "views": 522600,
+   "views": 561100,
    "rate": 0,
    "pages": []
   }
@@ -2354,130 +3536,148 @@
   {
    "id": "agent",
    "label": "Personal agent: plain facts",
-   "views": 100,
-   "share": 0.000040863027133050016
+   "views": 200,
+   "share": 0.00007313924615378989
   },
   {
    "id": "paid-search",
    "label": "Paid search: answer the ad",
-   "views": 379800,
-   "share": 0.15519777705132395
+   "views": 512100,
+   "share": 0.18727303977677903
   },
   {
    "id": "email",
    "label": "Email: continue the offer",
-   "views": 79300,
-   "share": 0.032404380516508666
+   "views": 74000,
+   "share": 0.02706152107690226
   },
   {
    "id": "social",
    "label": "Social: inspiration",
-   "views": 91600,
-   "share": 0.037430532853873814
+   "views": 66800,
+   "share": 0.024428508215365824
   },
   {
    "id": "weather",
    "label": "Weather-driven: get ready",
-   "views": 11400,
-   "share": 0.004658385093167702
+   "views": 10400,
+   "share": 0.0038032407999970745
   },
   {
    "id": "member",
    "label": "Neighbor's Club member",
-   "views": 34000,
-   "share": 0.013893429225237005
+   "views": 30500,
+   "share": 0.01115373503845296
   },
   {
    "id": "cardholder",
    "label": "TSC cardmember: the card first",
-   "views": 85500,
-   "share": 0.03493788819875776
+   "views": 79900,
+   "share": 0.02921912883843906
+  },
+  {
+   "id": "homesteader",
+   "label": "Backyard Homesteader: persona",
+   "views": 500,
+   "share": 0.00018284811538447473
+  },
+  {
+   "id": "ranch",
+   "label": "Small Ranch Operator: persona",
+   "views": 600,
+   "share": 0.00021941773846136968
+  },
+  {
+   "id": "pet-family",
+   "label": "Pet-Centered Family: persona",
+   "views": 30200,
+   "share": 0.011044026169222274
+  },
+  {
+   "id": "property",
+   "label": "Property Maintainer: persona",
+   "views": 2200,
+   "share": 0.0008045317076916888
   },
   {
    "id": "returning",
    "label": "Returning visitor",
-   "views": 9400,
-   "share": 0.0038411245505067014
+   "views": 2900,
+   "share": 0.0010605190692299534
   },
   {
    "id": "mobile",
    "label": "Mobile: quick tasks",
-   "views": 922700,
-   "share": 0.3770431513566525
+   "views": 1098400,
+   "share": 0.40168073987661407
   },
   {
    "id": "default",
    "label": "Original homepage",
-   "views": 833400,
-   "share": 0.3405524681268388
+   "views": 825810,
+   "share": 0.3019956043313062
   }
  ],
  "today": {
-  "didNothing": 0.4190094802222949,
-  "navigated": 0.24881497221314156,
+  "didNothing": 0.3748020669150963,
+  "navigated": 0.24146922117673733,
   "topClicks": [
-   {
-    "click": "citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action",
-    "link": true,
-    "share": 0.04233409610983982,
-    "bundles": 1036
-   },
    {
     "click": "dialog button.MuiSvgIcon-root",
     "link": false,
-    "share": 0.03653154625694671,
-    "bundles": 894
+    "share": 0.04209163616150608,
+    "bundles": 1151
    },
    {
-    "click": "petvet.vippetcare.com/services-pricing",
+    "click": "citiretailservices.citibankonline.com/RSnextgen/svc/launch/index.action",
     "link": true,
-    "share": 0.032159202353710364,
-    "bundles": 787
+    "share": 0.03331492662305129,
+    "bundles": 911
    },
    {
     "click": "#tsc-react-header-mobile .MuiInputBase-input",
     "link": false,
-    "share": 0.02431350114416476,
-    "bundles": 595
+    "share": 0.03104760999228381,
+    "bundles": 849
+   },
+   {
+    "click": "petvet.vippetcare.com/services-pricing",
+    "link": true,
+    "share": 0.027390647684594316,
+    "bundles": 749
    },
    {
     "click": "#tsc-react-header-mobile .MuiBox-root",
     "link": false,
-    "share": 0.02410918600849951,
-    "bundles": 590
+    "share": 0.022856014423059342,
+    "bundles": 625
    }
   ],
   "weeks": [
-   514600,
-   549200,
-   648000,
-   598600,
-   136800
+   658810,
+   604600,
+   653200,
+   658000,
+   159900
   ],
   "devices": [
    {
     "key": "mobile",
-    "views": 1431400,
-    "bundles": 14314,
-    "share": 0.5849133703824779
+    "views": 1699400,
+    "bundles": 16994,
+    "share": 0.6214641745687527
    },
    {
     "key": "desktop",
-    "views": 1015300,
-    "bundles": 10153,
-    "share": 0.4148823144818568
-   },
-   {
-    "key": "undefined",
-    "views": 400,
-    "bundles": 4,
-    "share": 0.00016345210853220007
+    "views": 1034910,
+    "bundles": 10350,
+    "share": 0.3784626861850935
    },
    {
     "key": "bot",
-    "views": 100,
-    "bundles": 1,
-    "share": 0.000040863027133050016
+    "views": 200,
+    "bundles": 2,
+    "share": 0.00007313924615378989
    }
   ]
  }
