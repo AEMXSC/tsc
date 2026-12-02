@@ -138,6 +138,8 @@ a.button.secondary {
 
 /* sections */
 main {
+  max-width: 1440px; /* DESIGN.json containerMaxWidth: wide screens keep the source's 1440 layout, centred */
+  margin: 0 auto;
   padding: 0 var(--gutter);
 }
 
