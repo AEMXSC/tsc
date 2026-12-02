@@ -19,7 +19,9 @@ import {
 } from './aem.js';
 import { runExperimentation, runExperimentationLazy } from './experiment-loader.js';
 import cohortRules from './cohort-rules.js';
-import { runCohorts, rememberVisit, watchSignIn } from './cohorts.js';
+import {
+  runCohorts, runsCohorts, browserSignals, lookupAgent, rememberVisit, watchSignIn,
+} from './cohorts.js';
 import { previewForce, listenForPicks } from './cohort-preview.js';
 
 import { applySectionBackgroundDecorations, decorateNestedSections } from './feature-flags/sections.js';
@@ -451,7 +453,12 @@ async function loadEager(doc) {
     decorateMain(main);
     // after decoration (sections carry their metadata), before the first section shows
     const force = previewForce();
-    const cohort = runCohorts(main, cohortRules, { sampleRUM, getMetadata, force });
+    // an agent the CDN can't name (see lookupAgent) is an agent first, not a bot
+    const agent = !force && runsCohorts(cohortRules, getMetadata) ? await lookupAgent(cohortRules) : '';
+    const signals = agent ? { ...browserSignals(cohortRules), agent, bot: false } : undefined;
+    const cohort = runCohorts(main, cohortRules, {
+      sampleRUM, getMetadata, force, signals,
+    });
     if (cohort) listenForPicks(force?.id || 'default');
     document.body.classList.add('appear');
     await loadSection(main.querySelector('.section'), waitForFirstImage);

@@ -9,6 +9,10 @@ export default {
   experiment: 'homepage-cohorts',
   pocPath: '/new',
 
+  // Meta Muse doesn't sign its page loads: the agent front door Worker names it from its network.
+  // Asked only by Linux desktop Chrome (how Muse browses), at most 800 ms (cohorts.js lookupAgent).
+  agentLookup: { url: 'https://agent-front-door-tsc.compass-xsc.workers.dev/__agent', ua: 'X11; Linux x86_64', timeoutMs: 800 },
+
   intents: [
     ['poultry', 'chick|poultry|coop|layer'],
     ['pet', 'pet|dog|cat|vet|vaccin|petvet'],

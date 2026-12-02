@@ -341,6 +341,29 @@ function agentHint() {
 }
 
 /**
+ * Personal agents that don't sign their page loads (Meta Muse browses as Linux desktop Chrome)
+ * can't be seen from the page. rules.agentLookup = { url, ua, timeoutMs }: a URL that answers
+ * {"agent": "<name>" | null} from the request's network (the agent front door Worker). Asked only
+ * by browsers matching `ua`, only when the CDN passed no hint, for at most `timeoutMs`.
+ * @returns an agent name the engine knows, or ''
+ */
+export async function lookupAgent(rules) {
+  const cfg = rules.agentLookup;
+  const ua = navigator.userAgent;
+  if (!cfg?.url || agentHint() || !new RegExp(cfg.ua || '$^').test(ua) || /Android/i.test(ua)) return '';
+  try {
+    const res = await fetch(cfg.url, {
+      credentials: 'omit', cache: 'no-store', signal: AbortSignal.timeout(cfg.timeoutMs || 800),
+    });
+    if (!res.ok) return '';
+    const { agent } = await res.json();
+    return SIGNALS.agents.includes(agent) ? agent : '';
+  } catch (e) {
+    return ''; // slow, blocked or offline: decide without it
+  }
+}
+
+/**
  * Signals for a URL, a referrer and a memory: the engine's whole view of a visitor.
  * Demo/simulation overrides in the URL: `ref` stands in for the referrer (a host or a full
  * referrer), `agent=<name>` for a personal AI agent, `consent=<state>` for a cookie decision
