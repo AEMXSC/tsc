@@ -12,7 +12,7 @@
  */
 import {
   JOBS, CHOICES, CHOICE_LABEL, choiceOf, filtered, counts, compact, change,
-  choicesDoc, shortPage, draftPrompt, sourceTarget, planOf, planPrompt, sortBy, logScale,
+  choicesDoc, shortPage, draftPrompt, sourceTarget, planOf, planPrompt, sortBy, logScale, ratioText,
   GOALS, goalLabel, byGoal,
 } from './model.js';
 
@@ -76,6 +76,12 @@ const LABELS = {
 };
 const word = (k) => state.data.meta.labels?.[k] || LABELS[k];
 const peerName = (p) => p.name || p.best || '';
+const byLeader = () => state.data.meta.jobBy === 'leader';
+// where the theme stands, in the words of the job rule
+const standingText = (t) => (byLeader() && t.standing.ratio != null
+  ? `${ratioText(t.standing.ratio)} against ${t.standing.leader?.name || 'the leader'}`
+  : `${t.standing.share}% of answers`);
+const TIER = { priority: 'Priority', named: 'Named' };
 
 /* ---------- saving choices ---------- */
 
@@ -165,8 +171,21 @@ function header() {
 const W = 720;
 const H = 300;
 const M = {
-  l: 44, r: 12, t: 14, b: 38,
+  l: 62, r: 12, t: 14, b: 38,
 };
+const RATIO_FLOOR = 1 / 30;
+
+// a map label's width in viewBox units: .pt-label is 12px in the page's font (fallback ~6.5px a character)
+let measureCtx;
+function labelWidth(text) {
+  try {
+    measureCtx ||= document.createElement('canvas').getContext('2d');
+    measureCtx.font = `12px ${getComputedStyle(document.body).fontFamily}`;
+    return Math.ceil(measureCtx.measureText(text).width) + 2;
+  } catch {
+    return text.length * 6.5;
+  }
+}
 
 function tip(p) {
   const el = app.querySelector('.tip');
@@ -174,12 +193,13 @@ function tip(p) {
   if (!p) { el.hidden = true; return; }
   const svg = app.querySelector('.map');
   const k = svg.getBoundingClientRect().width / W;
-  el.replaceChildren(
+  el.replaceChildren(...[
     h('b', null, p.t.label),
     h('span', null, `${compact(p.t.potential.prompts)} prompts a month`),
-    h('span', null, `${p.t.standing.share}% of answers`),
+    h('span', null, standingText(p.t)),
     h('span', null, `${compact(p.t.potential.aiVisits)} AI visits`),
-  );
+    p.t.strategy.tier ? h('span', null, `Strategy: ${TIER[p.t.strategy.tier].toLowerCase()}`) : null,
+  ].filter(Boolean));
   el.style.left = `${p.px * k}px`;
   el.style.top = `${p.py * k}px`;
   el.hidden = false;
@@ -188,26 +208,44 @@ function tip(p) {
 function map(themes) {
   const prompts = themes.map((t) => t.potential.prompts);
   const x = logScale([Math.min(...prompts) * 0.8, Math.max(...prompts) * 1.25], [M.l, W - M.r]);
-  const yMax = Math.max(16, ...themes.map((t) => t.standing.share + 2));
-  const y = (v) => H - M.b - (v / yMax) * (H - M.t - M.b);
+  const leader = byLeader();
+  // by leader: up is the firm's mentions against the brand named most, on a log scale. Below
+  // 1 to 30 the scale stops (RATIO_FLOOR): one theme at 1 to 1,000 would otherwise squeeze every
+  // other theme into the top of the map. Those themes sit on the floor, marked "≤ 1 to 30".
+  const ratios = themes.map((t) => t.standing.ratio || 0.01);
+  const lowest = Math.min(...ratios);
+  const rMin = Math.max(RATIO_FLOOR, Math.min(0.08, lowest)) * 0.8;
+  const rMax = Math.max(2.5, ...ratios) * 1.25;
+  const yMax = leader ? rMax : Math.max(16, ...themes.map((t) => t.standing.share + 2));
+  const yLog = logScale([rMin, rMax], [H - M.b, M.t]);
+  const y = leader ? yLog : (v) => H - M.b - (v / yMax) * (H - M.t - M.b);
   const svg = s('svg', {
-    viewBox: `0 0 ${W} ${H}`, class: 'map', role: 'img', 'aria-label': 'Topics by prompts a month and share of answers',
+    viewBox: `0 0 ${W} ${H}`,
+    class: 'map',
+    role: 'img',
+    'aria-label': leader ? 'Topics by prompts a month and mentions against the brand named most' : 'Topics by prompts a month and share of answers',
   });
-  // zones by the job rule; a rule by rank has no share bands, the dots carry the job
-  const zones = state.data.meta.jobBy === 'rank' ? [] : [[10, yMax, 'Defend'], [5, 10, 'Win'], [0, 5, 'Claim']];
+  // zones by the job rule; a rule by rank has no bands, the dots carry the job
+  let zones = [[10, yMax, 'Defend'], [5, 10, 'Win'], [0, 5, 'Claim']];
+  if (state.data.meta.jobBy === 'rank') zones = [];
+  if (leader) zones = [[1, rMax, 'Defend'], [1 / 3, 1, 'Win'], [rMin, 1 / 3, 'Claim']];
   zones.forEach(([a, b, job]) => {
     svg.append(s('rect', {
       x: M.l, y: y(b), width: W - M.l - M.r, height: y(a) - y(b), class: `zone zone-${job.toLowerCase()}`,
     }));
     svg.append(s('text', { x: M.l + 8, y: y(b) + 16, class: 'zone-label' }, job));
   });
-  [0, 5, 10, 15].filter((v) => v <= yMax).forEach((v) => {
+  const ticks = leader
+    ? [[RATIO_FLOOR, lowest < RATIO_FLOOR ? '≤ 1 to 30' : '1 to 30'], [0.1, '1 to 10'], [1 / 3, '1 to 3'], [1, 'even'], [2, '2×']]
+      .filter(([v]) => v > rMin && v < rMax)
+    : [0, 5, 10, 15].filter((v) => v <= yMax).map((v) => [v, `${v}%`]);
+  ticks.forEach(([v, label]) => {
     svg.append(s('line', {
-      x1: M.l, x2: W - M.r, y1: y(v), y2: y(v), class: v ? 'grid' : 'axis',
+      x1: M.l, x2: W - M.r, y1: y(v), y2: y(v), class: v && !(leader && v === rMin) ? 'grid' : 'axis',
     }));
     svg.append(s('text', {
       x: M.l - 6, y: y(v) + 4, class: 'tick', 'text-anchor': 'end',
-    }, `${v}%`));
+    }, label));
   });
   [5e5, 1e6, 2e6, 5e6].forEach((v) => {
     const px = x(v);
@@ -222,45 +260,86 @@ function map(themes) {
   const mid = (M.t + H - M.b) / 2;
   svg.append(s('text', {
     x: 12, y: mid, class: 'axis-title', 'text-anchor': 'middle', transform: `rotate(-90 12 ${mid})`,
-  }, 'Share of answers'));
-  // points, then labels: each takes the first spot (right, left, above, below, then right-aligned
-  // above or below) that stays in the plot and clear of the dots and the labels already placed;
-  // about 6px a character at 12px
-  const pts = themes.map((t) => ({ t, px: x(t.potential.prompts), py: y(t.standing.share) }));
-  const boxes = pts.map((p) => [p.px - 8, p.py - 8, p.px + 8, p.py + 8]);
-  zones.forEach(([, b]) => boxes.push([M.l, y(b), M.l + 60, y(b) + 20]));
-  const hits = (b) => boxes.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+  }, leader ? 'Against the brand named most' : 'Share of answers'));
+  // points, then labels: each takes the first spot (right, left, above, below, the four corners)
+  // that stays in the plot and clear of every dot and the labels already placed; when none is
+  // clear, the spot that overlaps least. Dots are placed first, all of them, so a label never
+  // covers a dot placed after it. Labels are measured in the page's own font.
+  const pts = themes.map((t) => ({
+    t, px: x(t.potential.prompts), py: y(leader ? Math.max(t.standing.ratio || 0, RATIO_FLOOR) : t.standing.share),
+  }));
+  const dots = pts.map((p) => {
+    const r = p.t.strategy.tier ? 13 : 9; // the mark, and the strategy ring around it
+    return [p.px - r, p.py - r, p.px + r, p.py + r];
+  });
+  const placed = zones.map(([, b]) => [M.l, y(b), M.l + 60, y(b) + 20]);
+  const area = (b, list) => list.reduce((sum, o) => sum
+    + Math.max(0, Math.min(b[2], o[2]) - Math.max(b[0], o[0])) * Math.max(0, Math.min(b[3], o[3]) - Math.max(b[1], o[1])), 0);
+  // a label over a dot hides a topic; a label touching a label only crowds: weigh them apart
+  const cost = (b) => 20 * area(b, dots) + area(b, placed);
+  const fits = (b) => b[0] >= M.l && b[2] <= W - M.r && b[1] >= 0 && b[3] <= H - M.b;
   pts.forEach((p) => {
-    const w = p.t.label.length * 6;
+    const w = labelWidth(p.t.label);
+    const o = p.t.strategy.tier ? 16 : 12; // clear of the strategy ring
+    // [x, baseline, anchor]: beside the dot (level, then a line up or down), above, below, the
+    // corners, then a line further out; the box is the text's extent around its baseline
+    const spot = (lx, base, anchor) => {
+      const x0 = { start: lx, end: lx - w, middle: lx - w / 2 }[anchor];
+      return [lx, base, anchor, [x0, base - 12, x0 + w, base + 3]];
+    };
     const spots = [
-      [p.px + 12, p.py + 4, 'start', [p.px + 11, p.py - 8, p.px + 12 + w, p.py + 7]],
-      [p.px - 12, p.py + 4, 'end', [p.px - 12 - w, p.py - 8, p.px - 11, p.py + 7]],
-      [p.px, p.py - 13, 'middle', [p.px - w / 2, p.py - 25, p.px + w / 2, p.py - 10]],
-      [p.px, p.py + 22, 'middle', [p.px - w / 2, p.py + 10, p.px + w / 2, p.py + 25]],
-      [p.px + 8, p.py - 13, 'end', [p.px + 8 - w, p.py - 25, p.px + 8, p.py - 10]],
-      [p.px + 8, p.py + 22, 'end', [p.px + 8 - w, p.py + 10, p.px + 8, p.py + 25]],
-    ];
-    const fits = (b) => b[0] >= M.l && b[2] <= W - M.r && b[1] >= 0 && b[3] <= H - M.b;
-    p.label = spots.find(([, , , b]) => fits(b) && !hits(b))
-      || spots.find(([, , , b]) => fits(b)) || spots[0];
-    boxes.push(p.label[3]);
+      spot(p.px + o, p.py + 4, 'start'), spot(p.px - o, p.py + 4, 'end'),
+      spot(p.px, p.py - o - 2, 'middle'), spot(p.px, p.py + o + 11, 'middle'),
+      spot(p.px + o - 4, p.py - o - 2, 'start'), spot(p.px - o + 4, p.py - o - 2, 'end'),
+      spot(p.px + o - 4, p.py + o + 11, 'start'), spot(p.px - o + 4, p.py + o + 11, 'end'),
+      spot(p.px + o, p.py - 10, 'start'), spot(p.px - o, p.py - 10, 'end'),
+      spot(p.px + o, p.py + 18, 'start'), spot(p.px - o, p.py + 18, 'end'),
+      spot(p.px, p.py - o - 18, 'middle'), spot(p.px, p.py + o + 27, 'middle'),
+    ].filter(([, , , b]) => fits(b));
+    // the first clear spot, else the one that costs least (earlier wins a tie)
+    p.label = spots.reduce((best, sp) => (!best || cost(sp[3]) < cost(best[3]) ? sp : best), null)
+      || spot(p.px + o, p.py + 4, 'start');
+    const [b0, b1, b2, b3] = p.label[3];
+    placed.push([b0 - 2, b1 - 2, b2 + 2, b3 + 2]); // a gap between labels
   });
   pts.forEach((p) => {
     const choice = choiceOf(p.t, state.saved);
     const g = s('g', {
-      class: `pt job-${p.t.job.toLowerCase()} is-${choice}${state.selected === p.t.id ? ' sel' : ''}`,
+      class: `pt job-${p.t.job.toLowerCase()} is-${choice}${p.t.strategy.tier ? ` strat-${p.t.strategy.tier}` : ''}${state.selected === p.t.id ? ' sel' : ''}`,
       tabindex: 0,
       role: 'button',
       'aria-label': [
-        p.t.label, `${compact(p.t.potential.prompts)} prompts a month`, `${p.t.standing.share}% of answers`, p.t.job, CHOICE_LABEL[choice],
-      ].join(', '),
+        p.t.label, `${compact(p.t.potential.prompts)} prompts a month`, standingText(p.t), p.t.job, CHOICE_LABEL[choice],
+        p.t.strategy.tier ? `strategy: ${TIER[p.t.strategy.tier].toLowerCase()}` : null,
+      ].filter(Boolean).join(', '),
     });
     g.append(s('circle', {
       cx: p.px, cy: p.py, r: 14, class: 'hit',
     }));
+    // the firm's strategy as a ring: solid for a priority, dashed for named
+    if (p.t.strategy.tier) {
+      g.append(s('circle', {
+        cx: p.px, cy: p.py, r: 11, class: 'strat-ring',
+      }));
+    }
     g.append(s('circle', {
       cx: p.px, cy: p.py, r: 7, class: 'mark',
     }));
+    // a label pushed a line away from its dot gets a thin leader, so it reads as that dot's
+    const [b0, b1, b2, b3] = p.label[3];
+    const nx = Math.min(Math.max(p.px, b0), b2);
+    const ny = Math.min(Math.max(p.py, b1), b3);
+    const dist = Math.hypot(nx - p.px, ny - p.py);
+    const ring = p.t.strategy.tier ? 13 : 9;
+    if (dist > ring + 9) {
+      g.append(s('line', {
+        x1: p.px + ((nx - p.px) / dist) * ring,
+        y1: p.py + ((ny - p.py) / dist) * ring,
+        x2: nx - ((nx - p.px) / dist) * 2,
+        y2: ny - ((ny - p.py) / dist) * 2,
+        class: 'pt-leader',
+      }));
+    }
     g.append(s('text', {
       x: p.label[0], y: p.label[1], 'text-anchor': p.label[2], class: 'pt-label',
     }, p.t.label));
@@ -279,6 +358,8 @@ function map(themes) {
     h('span', 'key', h('i', 'k-focus'), 'Focus'),
     h('span', 'key', h('i', 'k-watch'), 'Watch'),
     h('span', 'key', h('i', 'k-skip'), 'Skip'),
+    themes.some((t) => t.strategy.tier === 'priority') ? h('span', 'key', h('i', 'k-priority'), 'Strategy priority') : null,
+    themes.some((t) => t.strategy.tier === 'named') ? h('span', 'key', h('i', 'k-named'), 'In the strategy') : null,
   );
   const tipEl = h('div', 'tip');
   tipEl.hidden = true;
@@ -287,7 +368,9 @@ function map(themes) {
     'card map-card',
     h('div', 'card-head', h('h2', null, 'Where the questions are, and how often the brand is named'), legend),
     h('div', 'map-wrap', svg, tipEl),
-    h('p', 'muted caption', 'Right is more demand; up is a larger share of the brand mentions in AI answers. Pick a topic to see its data and suggested changes.'),
+    h('p', 'muted caption', leader
+      ? 'Right is more demand; up is more mentions in AI answers against the brand named most (sources and platforms are not counted as that brand). Pick a topic to see its data and suggested changes.'
+      : 'Right is more demand; up is a larger share of the brand mentions in AI answers. Pick a topic to see its data and suggested changes.'),
   );
 }
 
@@ -330,21 +413,22 @@ function table(themes) {
     const name = btn('name', t.label, (ev) => { ev.stopPropagation(); select(t.id); });
     const bar = h('span', 'bar');
     bar.style.setProperty('--w', `${(100 * t.standing.share) / maxShare}%`);
-    tr.append(
-      h('td', 'topic', name, t.strategy.named ? h('span', 'tag', word('growth')) : null),
+    tr.append(...[
+      h('td', 'topic', name, t.strategy.named ? h('span', `tag${t.strategy.tier === 'priority' ? ' tag-priority' : ''}`, t.strategy.tier === 'priority' ? 'Priority' : word('growth')) : null),
       h('td', null, jobChip(t.job)),
       h('td', 'num', compact(t.potential.prompts)),
       h('td', null, h('div', 'share', h('span', 'num', `${t.standing.share}%`), bar)),
+      byLeader() ? Object.assign(h('td', 'num', ratioText(t.standing.ratio)), { title: t.standing.leader?.name || '' }) : null,
       h('td', 'num', t.standing.peer?.ratio ? `${t.standing.peer.ratio}×` : '–'),
       h('td', 'num', compact(t.potential.visits)),
       h('td', 'num', compact(t.potential.aiVisits)),
       h('td', 'decision', choiceControl(t)),
-    );
+    ].filter(Boolean));
     tbody.append(tr);
   });
   if (!rows.length) {
     const td = h('td', 'empty', 'No topics here.');
-    td.colSpan = 8;
+    td.colSpan = byLeader() ? 9 : 8;
     tbody.append(h('tr', null, td));
   }
   const thead = h('thead', null, h(
@@ -354,6 +438,7 @@ function table(themes) {
     th('Job'),
     th('Prompts a month', 'prompts', 'num'),
     th('Share of answers', 'share'),
+    byLeader() ? th('vs leader', 'leader', 'num') : null,
     th(`vs ${word('peer')}`, 'peer', 'num'),
     th('Site visits', 'visits', 'num'),
     th('AI visits', 'ai', 'num'),
@@ -386,13 +471,15 @@ function facts(t) {
       .map(([k, v]) => `${k} ${compact(v)}`)
       .join(' · ')),
     h('dt', null, 'In answers'),
-    h('dd', null, `${st.share}% of brand mentions${st.rank ? `, rank ${st.rank}` : ''}. Named most: ${(st.leaders || []).map(([n, c]) => `${n} ${compact(c)}`).join(', ')}.`),
+    h('dd', null, `${st.share}% of brand mentions${st.rank ? `, rank ${st.rank}` : ''}. Named most: ${(st.leaders || []).map(([n, c, kind]) => `${n} ${compact(c)}${kind === 'platform' ? ' (a platform)' : ''}`).join(', ')}.`),
+    st.leader ? h('dt', null, 'Leader') : null,
+    st.leader ? h('dd', null, `${st.leader.name}, ${compact(st.leader.mentions)} mentions: the brand is ${ratioText(st.ratio)}`) : null,
     h('dt', null, word('peers')),
     h('dd', null, st.peer?.ratio ? `${st.peer.ratio}× the ${word('peer')} (${peerName(st.peer)})` : '–'),
     st.tracked ? h('dt', null, 'Tracked') : null,
     st.tracked ? h('dd', null, st.tracked) : null,
     h('dt', null, 'Strategy'),
-    h('dd', null, strategy.text, strategy.source ? h('span', 'muted', ` · ${strategy.source}`) : null),
+    h('dd', null, strategy.tier ? h('b', null, `${TIER[strategy.tier]}. `) : null, strategy.text, strategy.source ? h('span', 'muted', ` · ${strategy.source}${strategy.page ? `, p. ${strategy.page}` : ''}`) : null),
   );
 }
 

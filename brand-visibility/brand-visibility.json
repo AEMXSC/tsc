@@ -1,13 +1,14 @@
 {
  "meta": {
   "brand": "Tractor Supply",
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-03",
   "window": "Optel 21 Oct to 20 Nov 2026 (AEM content pages); Brand Visibility prompt research (November) and brand queries (27 Nov 2026), US, all engines",
   "jobRule": {
-   "Defend": "Named in at least 1 of 10 brand mentions in the answer, or in the top 2. Keep what is cited working.",
-   "Win": "Named in 5 to 10% of mentions while someone else owns the answer. Take share from the leader.",
-   "Claim": "Under 5% of mentions. The answer is being written without the brand. Publish the page it needs."
+   "Defend": "Named at least as often as any other brand in the answers. Keep what is cited working.",
+   "Win": "Another brand is named more, and the brand has at least a third of its mentions: a race it is in. Take share from the leader.",
+   "Claim": "Under a third of the mentions of the brand named most: the answers are about others today. Publish the page they need."
   },
+  "jobBy": "leader",
   "goals": {
    "seen": {
     "label": "Be seen and preferred",
@@ -118,6 +119,11 @@
       8655
      ]
     ],
+    "leader": {
+     "name": "Chase",
+     "mentions": 8655
+    },
+    "ratio": 0.0008087810514153668,
     "peer": {
      "name": "Walmart",
      "mentions": 8629,
@@ -128,8 +134,10 @@
    },
    "strategy": {
     "named": false,
+    "tier": null,
     "text": "Not named as a growth area in public statements.",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "watch",
    "suggestions": [
@@ -203,6 +211,11 @@
       5152
      ]
     ],
+    "leader": {
+     "name": "Amazon",
+     "mentions": 6310
+    },
+    "ratio": 0.45340729001584784,
     "peer": {
      "name": "Amazon",
      "mentions": 6310,
@@ -213,8 +226,10 @@
    },
    "strategy": {
     "named": false,
+    "tier": null,
     "text": "Not named as a growth area in public statements.",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "watch",
    "suggestions": [
@@ -255,7 +270,7 @@
   {
    "id": "pet-health",
    "label": "Pet health and care",
-   "job": "Claim",
+   "job": "Win",
    "potential": {
     "prompts": 3784611,
     "promptsBefore": null,
@@ -288,6 +303,11 @@
       1236
      ]
     ],
+    "leader": {
+     "name": "Petco",
+     "mentions": 1681
+    },
+    "ratio": 0.4895895300416419,
     "peer": {
      "name": "Petco",
      "mentions": 1681,
@@ -298,8 +318,10 @@
    },
    "strategy": {
     "named": true,
+    "tier": "priority",
     "text": "Q3 2026 release (22 Oct 2026): CEO names 'value, pet, digital and convenience'; sales growth from the VIP Petcare acquisition; companion animal below average but improving. 10-K: Allivet bought 30 Dec 2024 for $135.0M",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "focus",
    "suggestions": [
@@ -336,7 +358,7 @@
   {
    "id": "garden",
    "label": "Garden and growing",
-   "job": "Claim",
+   "job": "Win",
    "potential": {
     "prompts": 2846031,
     "promptsBefore": null,
@@ -369,6 +391,11 @@
       1946
      ]
     ],
+    "leader": {
+     "name": "Lowe's",
+     "mentions": 2769
+    },
+    "ratio": 0.39544962080173346,
     "peer": {
      "name": "Lowe's",
      "mentions": 2769,
@@ -379,8 +406,10 @@
    },
    "strategy": {
     "named": false,
+    "tier": null,
     "text": "Not named as a growth area in public statements.",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "watch",
    "suggestions": [
@@ -450,6 +479,11 @@
       1290
      ]
     ],
+    "leader": {
+     "name": "AmeriGas",
+     "mentions": 2427
+    },
+    "ratio": 0.5315203955500618,
     "peer": {
      "name": "AmeriGas",
      "mentions": 2427,
@@ -460,8 +494,10 @@
    },
    "strategy": {
     "named": true,
+    "tier": "priority",
     "text": "FY2025 10-K: direct sales program for the 'Out Here' business-to-business market; Final Mile 'a key initiative for driving our direct sales business and our digital sales'; same day delivery on select products",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "focus",
    "suggestions": [
@@ -531,6 +567,11 @@
       1517
      ]
     ],
+    "leader": {
+     "name": "Cackle Hatchery",
+     "mentions": 1987
+    },
+    "ratio": 0.7629592350276799,
     "peer": {
      "name": "Cackle Hatchery",
      "mentions": 1987,
@@ -541,8 +582,10 @@
    },
    "strategy": {
     "named": false,
+    "tier": null,
     "text": "Not named as a growth area in public statements.",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "watch",
    "suggestions": [
@@ -616,6 +659,11 @@
       1069
      ]
     ],
+    "leader": {
+     "name": "Walmart",
+     "mentions": 1387
+    },
+    "ratio": 0.28118240807498196,
     "peer": {
      "name": "Walmart",
      "mentions": 1387,
@@ -626,8 +674,10 @@
    },
    "strategy": {
     "named": false,
+    "tier": null,
     "text": "Not named as a growth area in public statements.",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "watch",
    "suggestions": [
@@ -701,6 +751,11 @@
       2317
      ]
     ],
+    "leader": {
+     "name": "Walmart",
+     "mentions": 3824
+    },
+    "ratio": 0.0054916317991631795,
     "peer": {
      "name": "Walmart",
      "mentions": 3824,
@@ -711,8 +766,10 @@
    },
    "strategy": {
     "named": true,
+    "tier": "priority",
     "text": "FY2025 10-K: 'we use customer insights to strengthen engagement and personalize experiences across channels' (Neighbor's Club); growth strategy part 1 is 'personal, localized, and memorable customer engagements'",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "focus",
    "suggestions": [
@@ -753,7 +810,7 @@
   {
    "id": "outdoors",
    "label": "Hunting and outdoors",
-   "job": "Claim",
+   "job": "Win",
    "potential": {
     "prompts": 2107449,
     "promptsBefore": null,
@@ -786,6 +843,11 @@
       1195
      ]
     ],
+    "leader": {
+     "name": "Kuiu",
+     "mentions": 1430
+    },
+    "ratio": 0.45944055944055945,
     "peer": {
      "name": "Cabela's",
      "mentions": 1362,
@@ -796,8 +858,10 @@
    },
    "strategy": {
     "named": false,
+    "tier": null,
     "text": "Not named as a growth area in public statements.",
-    "source": null
+    "source": null,
+    "page": null
    },
    "focus": "watch",
    "suggestions": [
