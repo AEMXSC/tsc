@@ -93,9 +93,14 @@ header .header-categories > div {
 }
 
 @media (width >= 900px) {
+  /* wide screens: bars stay full-bleed, their contents line up with main's centred 1440 column */
+  header .nav-wrapper {
+    --header-gutter: calc((100% - 1440px) / 2);
+  }
+
   header .header-promo > div {
     gap: 0;
-    padding: 4px 36px;
+    padding: 4px max(36px, calc(var(--header-gutter) + 36px));
   }
 
   header .header-promo > div > p:first-child {
@@ -116,6 +121,7 @@ header .header-categories > div {
 
   header .header-masthead > div {
     height: 80px;
+    padding-inline: max(16px, calc(var(--header-gutter) + 16px));
   }
 
   header .header-masthead .icon-tsc-logo {
@@ -256,7 +262,7 @@ header .header-categories > div {
     position: relative;
     display: flex;
     height: 51px;
-    padding: 0 16px;
+    padding: 0 max(16px, calc(var(--header-gutter) + 16px));
     overflow: hidden;
     border-top: 1px solid var(--line);
     border-bottom: 2px solid var(--line);
@@ -264,6 +270,8 @@ header .header-categories > div {
 
   header .header-categories > div > ul {
     display: flex;
+    min-width: 0; /* clip at the column's edge, not the full-bleed bar's */
+    overflow: hidden;
     white-space: nowrap;
   }
 
@@ -281,7 +289,7 @@ header .header-categories > div {
   header .header-categories-more {
     position: absolute;
     top: 0;
-    right: 0;
+    right: max(0px, var(--header-gutter));
     height: 48px;
     padding: 0 15px 0 12px;
     border: 0;
