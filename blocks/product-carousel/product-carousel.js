@@ -113,12 +113,10 @@ export default async function decorate(block) {
   const head = headRow ? headRow.firstElementChild : null;
   if (head) head.className = 'product-carousel-head';
   const picks = rest.flatMap((r) => [...r.querySelectorAll('a')]).filter(isPick);
-  // the sheet: a row linking a .json, and the row after it naming the list
-  const sheetAt = rest.findIndex((r) => {
-    const a = r.querySelector('a');
-    return a && !isPick(a) && a.pathname.endsWith('.json');
-  });
-  const link = sheetAt >= 0 ? rest[sheetAt].querySelector('a') : null;
+  // the sheet: a row linking a .json (picked products may share its cell), and the row after it naming the list
+  const sheetLink = (r) => [...r.querySelectorAll('a')].find((a) => !isPick(a) && a.pathname.endsWith('.json'));
+  const sheetAt = rest.findIndex(sheetLink);
+  const link = sheetAt >= 0 ? sheetLink(rest[sheetAt]) : null;
   const nameRow = sheetAt >= 0 ? rest[sheetAt + 1] : null;
   const sheet = nameRow && !nameRow.querySelector('a') ? nameRow.textContent.trim() : '';
   rest.forEach((r) => r.remove());
