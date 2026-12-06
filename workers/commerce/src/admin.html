@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Commerce mock · prices and promotions</title>
+<style>
+  :root { --ink: #1b1b1b; --muted: #5c5c5c; --line: #dcdcdc; --go: #2c6e2f; --stop: #b3261e; --bg: #f4f4f1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  header { padding: 20px 16px 12px; background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 1; }
+  h1 { margin: 0 0 4px; font-size: 20px; }
+  h2 { font-size: 15px; margin: 24px 0 8px; }
+  p { margin: 0; }
+  .note { color: var(--muted); font-size: 13px; }
+  .bar { display: flex; gap: 10px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+  main { padding: 8px 16px 48px; max-width: 1100px; }
+  input, button { font: inherit; }
+  input[type=search] { flex: 1 1 240px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; }
+  button { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+  button.go { background: var(--go); border-color: var(--go); color: #fff; }
+  button.stop { color: var(--stop); }
+  :focus-visible { outline: 2px solid #1a5fb4; outline-offset: 2px; }
+  .wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  td input { width: 90px; padding: 5px 6px; border: 1px solid var(--line); border-radius: 6px; text-align: right; }
+  img { width: 40px; height: 40px; object-fit: contain; display: block; }
+  .part { color: var(--muted); font-size: 12px; font-family: ui-monospace, Menlo, monospace; }
+  .on { color: var(--go); font-weight: 600; }
+  .off { color: var(--stop); font-weight: 600; }
+  #status { position: fixed; bottom: 16px; left: 16px; right: 16px; margin: auto; max-width: 420px; background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 8px; }
+  #status:empty { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Prices and promotions</h1>
+  <p class="note">Demo control for the HCL Commerce mock (not HCL). A change shows wherever the site or the Commerce panel next reads the catalogue.</p>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Find a product" aria-label="Find a product">
+    <button class="stop" type="button" id="reset">Reset all changes</button>
+  </div>
+</header>
+<main>
+  <h2>Promotions</h2>
+  <div class="wrap"><table><thead><tr><th>Promotion</th><th>Products</th><th>Ends</th><th>State</th><th><span class="note">Action</span></th></tr></thead><tbody id="promos"></tbody></table></div>
+  <h2>Products</h2>
+  <div class="wrap"><table><thead><tr><th><span class="note">Image</span></th><th>Product</th><th>Now ($)</th><th>Was ($)</th><th><span class="note">Action</span></th></tr></thead><tbody id="rows"></tbody></table></div>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module">
+  const STORE = '10151';
+  const $ = (s) => document.querySelector(s);
+  const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+  const cell = (...kids) => { const td = el('td'); td.append(...kids); return td; };
+  const offer = (p) => p.price.find((x) => x.usage === 'Offer')?.value || '';
+  const list = (p) => p.price.find((x) => x.usage === 'Display')?.value || '';
+  let products = [];
+
+  function say(text) { $('#status').textContent = text; clearTimeout(say.t); say.t = setTimeout(() => { $('#status').textContent = ''; }, 3000); }
+  function key() {
+    let k = sessionStorage.getItem('commerce-admin-key');
+    if (!k) { k = window.prompt('Admin key') || ''; sessionStorage.setItem('commerce-admin-key', k); }
+    return k;
+  }
+  async function getJson(url) {
+    const r = await fetch(url, { cache: 'no-store' });
+    if (!r.ok) throw new Error(`${url}: ${r.status}`);
+    return r.json();
+  }
+  async function post(path, body, done) {
+    const r = await fetch(path, { method: 'POST', headers: { 'content-type': 'application/json', 'x-admin-key': key() }, body: JSON.stringify(body || {}) });
+    if (r.status === 401) { sessionStorage.removeItem('commerce-admin-key'); say('Wrong admin key. Try again.'); return; }
+    if (!r.ok) { const e = await r.json().catch(() => null); say(e?.errors?.[0]?.errorMessage || `Failed (${r.status})`); return; }
+    say(done); load();
+  }
+
+  function renderPromos(promos) {
+    const body = $('#promos'); body.replaceChildren();
+    promos.forEach((d) => {
+      const active = d.status === 'Active';
+      const name = el('td'); name.append(el('strong', d.promotionName), el('div', d.adminDescription, 'note'));
+      const b = el('button', active ? 'End promotion' : 'Restart', active ? 'stop' : 'go'); b.type = 'button';
+      b.onclick = () => post(`/admin/api/promotions/${d.promotionId}`, { status: active ? 'Inactive' : 'Active' },
+        active ? `${d.promotionName} ended everywhere` : `${d.promotionName} is running again`);
+      const tr = el('tr');
+      tr.append(name, el('td', String(d.catalogEntryPartNumbers.length)), el('td', new Date(d.endDate).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })),
+        el('td', active ? 'Running' : 'Ended', active ? 'on' : 'off'), cell(b));
+      body.append(tr);
+    });
+  }
+
+  function renderProducts() {
+    const q = $('#q').value.toLowerCase();
+    const body = $('#rows'); body.replaceChildren();
+    products.filter((p) => !q || `${p.manufacturer} ${p.name} ${p.partNumber}`.toLowerCase().includes(q)).forEach((p) => {
+      const img = el('img'); img.src = p.thumbnail; img.alt = ''; img.loading = 'lazy';
+      const name = el('td'); name.append(`${p.manufacturer} ${p.name}`, el('div', p.partNumber, 'part'));
+      const now = el('input'); now.value = offer(p); now.inputMode = 'decimal'; now.setAttribute('aria-label', `Now price, ${p.name}`);
+      const was = el('input'); was.value = list(p); was.placeholder = '—'; was.inputMode = 'decimal'; was.setAttribute('aria-label', `Was price, ${p.name}`);
+      const save = el('button', 'Save', 'go'); save.type = 'button';
+      save.onclick = () => post(`/admin/api/products/${p.partNumber}`, { offer: now.value, list: was.value }, `Saved ${p.name}`);
+      const tr = el('tr'); tr.append(cell(img), name, cell(now), cell(was), cell(save));
+      body.append(tr);
+    });
+  }
+
+  async function load() {
+    try {
+      const [r, d] = await Promise.all([
+        getJson(`/search/resources/api/v2/products?storeId=${STORE}&limit=500`),
+        getJson(`/wcs/resources/store/${STORE}/promotion`),
+      ]);
+      products = r.contents;
+      renderPromos(d.Promotion);
+      renderProducts();
+    } catch (e) {
+      say(`Couldn't read the catalogue: ${e.message}`);
+    }
+  }
+  $('#q').oninput = renderProducts;
+  $('#reset').onclick = () => post('/admin/api/reset', {}, 'All prices and promotions back to the seed');
+  load();
+</script>
+</body>
+</html>

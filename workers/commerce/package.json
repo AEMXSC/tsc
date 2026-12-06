@@ -1,0 +1,12 @@
+{
+  "name": "tsc-commerce",
+  "private": true,
+  "type": "module",
+  "description": "HCL Commerce API mock for the TSC demo (Cloudflare Worker).",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "seed": "node scripts/build-seed.mjs",
+    "test": "node --test test/"
+  }
+}

@@ -28,3 +28,7 @@ test-results/
 stardust/source/
 content/.deploy-*
 
+
+# commerce mock (workers/commerce)
+workers/commerce/.secrets/
+workers/commerce/.wrangler/

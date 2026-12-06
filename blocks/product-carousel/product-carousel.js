@@ -1,9 +1,11 @@
 /**
- * Product carousel. Rows: heading cell (<h2> + optional <p>s / tab <ul>) | link to a products sheet |
- * sheet name. Variants: "grid" (Top Sellers / Sale / Trending cards) and "compact" (Target-zone cards);
+ * Product carousel. Rows: heading cell (<h2> + optional <p>s / tab <ul>), then either
+ * - a link to a products sheet | sheet name (captured-state lists), or
+ * - one or more product-page links (tractorsupply.com/tsc/product/…), picked in the Commerce panel:
+ *   each renders from commerce with today's price, in the order authored.
+ * Variants: "grid" (Top Sellers / Sale / Trending cards) and "compact" (Target-zone cards);
  * "sale" and "trending" adjust the head. The heading cell's authored nodes are moved (EW1).
- * @ew-exempt product cards: rendered from the products sheet (captured-state commerce data, later
- *   Target / HCL recommendations), not authored text.
+ * @ew-exempt product cards: rendered from the products sheet or commerce, not authored text.
  * @param {Element} block The block element
  */
 
@@ -80,14 +82,40 @@ function compactCard(item) {
   return li;
 }
 
+/** A picked product commerce couldn't price: its authored link, so the card still leads somewhere. */
+function linkCard(a) {
+  const li = el('li', 'product-card');
+  const name = el('a', 'product-card-name', a.textContent.trim());
+  name.href = a.href;
+  li.append(name);
+  return li;
+}
+
+/** Cards for picked products, from commerce; the authored links when commerce can't be read. */
+async function renderPicked(block, row, picks, card) {
+  try {
+    const { loadCatalogue, slugOf, toCard } = await import('../../scripts/commerce.js');
+    const bySlug = new Map((await loadCatalogue()).map((p) => [p.slug, p]));
+    picks.forEach((a) => {
+      const p = bySlug.get(slugOf(a.href));
+      row.append(p ? card(toCard(p)) : linkCard(a));
+    });
+  } catch (e) {
+    block.dataset.productsError = e.message;
+    picks.forEach((a) => row.append(linkCard(a)));
+  }
+}
+
 export default async function decorate(block) {
-  const [headRow, linkRow, sheetRow] = [...block.children];
+  const [headRow, ...rest] = [...block.children];
   const head = headRow ? headRow.firstElementChild : null;
   if (head) head.className = 'product-carousel-head';
-  const link = linkRow && linkRow.querySelector('a');
-  const sheet = sheetRow ? sheetRow.textContent.trim() : '';
-  if (linkRow) linkRow.remove();
-  if (sheetRow) sheetRow.remove();
+  const picks = rest.flatMap((r) => [...r.querySelectorAll('a')])
+    .filter((a) => /(^|\.)tractorsupply\.com$/.test(a.hostname) && a.pathname.startsWith('/tsc/product/'));
+  const [linkRow, sheetRow] = rest;
+  const link = !picks.length && linkRow && linkRow.querySelector('a');
+  const sheet = !picks.length && sheetRow ? sheetRow.textContent.trim() : '';
+  rest.forEach((r) => r.remove());
   const compact = block.classList.contains('compact');
   const row = el('ul', compact ? 'compact-row' : 'product-row');
   const track = el('div', 'product-carousel-track');
@@ -101,6 +129,10 @@ export default async function decorate(block) {
   next.addEventListener('click', () => row.scrollBy({ left: row.clientWidth * 0.8, behavior: 'smooth' }));
   track.append(next);
   block.append(track);
+  if (picks.length) {
+    await renderPicked(block, row, picks, compact ? compactCard : gridCard);
+    return;
+  }
   if (!link || !sheet) return;
   try {
     const url = new URL(link.href, window.location);
