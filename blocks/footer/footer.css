@@ -174,11 +174,16 @@ footer .footer-legal li + li::before {
 }
 
 @media (width >= 900px) {
+  /* wide screens: bands stay full-bleed, their contents line up with main's centred 1440 column */
+  footer {
+    --footer-gutter: calc((100% - 1440px) / 2);
+  }
+
   footer .footer-signup .default-content-wrapper {
     flex-wrap: nowrap;
     gap: 24px;
     height: 91px;
-    padding: 19px 36px 16px;
+    padding: 19px max(36px, calc(var(--footer-gutter) + 36px)) 16px;
   }
 
   footer .footer-signup-copy {
@@ -194,7 +199,11 @@ footer .footer-legal li + li::before {
     flex-direction: row;
     justify-content: space-between;
     gap: 0;
-    padding: 44px 44px 36px;
+    padding: 44px max(44px, calc(var(--footer-gutter) + 44px)) 36px;
+  }
+
+  footer .footer-legal .default-content-wrapper {
+    padding-inline: max(36px, calc(var(--footer-gutter) + 36px));
   }
 
   footer .footer-col:nth-child(1) {
