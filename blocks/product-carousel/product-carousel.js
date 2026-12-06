@@ -1,8 +1,8 @@
 /**
- * Product carousel. Rows: heading cell (<h2> + optional <p>s / tab <ul>), then either
- * - a link to a products sheet | sheet name (captured-state lists), or
- * - one or more product-page links (tractorsupply.com/tsc/product/…), picked in the Commerce panel:
- *   each renders from commerce with today's price, in the order authored.
+ * Product carousel. Rows: heading cell (<h2> + optional <p>s / tab <ul>), then any of
+ * - a link to a products sheet, then a row with the sheet name (captured-state lists);
+ * - product-page links (tractorsupply.com/tsc/product/…), one per row, added from the Commerce
+ *   panel: each renders from commerce with today's price, in the order authored, before the sheet's.
  * Variants: "grid" (Top Sellers / Sale / Trending cards) and "compact" (Target-zone cards);
  * "sale" and "trending" adjust the head. The heading cell's authored nodes are moved (EW1).
  * @ew-exempt product cards: rendered from the products sheet or commerce, not authored text.
@@ -106,15 +106,21 @@ async function renderPicked(block, row, picks, card) {
   }
 }
 
+const isPick = (a) => /(^|\.)tractorsupply\.com$/.test(a.hostname) && a.pathname.startsWith('/tsc/product/');
+
 export default async function decorate(block) {
   const [headRow, ...rest] = [...block.children];
   const head = headRow ? headRow.firstElementChild : null;
   if (head) head.className = 'product-carousel-head';
-  const picks = rest.flatMap((r) => [...r.querySelectorAll('a')])
-    .filter((a) => /(^|\.)tractorsupply\.com$/.test(a.hostname) && a.pathname.startsWith('/tsc/product/'));
-  const [linkRow, sheetRow] = rest;
-  const link = !picks.length && linkRow && linkRow.querySelector('a');
-  const sheet = !picks.length && sheetRow ? sheetRow.textContent.trim() : '';
+  const picks = rest.flatMap((r) => [...r.querySelectorAll('a')]).filter(isPick);
+  // the sheet: a row linking a .json, and the row after it naming the list
+  const sheetAt = rest.findIndex((r) => {
+    const a = r.querySelector('a');
+    return a && !isPick(a) && a.pathname.endsWith('.json');
+  });
+  const link = sheetAt >= 0 ? rest[sheetAt].querySelector('a') : null;
+  const nameRow = sheetAt >= 0 ? rest[sheetAt + 1] : null;
+  const sheet = nameRow && !nameRow.querySelector('a') ? nameRow.textContent.trim() : '';
   rest.forEach((r) => r.remove());
   const compact = block.classList.contains('compact');
   const row = el('ul', compact ? 'compact-row' : 'product-row');
@@ -129,10 +135,8 @@ export default async function decorate(block) {
   next.addEventListener('click', () => row.scrollBy({ left: row.clientWidth * 0.8, behavior: 'smooth' }));
   track.append(next);
   block.append(track);
-  if (picks.length) {
-    await renderPicked(block, row, picks, compact ? compactCard : gridCard);
-    return;
-  }
+  // picked products first, then the sheet's list (without the ones already picked)
+  if (picks.length) await renderPicked(block, row, picks, compact ? compactCard : gridCard);
   if (!link || !sheet) return;
   try {
     const url = new URL(link.href, window.location);
@@ -140,7 +144,10 @@ export default async function decorate(block) {
     const resp = await fetch(url.pathname + url.search);
     if (!resp.ok) throw new Error(`products ${resp.status}`);
     const json = await resp.json();
-    (json.data || []).forEach((item) => row.append(compact ? compactCard(item) : gridCard(item)));
+    const picked = new Set(picks.map((a) => a.pathname));
+    (json.data || [])
+      .filter((item) => !picked.has(new URL(item.href, window.location).pathname))
+      .forEach((item) => row.append(compact ? compactCard(item) : gridCard(item)));
   } catch (e) {
     block.dataset.productsError = e.message;
   }

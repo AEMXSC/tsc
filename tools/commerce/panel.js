@@ -43,6 +43,9 @@ const state = {
   err: { commerce: false, page: false },
   doc: null,
   live: false,
+  liveHtml: '', // the editor's document, as the SDK sent it (blocks carry data-block-index)
+  selection: null, // { blockIndex } of the block the cursor is in
+  editable: true,
   path: '/index',
   actions: null,
   drags: [],
@@ -224,6 +227,48 @@ function insert(p) {
   }
 }
 
+/** The Product carousel the cursor is in, in the live document: { index, block, title } or null. */
+function selectedCarousel() {
+  const at = state.selection?.blockIndex;
+  if (!state.live || at == null || at < 0) return null;
+  const doc = new DOMParser().parseFromString(state.liveHtml, 'text/html');
+  const block = [...doc.querySelectorAll('div[data-block-index]')][at];
+  if (!block || !block.classList.contains('product-carousel')) return null;
+  const title = clean(block.querySelector('h1, h2, h3, h4')?.textContent) || 'Product carousel';
+  return { index: at, block, title };
+}
+
+/** Adds the product as a new row of the selected carousel, through the editor (guarded replace). */
+async function addToCarousel(p) {
+  const found = selectedCarousel();
+  if (!found) { say('fail', 'Click inside a Product carousel in the page first.'); return; }
+  if (state.editable === false) { say('fail', 'This page is read-only in the editor.'); return; }
+  const block = found.block.cloneNode(true);
+  const has = [...block.querySelectorAll('a')].some((a) => slugOf(a.getAttribute('href')) === p.slug);
+  if (has) { say('done', `${p.name} is already in ${found.title}.`); return; }
+  const make = (tag) => block.ownerDocument.createElement(tag);
+  const [rowEl, cell, para, link] = [make('div'), make('div'), make('p'), make('a')];
+  link.href = p.href;
+  link.textContent = p.name;
+  para.append(link);
+  cell.append(para);
+  rowEl.append(cell);
+  block.append(rowEl);
+  block.removeAttribute('data-block-index');
+  block.querySelectorAll('[data-block-index]').forEach((n) => n.removeAttribute('data-block-index'));
+  try {
+    const result = await state.actions.sendHTML(block.outerHTML, {
+      replace: true,
+      expected: { html: state.liveHtml, blockIndex: found.index },
+    });
+    if (!result?.ok) throw new Error(result?.error || 'no response');
+    await state.actions.saveDocument?.();
+    say('done', `Added ${p.name} to ${found.title}. It shows first, with commerce's price, in preview.`);
+  } catch (e) {
+    say('fail', `Couldn't add ${p.name} (${e.message}): the page changed. Click inside the carousel again.`);
+  }
+}
+
 function draggable(el, p) {
   if (typeof state.actions?.makeDraggable !== 'function') return;
   el.classList.add('drag');
@@ -231,7 +276,7 @@ function draggable(el, p) {
     element: el,
     getData: () => ({ data: { 'text/html': refHtml(p), 'text/plain': p.name } }),
     onResult: ({ ok, error }) => {
-      if (ok) say('done', `Added ${p.name} to the page.`);
+      if (ok) say('done', `Added ${p.name} to the page. A carousel shows it only if it is in one of the carousel's rows.`);
       else if (error !== 'cancelled') say('fail', `Couldn't drop ${p.name} there (${error}). Try a table cell or paragraph.`);
     },
   }).then((dispose) => state.drags.push(dispose)).catch(() => {});
@@ -364,13 +409,14 @@ function productsTab() {
     draggable(li, p);
     list.append(li);
   });
+  const none = state.q ? `No product matches "${state.q}".` : 'No product is on a deal.';
   return [
     h('p', 'gets', canInsert()
-      ? 'Pick a product and insert it at the cursor, or drag it into the page. It goes in linked to its product page; in a Product carousel it shows today\'s price.'
-      : 'The commerce catalogue. Open this panel from the editor to insert products.'),
+      ? 'Click inside a Product carousel in the page, then pick a product to add it there with today\'s price. Or insert it at the cursor as a link to its product page.'
+      : 'The commerce catalogue. Open this panel from the editor to add products.'),
     input,
     h('div', 'filters', only),
-    all.length ? list : check('ok', state.q ? `No product matches "${state.q}".` : 'No product is on a deal.'),
+    all.length ? list : check('ok', none),
     all.length > SHOWN ? h('p', 'foot', `Showing ${SHOWN} of ${all.length}. Refine the search to see the rest.`) : null,
   ];
 }
@@ -458,7 +504,20 @@ function renderDock(root) {
     box.append(h('div', 'tacts', btn('linkbtn', 'Dismiss', () => { state.toast = null; render(); }, 'dismiss')));
     dock.append(box);
   }
-  if (pick) dock.append(btn('primary', `Insert ${pick.name} at the cursor`, () => insert(pick), 'insert'));
+  if (pick) {
+    const carousel = selectedCarousel();
+    if (carousel) {
+      dock.append(
+        btn('primary', `Add to ${carousel.title}`, () => addToCarousel(pick), 'add'),
+        btn('linkbtn', 'Insert at the cursor instead', () => insert(pick), 'insert'),
+      );
+    } else {
+      dock.append(
+        btn('primary', `Insert ${pick.name} at the cursor`, () => insert(pick), 'insert'),
+        h('p', 'foot', 'To add it to a Product carousel, click inside the carousel in the page first.'),
+      );
+    }
+  }
   root.append(dock);
 }
 
@@ -498,9 +557,12 @@ async function boot() {
   state.path = (sdk.context || sdk.project || {}).path || '/index';
   await commerce;
   if (typeof sdk.actions?.subscribeLiveDocument === 'function') {
-    sdk.actions.subscribeLiveDocument(({ html }) => {
+    sdk.actions.subscribeLiveDocument(({ html, selection, editable }) => {
       state.live = true;
       state.err.page = false;
+      state.liveHtml = html;
+      state.selection = selection || null;
+      if (typeof editable === 'boolean') state.editable = editable;
       state.doc = new DOMParser().parseFromString(html, 'text/html');
       render();
     });
