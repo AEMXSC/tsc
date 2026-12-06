@@ -9,7 +9,8 @@
  *   - claim:    page wording that claims a deal ("20% off", "save $", "on sale") next to product links
  *   - copy:     dated wording on the pages ("November 23–29, 2026", "through November 29")
  * "Check the site at" works out what each source says at that moment and what would be wrong.
- * "Check the live site" asks the admin API whether each page's live copy is behind its preview.
+ * "Check the live site" asks the admin API whether each page's live copy is behind its preview, and
+ * the source API whether the page was edited since its preview (which these checks can't see yet).
  */
 
 import {
@@ -715,6 +716,18 @@ async function workspaceToken() {
   return sdkToken;
 }
 
+/** When each page was last saved in the editor: path -> ms, from the source API's folder lists. */
+async function savedTimes(token) {
+  const out = new Map();
+  const folders = [...new Set(state.pages.map((p) => p.path.replace(/\/[^/]*$/, '')))];
+  await Promise.all(folders.map(async (folder) => {
+    const resp = await fetch(`https://admin.da.live/list/${ORG}/${REPO}${folder}`, { headers: { Authorization: `Bearer ${token}` } });
+    if (!resp.ok) throw new Error(`source API ${resp.status} for ${folder || '/'}`);
+    (await resp.json()).filter((x) => x.ext === 'html').forEach((x) => out.set(`${folder}/${x.name}`, x.lastModified));
+  }));
+  return out;
+}
+
 async function liveCheck(button) {
   button.disabled = true;
   button.textContent = 'Checking…';
@@ -725,6 +738,7 @@ async function liveCheck(button) {
     const token = await workspaceToken();
     if (!token) throw new Error('Open this tool from Experience Workspace to check the live site');
     const headers = { Authorization: `Bearer ${token}`, 'x-content-source-authorization': `Bearer ${token}` };
+    const saved = await savedTimes(token);
     let same = 0;
     // one page at a time, with a pause: the admin API is rate limited
     for (const page of state.pages) {
@@ -736,6 +750,13 @@ async function liveCheck(button) {
       const preview = Date.parse(s.preview?.lastModified || '');
       const live = Date.parse(s.live?.lastModified || '');
       const item = { edit: pageUrl(page.path), editLabel: 'Edit the page' };
+      const edited = saved.get(page.path);
+      // the editor saves a few seconds after a preview: only a later save is an edit
+      if (edited && Number.isFinite(preview) && edited > preview + 60000) {
+        results.push({
+          level: 'warn', item, title: `${page.path}: edited since its last preview`, text: `Saved in the editor ${fmt(edited)}; previewed ${fmt(preview)}. These checks read the preview, so they don’t see those edits yet: preview the page, then check again.`,
+        });
+      }
       if (!Number.isFinite(live)) {
         results.push({
           level: 'warn', item, title: `${page.path} isn’t published`, text: 'Visitors can’t see it; the checks above describe its preview.',
