@@ -1058,15 +1058,15 @@
    "promotionId": "promo-holiday-gifts",
    "name": "Holiday gift deals",
    "description": "Gifts for the family and the homestead, marked down until Christmas Eve.",
-   "startDate": "2026-11-20T00:00:00.000Z",
-   "endDate": "2026-12-25T04:59:59.000Z"
+   "startDate": "2026-11-20T06:00:00.000Z",
+   "endDate": "2026-12-25T05:59:59.000Z"
   },
   {
    "promotionId": "promo-holiday-savings",
    "name": "Holiday savings event",
    "description": "Storewide markdowns on power equipment, pet and farm supplies.",
-   "startDate": "2026-11-20T00:00:00.000Z",
-   "endDate": "2027-01-03T04:59:59.000Z"
+   "startDate": "2026-11-20T06:00:00.000Z",
+   "endDate": "2027-01-03T05:59:59.000Z"
   }
  ]
 }

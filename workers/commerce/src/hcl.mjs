@@ -8,18 +8,22 @@ export const MAX_LIMIT = 500;
 const USD = 'USD';
 const dollars = (c) => (c / 100).toFixed(2);
 
-/** A promotion's state: the seed, the demo override, and the clock. */
-export function promotionStatus(promo, override, now = Date.now()) {
-  if (override?.status === 'Inactive') return 'Inactive';
-  if (Date.parse(promo.endDate) <= now || Date.parse(promo.startDate) > now) return 'Inactive';
-  return 'Active';
+/** A promotion's status as an admin set it (as in HCL, the dates are separate from the status). */
+export function promotionStatus(override) {
+  return override?.status === 'Inactive' ? 'Inactive' : 'Active';
+}
+
+/** Does the promotion price its products at this moment: Active, and inside its dates? */
+export function promotionRunning(promo, override, now = Date.now()) {
+  return promotionStatus(override) === 'Active'
+    && Date.parse(promo.startDate) <= now && now < Date.parse(promo.endDate);
 }
 
 /** Seed products with promotions and demo price overrides applied (prices in cents). */
 export function catalogue(seed, state = {}, now = Date.now()) {
   const promos = state.promotions || {};
   const live = new Set(seed.promotions
-    .filter((p) => promotionStatus(p, promos[p.promotionId], now) === 'Active')
+    .filter((p) => promotionRunning(p, promos[p.promotionId], now))
     .map((p) => p.promotionId));
   return seed.products.map((p) => {
     let { offerPrice, listPrice, promotionId } = p;
@@ -87,15 +91,15 @@ export function searchProducts(list, params, storeId) {
   };
 }
 
-/** GET /wcs/resources/store/{storeId}/promotion: each promotion with its state and catalog entries. */
-export function listPromotions(seed, state = {}, now = Date.now()) {
+/** GET /wcs/resources/store/{storeId}/promotion: each promotion, its status, dates and catalog entries. */
+export function listPromotions(seed, state = {}) {
   const promos = state.promotions || {};
   const Promotion = seed.promotions.map((p) => ({
     promotionId: p.promotionId,
     promotionName: p.name,
     adminDescription: p.description,
     promotionType: 'CatalogEntryLevelPromotion',
-    status: promotionStatus(p, promos[p.promotionId], now),
+    status: promotionStatus(promos[p.promotionId]),
     startDate: p.startDate,
     endDate: p.endDate,
     // demo simplification: the catalog entries the promotion prices, by part number

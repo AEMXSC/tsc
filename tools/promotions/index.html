@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Promotions</title>
+<link rel="icon" href="data:,">
+<!-- Spectrum 2 design tokens (--swc-*), pinned, as the Cohorts panel and gallery -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@adobe/spectrum-wc@2.0.0-beta.7/dist/tokens.css">
+<link rel="stylesheet" href="./pcc.css">
+</head>
+<body>
+<!-- Opens in Experience Workspace as a full-size dialog (library "Promotions"), like the Cohort gallery:
+     one header strip with the controls, a notice line only when something needs action, then the report. -->
+<header class="top">
+  <!-- the dialog's title already says Promotions: the heading is for screen readers only -->
+  <h1 class="sr-only">Promotions</h1>
+  <label class="at-field">
+    <span class="field-label">Check the site at</span>
+    <input type="datetime-local" id="pcc-at" class="field" step="60">
+  </label>
+  <div class="action-group" role="group" aria-label="Jump to">
+    <button type="button" class="action" id="pcc-at-now">Now</button>
+    <button type="button" class="action" id="pcc-at-next">Next change</button>
+  </div>
+  <span class="status" id="pcc-load" role="status"></span>
+  <button type="button" class="icon-btn" id="pcc-reload" title="Reload commerce and pages" aria-label="Reload commerce and pages"><i class="i i-refresh"></i></button>
+  <button type="button" class="b primary" id="pcc-live">Check the live site</button>
+</header>
+<p class="notice" id="pcc-notice" role="status" hidden></p>
+
+<main class="stage">
+  <div class="title-row">
+    <div>
+      <p class="eyebrow">Promotions and the content that depends on them</p>
+      <h2 class="range" id="pcc-range" aria-live="polite"></h2>
+      <p class="sub">Central time. Drag across the timeline to zoom; click a moment to check it, or a promotion to check the moment it ends.</p>
+    </div>
+    <div class="action-group" role="group" aria-label="Zoom">
+      <button type="button" class="action" id="pcc-zoom-back" disabled>Back</button>
+      <button type="button" class="action" id="pcc-zoom-out">Zoom out</button>
+      <button type="button" class="action" id="pcc-zoom-reset">Reset</button>
+    </div>
+  </div>
+  <fieldset class="legend" id="pcc-source-filters">
+    <legend class="sr-only">Show</legend>
+  </fieldset>
+  <div class="pcc-timeline" id="pcc-timeline" role="region" aria-label="Promotion timeline"></div>
+
+  <div class="report">
+    <section class="checks" aria-labelledby="pcc-summary">
+      <h3 id="pcc-summary" aria-live="polite"></h3>
+      <ul class="pcc-issues" id="pcc-issues"></ul>
+    </section>
+    <section class="pcc-details" id="pcc-details" aria-label="Running promotions"></section>
+  </div>
+
+  <details class="sources">
+    <summary>Sources</summary>
+    <ul id="pcc-status-list"></ul>
+  </details>
+</main>
+<script type="module" src="./pcc.js"></script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  catalogue, searchProducts, listPromotions, priceInput, promotionStatus,
+  catalogue, searchProducts, listPromotions, priceInput, promotionStatus, promotionRunning,
 } from '../src/hcl.mjs';
 
 const NOW = Date.parse('2026-12-06T12:00:00Z');
@@ -35,9 +35,16 @@ test('an ended promotion puts the regular price back', () => {
   assert.equal(bike.promotionId, null);
 });
 
-test('a promotion past its end date is inactive', () => {
-  assert.equal(promotionStatus(seed.promotions[0], null, Date.parse('2026-12-26T00:00:00Z')), 'Inactive');
-  assert.equal(promotionStatus(seed.promotions[0], null, NOW), 'Active');
+test('status is what the admin set; running also needs the dates', () => {
+  const after = Date.parse('2026-12-26T00:00:00Z');
+  assert.equal(promotionStatus(null), 'Active');
+  assert.equal(promotionStatus({ status: 'Inactive' }), 'Inactive');
+  assert.equal(promotionRunning(seed.promotions[0], null, NOW), true);
+  assert.equal(promotionRunning(seed.promotions[0], null, after), false);
+  assert.equal(promotionRunning(seed.promotions[0], { status: 'Inactive' }, NOW), false);
+  // past its end date: back to the regular price, though its status stays Active
+  assert.equal(catalogue(seed, {}, after)[0].offerPrice, 89999);
+  assert.equal(listPromotions(seed, {}).Promotion[0].status, 'Active');
 });
 
 test('a price override wins; a was price at or below now is dropped', () => {

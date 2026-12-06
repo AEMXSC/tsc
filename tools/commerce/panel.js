@@ -100,6 +100,10 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;',
 }[c]));
 
+/** A promotion prices its products now: Active (as an admin set it) and inside its dates. */
+const running = (p, now = Date.now()) => p.status === 'Active'
+  && Date.parse(p.startDate) <= now && now < Date.parse(p.endDate);
+
 async function getJson(url) {
   const r = await fetch(url, { cache: 'no-store' });
   if (!r.ok) throw new Error(`${r.status}`);
@@ -116,7 +120,7 @@ async function loadCommerce() {
     ]);
     state.promotions = d.Promotion || [];
     const promoOf = new Map();
-    state.promotions.filter((x) => x.status === 'Active')
+    state.promotions.filter(running)
       .forEach((x) => x.catalogEntryPartNumbers.forEach((pn) => promoOf.set(pn, x)));
     state.products = (r.contents || []).map(toProduct).map((p) => ({
       ...p,
@@ -432,7 +436,7 @@ function promotionsTab() {
   const out = [h('p', 'gets', 'Commerce sets each deal: products, price and end date. End one and its products go back to the regular price everywhere commerce is read.')];
   if (!state.promotions.length) { out.push(check('ok', 'Commerce has no promotions.')); return out; }
   state.promotions.forEach((d) => {
-    const active = d.status === 'Active';
+    const active = running(d);
     const items = state.products.filter((p) => p.promo?.promotionId === d.promotionId);
     out.push(h(
       'section',

@@ -1,0 +1,897 @@
+/* Promotions (promotion control center): the timeline layout is adapted from the Vitamix commerce
+   admin's Promotion Control Center (aemsites/vitamix, branch product-admin, Apache-2.0), by David on
+   the team. Styled as the Cohort gallery, the other full-size dialog in Experience Workspace:
+   Spectrum 2 tokens (@adobe/spectrum-wc tokens.css, linked in index.html) behind short aliases, each
+   with a fallback, light and dark. Controls follow the S2 text field, action group, checkbox,
+   accent button, close-size icon button and in-line alert. */
+:root {
+  /* Spectrum 2 scale setup, as in cohorts.css */
+  /* stylelint-disable custom-property-pattern */
+  --swc-theme-size: var(--swc-theme--sizeM,);
+  --swc-theme--sizeM: var(--swc-theme-size,);
+  --swc-theme--sizeL: var(--swc-theme-size,);
+  /* stylelint-enable custom-property-pattern */
+
+  color-scheme: light dark;
+
+  --bg: var(--swc-background-base-color, light-dark(#fff, #111));
+  --layer: var(--swc-background-layer-1-color, light-dark(#f8f8f8, #1b1b1b));
+  --ink: var(--swc-neutral-content-color-default, light-dark(#292929, #dbdbdb));
+  --ink-2: var(--swc-neutral-subdued-content-color-default, light-dark(#505050, #afafaf));
+  --line: var(--swc-gray-200, light-dark(#e1e1e1, #323232));
+  --line-2: var(--swc-gray-300, light-dark(#dadada, #393939));
+  --field-border: var(--swc-gray-500, light-dark(#8f8f8f, #6d6d6d));
+  --hover: var(--swc-gray-100, light-dark(#e9e9e9, #2c2c2c));
+  --selected: var(--swc-neutral-background-color-selected-default, light-dark(#3c3c3c, #e1e1e1));
+  --selected-ink: var(--swc-gray-25, light-dark(#fff, #111));
+  --accent: var(--swc-accent-background-color-default, light-dark(#3b63fb, #5681ff));
+  --accent-hover: var(--swc-accent-background-color-hover, light-dark(#274dea, #6995fe));
+  --accent-ink: var(--swc-accent-content-color-default, light-dark(#274dea, #7a9dff));
+  --accent-soft: var(--swc-accent-subtle-background-color-default, light-dark(#e5f0fe, #1c2a4e));
+  --focus: var(--swc-focus-indicator-color, light-dark(#4b75ff, #6d8fff));
+  --ok: var(--swc-positive-visual-color, light-dark(#07a35a, #09a35a));
+  --ok-bg: var(--swc-positive-subtle-background-color-default, light-dark(#e0f9e8, #133120));
+  --ok-ink: var(--swc-positive-content-color-default, light-dark(#05834e, #4fd18b));
+  --warn: var(--swc-notice-visual-color, light-dark(#e86a00, #e06400));
+  --warn-bg: var(--swc-notice-subtle-background-color-default, light-dark(#fff1d7, #3a2a0d));
+  --notice: var(--swc-notice-content-color-default, light-dark(#a35400, #ffb347));
+  --err: var(--swc-negative-visual-color, light-dark(#d73220, #fc432e));
+  --err-bg: var(--swc-negative-subtle-background-color-default, light-dark(#ffebe8, #43170f));
+  --err-ink: var(--swc-negative-content-color-default, light-dark(#d31510, #ff8f7d));
+  --info: var(--swc-informative-visual-color, light-dark(#4b75ff, #4069fd));
+  --info-bg: var(--swc-informative-subtle-background-color-default, light-dark(#e5f0fe, #0f1c52));
+
+  /* the four sources: S2 categorical colours, so orange and red stay for warnings and errors */
+  --src-commerce: var(--swc-indigo-900, light-dark(rgb(113 85 250), rgb(128 119 254)));
+  --src-offer: var(--swc-fuchsia-900, light-dark(rgb(181 57 200), rgb(213 73 235)));
+  --src-claim: var(--swc-seafoam-900, light-dark(rgb(7 129 109), rgb(10 154 128)));
+  --src-copy: var(--swc-cyan-900, light-dark(rgb(11 120 179), rgb(24 142 220)));
+  --s1: var(--swc-spacing-75, 4px);
+  --s2: var(--swc-spacing-100, 8px);
+  --s3: var(--swc-spacing-200, 12px);
+  --s4: var(--swc-spacing-300, 16px);
+  --s5: var(--swc-spacing-400, 24px);
+  --r-s: var(--swc-corner-radius-small-default, 4px);
+  --r-m: var(--swc-corner-radius-medium-default, 8px);
+  --r-l: var(--swc-corner-radius-large-default, 10px);
+  --t-xs: var(--swc-font-size-50, 11px);
+  --t-s: var(--swc-font-size-75, 12px);
+  --t-m: var(--swc-font-size-100, 14px);
+  --h-m: 32px;
+
+  font-family: adobe-clean, "Adobe Clean", var(--swc-sans-font-family-stack, "Source Sans Pro", -apple-system, system-ui, sans-serif);
+  accent-color: var(--accent);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: var(--t-m);
+  line-height: 1.4;
+}
+
+::selection { background: var(--accent-soft); }
+
+button, input { font: inherit; color: inherit; }
+
+a {
+  color: var(--accent-ink);
+  text-underline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* icons: Spectrum 2 workflow icons (the App editor's set), tinted with currentColor */
+.i {
+  display: block;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  background: currentcolor;
+  mask: var(--m) center / 18px 18px no-repeat;
+}
+
+.i-refresh { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M16.5 10a6.5 6.5 0 1 1-1.9-4.6M16.5 3v3.5H13'/%3E%3C/svg%3E"); }
+
+/* ---------- header: one strip, as the Cohort gallery ---------- */
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  height: calc(var(--h-m) + 2 * var(--s2) + 1px);
+  padding: 0 var(--s4);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.at-field {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+}
+
+.field-label {
+  color: var(--ink-2);
+  font-size: var(--t-s);
+  white-space: nowrap;
+}
+
+/* S2 text field */
+.field {
+  height: var(--h-m);
+  padding: 0 var(--s2);
+  border: 2px solid var(--field-border);
+  border-radius: var(--r-m);
+  background: var(--bg);
+  font-variant-numeric: tabular-nums;
+}
+
+.field:hover { border-color: var(--ink-2); }
+
+.field:focus-visible {
+  border-color: var(--ink);
+  outline-offset: 1px;
+}
+
+/* load state, as the Commerce panel's status: a green dot once everything has loaded */
+.status {
+  overflow: hidden;
+  min-width: 0;
+  margin-left: auto;
+  color: var(--ink-2);
+  font-size: var(--t-s);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.status.on::before {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 5px;
+  border-radius: 50%;
+  background: var(--ok);
+  vertical-align: 1px;
+  content: "";
+}
+
+/* S2 action group */
+.action-group {
+  display: flex;
+  flex: none;
+  gap: 2px;
+}
+
+.action {
+  height: var(--h-m);
+  padding: 0 var(--s3);
+  border: 0;
+  border-radius: var(--r-m);
+  background: var(--hover);
+  color: var(--ink);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.action:disabled {
+  color: var(--ink-2);
+  opacity: .5;
+  cursor: default;
+}
+
+.action:hover:not(:disabled) { background: var(--line-2); }
+
+/* S2 buttons: accent for the one action, secondary for the rest */
+.b {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  height: var(--h-m);
+  padding: 0 14px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--hover);
+  color: var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.b:disabled {
+  opacity: .6;
+  cursor: progress;
+}
+
+.b:hover:not(:disabled) { background: var(--line-2); }
+
+.b.primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.b.primary:hover:not(:disabled) { background: var(--accent-hover); }
+
+.b.sm {
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 12px;
+  font-size: var(--t-s);
+}
+
+.icon-btn {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: var(--h-m);
+  height: var(--h-m);
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-m);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.icon-btn:hover { background: var(--hover); }
+
+/* ---------- notice: something needs action (as the Cohort gallery) ---------- */
+
+.notice {
+  margin: 0;
+  padding: var(--s2) var(--s4);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--notice);
+  font-size: var(--t-s);
+  font-weight: 700;
+}
+
+/* ---------- report ---------- */
+
+.stage {
+  max-width: 1600px;
+  padding: var(--s4) var(--s4) 40px;
+}
+
+.title-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s4);
+}
+
+.eyebrow {
+  margin: 0 0 2px;
+  color: var(--ink-2);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.range {
+  margin: 0 0 2px;
+  font-size: var(--swc-font-size-400, 20px);
+  font-weight: 800;
+  letter-spacing: -.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.range small {
+  margin-left: var(--s2);
+  color: var(--ink-2);
+  font-size: var(--t-m);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.sub {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: var(--t-s);
+  line-height: 1.5;
+}
+
+/* legend doubles as the source filter: S2 checkboxes */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s1) var(--s5);
+  margin: var(--s3) 0 var(--s2);
+  padding: 0;
+  border: 0;
+}
+
+.pcc-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  min-height: var(--h-m);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+/* S2 checkbox: the native input stays for keyboard and screen readers, drawn over (as the gallery) */
+.cbox {
+  position: relative;
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.cbox input {
+  position: absolute;
+  inset: -2px;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.cmark {
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--field-border);
+  border-radius: 2px;
+  pointer-events: none;
+}
+
+.cbox input:checked + .cmark {
+  border-color: var(--selected);
+  background: var(--selected);
+}
+
+.cbox input:checked + .cmark::after {
+  position: absolute;
+  top: 0;
+  left: 3px;
+  width: 3px;
+  height: 7px;
+  border-right: 2px solid var(--selected-ink);
+  border-bottom: 2px solid var(--selected-ink);
+  transform: rotate(45deg);
+  content: "";
+}
+
+.cbox input:focus-visible + .cmark {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* a source's colour, wherever it shows */
+.src-commerce { --c: var(--src-commerce); }
+.src-offer { --c: var(--src-offer); }
+.src-claim { --c: var(--src-claim); }
+.src-copy { --c: var(--src-copy); }
+
+.pcc-swatch {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--c, var(--field-border));
+}
+
+/* ---------- timeline ---------- */
+
+.pcc-timeline {
+  --pcc-label-w: 320px;
+
+  position: relative;
+  overflow: hidden;
+  padding: var(--s2) var(--s3) var(--s3) 0;
+  border: 1px solid var(--line);
+  border-radius: var(--r-l);
+  background: var(--bg);
+  user-select: none;
+  cursor: crosshair;
+}
+
+.pcc-timeline.pcc-dragging { cursor: ew-resize; }
+
+.pcc-plot {
+  position: absolute;
+  inset: 0 var(--s3) 0 var(--pcc-label-w);
+}
+
+.pcc-grid { z-index: 0; }
+
+.pcc-gridline {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--line);
+}
+
+/* weekends, lightly shaded, so a week reads at a glance */
+.pcc-weekend {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--layer);
+}
+
+.pcc-row {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: var(--pcc-label-w) 1fr;
+  align-items: center;
+  min-height: 24px;
+}
+
+.pcc-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pcc-row:not(.pcc-header, .pcc-boundary-row):hover {
+  background: color-mix(in srgb, var(--hover) 60%, transparent);
+}
+
+.pcc-header {
+  height: 28px;
+  margin-bottom: var(--s1);
+  border-bottom: 1px solid var(--line);
+}
+
+.pcc-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 0 var(--s3);
+  font-size: var(--t-s);
+  cursor: default;
+}
+
+.pcc-label-head {
+  color: var(--ink-2);
+  font-weight: 700;
+}
+
+.pcc-where {
+  flex: none;
+  color: var(--ink-2);
+  font-size: var(--t-xs);
+}
+
+.pcc-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* a row with a problem at the checked moment */
+.pcc-row-flag .pcc-name { font-weight: 700; }
+
+.pcc-row-flag .pcc-name::after {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 6px;
+  border-radius: 50%;
+  background: var(--err);
+  vertical-align: 1px;
+  content: "";
+}
+
+.pcc-axis {
+  position: relative;
+  height: 100%;
+}
+
+.pcc-tick {
+  position: absolute;
+  top: 6px;
+  padding-left: var(--s1);
+  color: var(--ink-2);
+  font-size: var(--t-xs);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.pcc-track {
+  position: relative;
+  height: 20px;
+}
+
+.pcc-bar {
+  position: absolute;
+  top: 4px;
+  height: 12px;
+  min-width: 3px;
+  border-radius: 6px;
+  background: var(--c);
+  cursor: pointer;
+}
+
+.pcc-bar:hover { filter: brightness(1.12); }
+.pcc-bar-past { opacity: .4; }
+
+
+.pcc-bar-open-start { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.pcc-bar-open-end { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+
+.pcc-bar-open-start::before,
+.pcc-bar-open-end::after {
+  position: absolute;
+  top: 50%;
+  color: var(--c);
+  font-size: 9px;
+  transform: translateY(-50%);
+}
+
+.pcc-bar-open-start::before { left: -10px; content: "◀"; }
+.pcc-bar-open-end::after { right: -10px; content: "▶"; }
+
+/* authored wording outside the window where it is true: hatched negative */
+.pcc-bar.pcc-bar-stale {
+  --c: var(--err);
+
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--err) 55%, transparent) 0 4px,
+    color-mix(in srgb, var(--err) 15%, transparent) 4px 8px
+  );
+  opacity: 1;
+}
+
+.pcc-invalid {
+  color: var(--err-ink);
+  font-size: var(--t-xs);
+}
+
+.pcc-empty {
+  position: relative;
+  z-index: 1;
+  margin: var(--s3) 0 var(--s1);
+  padding-left: calc(var(--pcc-label-w) + var(--s2));
+  color: var(--ink-2);
+  font-size: var(--t-s);
+}
+
+/* starts and ends: clickable boundary tags */
+.pcc-boundary-row {
+  align-items: start;
+  margin-bottom: 6px;
+}
+
+.pcc-boundary-strip { position: relative; }
+
+.pcc-boundary-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: 1px dashed var(--field-border);
+}
+
+.pcc-boundary-label {
+  position: absolute;
+  height: 14px;
+  margin: 0;
+  padding: 0 var(--s1);
+  border: 0;
+  border-left: 2px solid var(--ink-2);
+  border-radius: 2px;
+  background: var(--layer);
+  color: var(--ink);
+  font-size: 10px;
+  line-height: 14px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.pcc-boundary-label:hover { background: var(--hover); }
+
+.pcc-boundary-label-right {
+  border-right: 2px solid var(--ink-2);
+  border-left: 0;
+}
+
+.pcc-overlay {
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Now: the negative line; the checked moment: the accent line */
+.pcc-now {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--err);
+}
+
+.pcc-check {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--accent);
+}
+
+.pcc-now-label,
+.pcc-check-label {
+  position: absolute;
+  top: 3px;
+  left: 4px;
+  padding: 0 6px;
+  border-radius: var(--r-s);
+  color: #fff;
+  font-size: var(--t-xs);
+  font-weight: 700;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.pcc-now-label { background: var(--err); }
+.pcc-check-label { background: var(--accent); }
+
+.pcc-selection {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: none;
+  overflow: hidden;
+  padding: var(--s1);
+  border: 1px solid var(--accent);
+  border-radius: var(--r-s);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent-ink);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ---------- checks and running promotions, side by side when there is room ---------- */
+
+.report {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: var(--s5);
+  align-items: start;
+  margin-top: var(--s5);
+}
+
+@media (width <= 1100px) {
+  .report { grid-template-columns: minmax(0, 1fr); }
+}
+
+.report h3 {
+  margin: 0 0 var(--s3);
+  font-size: var(--swc-font-size-200, 16px);
+  font-weight: 700;
+}
+
+/* S2 in-line alert, compact: a coloured mark, a title, the detail, and one quiet action */
+.pcc-issues {
+  display: grid;
+  gap: var(--s2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pcc-issue {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr) auto;
+  gap: var(--s2) var(--s3);
+  align-items: start;
+  padding: var(--s3);
+  border-radius: var(--r-m);
+  background: var(--layer);
+  font-size: var(--t-s);
+  line-height: 1.45;
+}
+
+.pcc-issue b {
+  display: block;
+  font-size: var(--t-m);
+  font-weight: 700;
+}
+
+.pcc-issue small {
+  display: block;
+  color: var(--ink-2);
+  font-size: var(--t-s);
+}
+
+.pcc-issue-error { background: var(--err-bg); }
+.pcc-issue-warn { background: var(--warn-bg); }
+.pcc-issue-ok { background: var(--ok-bg); }
+.pcc-issue-info { background: var(--info-bg); }
+
+/* the alert's icon: a filled shape with a white glyph */
+.pcc-issue-icon {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--ink-2);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.pcc-issue-error .pcc-issue-icon { background: var(--err); }
+.pcc-issue-ok .pcc-issue-icon { background: var(--ok); }
+.pcc-issue-info .pcc-issue-icon { background: var(--info); }
+
+.pcc-issue-warn .pcc-issue-icon {
+  border-radius: 2px;
+  background: var(--warn);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  padding-top: 5px;
+}
+
+/* quiet link with the "opens in a new tab" mark (as the Commerce panel) */
+.linkbtn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 3px;
+  color: var(--ink);
+  font-size: var(--t-s);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ext {
+  flex: none;
+  width: 10px;
+  height: 10px;
+}
+
+/* running promotions: one card each, the source swatch beside the title (as the timeline rows) */
+.pcc-details h3 { margin-bottom: var(--s3); }
+
+.pcc-detail {
+  margin-bottom: var(--s3);
+  padding: var(--s3) var(--s4) var(--s4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-m);
+  background: var(--bg);
+  scroll-margin-block: 64px;
+}
+
+.pcc-detail-target {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.pcc-detail-head {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+}
+
+.pcc-detail-head h4 {
+  flex: 1;
+  margin: 0;
+  font-size: var(--t-m);
+  font-weight: 700;
+}
+
+.pcc-detail-when,
+.pcc-detail-meta {
+  margin: var(--s1) 0 0;
+  color: var(--ink-2);
+  font-size: var(--t-s);
+  font-variant-numeric: tabular-nums;
+}
+
+.pcc-detail-scroll {
+  margin-top: var(--s3);
+  overflow-x: auto;
+}
+
+/* S2 table, quiet: no fill, hairline rows, subdued header */
+.pcc-detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--t-s);
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.pcc-detail-table th,
+.pcc-detail-table td {
+  padding: 6px var(--s2);
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.pcc-detail-table th {
+  color: var(--ink-2);
+  font-weight: 700;
+}
+
+.pcc-detail-table td:nth-child(n+2),
+.pcc-detail-table th:nth-child(n+2) { text-align: right; }
+
+.pcc-detail-table th:first-child,
+.pcc-detail-table td:first-child { padding-left: 0; }
+
+.pcc-detail-table tr:last-child td { border-bottom: 0; }
+
+.pcc-detail-table a {
+  color: var(--ink);
+  text-decoration-color: var(--line-2);
+}
+
+.pcc-detail-table a:hover { text-decoration-color: currentcolor; }
+
+.pcc-detail-table .pcc-check-ok { color: var(--ok-ink); font-weight: 700; }
+.pcc-detail-table .pcc-check-error { color: var(--err-ink); font-weight: 700; }
+
+.pcc-empty-details {
+  color: var(--ink-2);
+  font-size: var(--t-s);
+}
+
+/* ---------- sources: what was loaded, from where ---------- */
+
+.sources {
+  margin-top: var(--s5);
+  color: var(--ink-2);
+  font-size: var(--t-s);
+}
+
+.sources summary {
+  width: max-content;
+  padding: var(--s1) 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sources ul {
+  margin: var(--s1) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sources li { padding: 2px 0; }
+.sources li.pcc-status-error { color: var(--err-ink); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pcc-detail { transition: outline-color .2s ease; }
+}
+
+/* narrow dialogs: labels give way to the timeline */
+@media (width <= 900px) {
+  .pcc-timeline { --pcc-label-w: 200px; }
+  .at-field .field-label { display: none; }
+}
+
+/* TSC: a product no page shows yet */
+.pcc-detail-table td.pcc-dim { color: var(--ink-2, #6e6e6e); }
