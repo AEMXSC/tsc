@@ -4,6 +4,8 @@ This project uses Edge Delivery Services in Adobe Experience Manager Sites as a 
 
 Follow the patterns in this codebase and instructions in this file while working in this repository.
 
+Taking over mid-stream? [docs/pickup.md](docs/pickup.md) says where things stand.
+
 When facing trade-offs, follow this order: *Intuitive* (author-friendly) > *Simple* (minimal) > *Consistent* (matches existing patterns).
 
 ## Commands
